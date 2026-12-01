@@ -386,5 +386,5 @@ abstract class ReflectionFunctionAbstract implements Reflector
      * @link https://php.net/manual/en/reflectionfunctionabstract.tostring.php
      */
     #[LanguageLevelTypeAware(['7.0' => 'string'], default: '')]
-    public function __toString() {}
+    abstract public function __toString();
 }

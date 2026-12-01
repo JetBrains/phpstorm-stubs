@@ -352,4 +352,17 @@ SRC;
         self::assertSame(['Unserializable' => '\\App\\Unserializable'], $this->parentIds($this->parser->parse($source)));
         self::assertSame(['Unserializable' => '\\SomeNamespace\\Unserializable'], $this->parentIds($this->parseSourceWithImports($source)));
     }
+
+    public function testInterfaceMethodsAreAbstractAsInPhp()
+    {
+        $interface = $this->parser->parse("<?php\ninterface Countable {\n    public function count(): int;\n    public static function create(): static;\n}");
+
+        self::assertSame(
+            ['count' => true, 'create' => true],
+            array_combine(
+                array_map(fn (PHPMethod $method) => $method->getName(), $interface->getMethods()),
+                array_map(fn (PHPMethod $method) => $method->isAbstract(), $interface->getMethods())
+            )
+        );
+    }
 }

@@ -101,6 +101,12 @@ enum CheckType: string
     case CLASS_STATIC_METHODS = 'ClassStaticMethodsCheck';
 
     /**
+     * Validates that the `abstract` modifier on methods in stubs matches reflection. Interface
+     * methods count as abstract, as in PHP.
+     */
+    case CLASS_ABSTRACT_METHODS = 'ClassAbstractMethodsCheck';
+
+    /**
      * Validates that all properties present in reflection also exist in stubs.
      */
     case CLASS_PROPERTIES_EXIST = 'ClassPropertiesExistCheck';

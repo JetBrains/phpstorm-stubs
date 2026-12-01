@@ -114,7 +114,11 @@ class StubInterfaceParser implements MultiEntityStubParserInterface
 
         // Methods - pass namespace context for type resolution
         foreach ($node->getMethods() as $methodNode) {
-            $phpInterface->addMethod($this->methodParser->parseNode($methodNode, $imports, $phpInterface->getNamespace(), $classTemplateNames));
+            $method = $this->methodParser->parseNode($methodNode, $imports, $phpInterface->getNamespace(), $classTemplateNames);
+            // Interface methods are implicitly abstract (ReflectionMethod::isAbstract() reports true),
+            // but the keyword is not allowed there, so the AST never carries it.
+            $method->setIsAbstract(true);
+            $phpInterface->addMethod($method);
         }
 
         // Constants
