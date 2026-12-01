@@ -34,6 +34,7 @@ use StubTests\Framework\Validator\Classes\Methods\ClassMethodsParameterDeprecati
 use StubTests\Framework\Validator\Classes\Methods\ClassMethodsParameterByReferenceCheck;
 use StubTests\Framework\Validator\Classes\Methods\ClassMethodsParameterVariadicCheck;
 use StubTests\Framework\Validator\Classes\Methods\ClassStaticMethodsCheck;
+use StubTests\Framework\Validator\Classes\Methods\ClassAbstractMethodsCheck;
 use StubTests\Framework\Validator\Classes\Constants\ClassConstantsCheck;
 use StubTests\Framework\Validator\Classes\Constants\ClassConstantsValueCheck;
 use StubTests\Framework\Validator\Classes\Constants\ClassConstantsVisibilityCheck;
@@ -90,6 +91,7 @@ class ClassValidatorTest extends ValidatorTestBase
             'checkClassesStaleMethods' => new CheckDescriptor(ClassStaleMethodsCheck::class, PhpVersions::EARLIEST, PhpVersions::LATEST, 'Class {entityId} stale methods check failed in PHP {phpVersion}'),
             'checkClassesFinalMethods' => new CheckDescriptor(ClassFinalMethodsCheck::class, PhpVersions::EARLIEST, PhpVersions::LATEST, 'Class {entityId} final methods check failed in PHP {phpVersion}'),
             'checkClassesStaticMethods' => new CheckDescriptor(ClassStaticMethodsCheck::class, PhpVersions::EARLIEST, PhpVersions::LATEST, 'Class {entityId} static methods check failed in PHP {phpVersion}'),
+            'checkClassesAbstractMethods' => new CheckDescriptor(ClassAbstractMethodsCheck::class, PhpVersions::EARLIEST, PhpVersions::LATEST, 'Class {entityId} abstract methods check failed in PHP {phpVersion}'),
             'checkClassProperties' => new CheckDescriptor(ClassPropertiesExistCheck::class, PhpVersions::EARLIEST, PhpVersions::LATEST, 'Class {entityId} properties check failed in PHP {phpVersion}'),
             'checkClassesMethodsVisibility' => new CheckDescriptor(ClassMethodsVisibilityCheck::class, PhpVersions::EARLIEST, PhpVersions::LATEST, 'Class {entityId} methods visibility check failed in PHP {phpVersion}'),
             'checkClassStaticProperties' => new CheckDescriptor(ClassStaticPropertiesCheck::class, PhpVersions::EARLIEST, PhpVersions::LATEST, 'Class {entityId} static properties check failed in PHP {phpVersion}'),

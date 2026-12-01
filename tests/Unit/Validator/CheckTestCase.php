@@ -354,6 +354,7 @@ abstract class CheckTestCase extends TestCase
         bool $isDeprecated = false,
         bool $isTentative = false,
         ?string $deprecatedSinceVersion = null,
+        bool $isAbstract = false,
     ): PHPMethod {
         $method = new PHPMethod();
         $method->setName($name);
@@ -364,6 +365,7 @@ abstract class CheckTestCase extends TestCase
         $method->setAccess($this->createAccessModifier($access));
         $method->setIsFinal($isFinal);
         $method->setIsStatic($isStatic);
+        $method->setIsAbstract($isAbstract);
         $method->setDeprecated($isDeprecated);
         $method->setHasTentativeReturnType($isTentative);
         if ($sinceVersion !== null || $removedVersion !== null) {

@@ -14,7 +14,7 @@
                 "name": "toAmqpValue",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -47,7 +47,7 @@
                 "name": "offsetExists",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -85,7 +85,7 @@
                 "name": "offsetGet",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -123,7 +123,7 @@
                 "name": "offsetSet",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -180,7 +180,7 @@
                 "name": "offsetUnset",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -233,7 +233,7 @@
                 "name": "from",
                 "isStatic": true,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -269,7 +269,7 @@
                 "name": "tryFrom",
                 "isStatic": true,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -322,7 +322,7 @@
                 "name": "name",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -340,7 +340,7 @@
                 "name": "simpleName",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -358,7 +358,7 @@
                 "name": "argumentTypes",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -376,7 +376,7 @@
                 "name": "finalFunction",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -394,7 +394,7 @@
                 "name": "stateFunction",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -412,7 +412,7 @@
                 "name": "initialCondition",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -430,7 +430,7 @@
                 "name": "returnType",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -448,7 +448,7 @@
                 "name": "stateType",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -466,7 +466,7 @@
                 "name": "signature",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -499,7 +499,7 @@
                 "name": "connect",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -535,7 +535,7 @@
                 "name": "connectAsync",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -586,7 +586,7 @@
                 "name": "name",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -604,7 +604,7 @@
                 "name": "type",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -622,7 +622,7 @@
                 "name": "isReversed",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -640,7 +640,7 @@
                 "name": "isStatic",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -658,7 +658,7 @@
                 "name": "isFrozen",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -676,7 +676,7 @@
                 "name": "indexName",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -694,7 +694,7 @@
                 "name": "indexOptions",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -741,7 +741,7 @@
                 "name": "name",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -759,7 +759,7 @@
                 "name": "simpleName",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -777,7 +777,7 @@
                 "name": "arguments",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -795,7 +795,7 @@
                 "name": "returnType",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -813,7 +813,7 @@
                 "name": "signature",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -831,7 +831,7 @@
                 "name": "language",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -849,7 +849,7 @@
                 "name": "body",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -867,7 +867,7 @@
                 "name": "isCalledOnNullInput",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -900,7 +900,7 @@
                 "name": "get",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -951,7 +951,7 @@
                 "name": "name",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -969,7 +969,7 @@
                 "name": "kind",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -987,7 +987,7 @@
                 "name": "target",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -1005,7 +1005,7 @@
                 "name": "option",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -1041,7 +1041,7 @@
                 "name": "options",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -1059,7 +1059,7 @@
                 "name": "className",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -1077,7 +1077,7 @@
                 "name": "isCustom",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -1110,7 +1110,7 @@
                 "name": "name",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -1128,7 +1128,7 @@
                 "name": "replicationClassName",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -1146,7 +1146,7 @@
                 "name": "replicationOptions",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -1164,7 +1164,7 @@
                 "name": "hasDurableWrites",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -1182,7 +1182,7 @@
                 "name": "table",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -1218,7 +1218,7 @@
                 "name": "tables",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -1236,7 +1236,7 @@
                 "name": "userType",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -1272,7 +1272,7 @@
                 "name": "userTypes",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -1290,7 +1290,7 @@
                 "name": "materializedView",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -1326,7 +1326,7 @@
                 "name": "materializedViews",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -1344,7 +1344,7 @@
                 "name": "function_",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -1397,7 +1397,7 @@
                 "name": "functions",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -1415,7 +1415,7 @@
                 "name": "aggregate",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -1468,7 +1468,7 @@
                 "name": "aggregates",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -1501,7 +1501,7 @@
                 "name": "add",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -1537,7 +1537,7 @@
                 "name": "sub",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -1573,7 +1573,7 @@
                 "name": "mul",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -1609,7 +1609,7 @@
                 "name": "div",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -1645,7 +1645,7 @@
                 "name": "mod",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -1681,7 +1681,7 @@
                 "name": "abs",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -1699,7 +1699,7 @@
                 "name": "neg",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -1717,7 +1717,7 @@
                 "name": "sqrt",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -1735,7 +1735,7 @@
                 "name": "toInt",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -1753,7 +1753,7 @@
                 "name": "toDouble",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -1800,7 +1800,7 @@
                 "name": "keyspace",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -1836,7 +1836,7 @@
                 "name": "keyspaces",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -1869,7 +1869,7 @@
                 "name": "execute",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -1922,7 +1922,7 @@
                 "name": "executeAsync",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -1975,7 +1975,7 @@
                 "name": "prepare",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -2028,7 +2028,7 @@
                 "name": "prepareAsync",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -2081,7 +2081,7 @@
                 "name": "close",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -2117,7 +2117,7 @@
                 "name": "closeAsync",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -2135,7 +2135,7 @@
                 "name": "metrics",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -2153,7 +2153,7 @@
                 "name": "schema",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -2200,7 +2200,7 @@
                 "name": "name",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -2218,7 +2218,7 @@
                 "name": "option",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -2254,7 +2254,7 @@
                 "name": "options",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -2272,7 +2272,7 @@
                 "name": "comment",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -2290,7 +2290,7 @@
                 "name": "readRepairChance",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -2308,7 +2308,7 @@
                 "name": "localReadRepairChance",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -2326,7 +2326,7 @@
                 "name": "gcGraceSeconds",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -2344,7 +2344,7 @@
                 "name": "caching",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -2362,7 +2362,7 @@
                 "name": "bloomFilterFPChance",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -2380,7 +2380,7 @@
                 "name": "memtableFlushPeriodMs",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -2398,7 +2398,7 @@
                 "name": "defaultTTL",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -2416,7 +2416,7 @@
                 "name": "speculativeRetry",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -2434,7 +2434,7 @@
                 "name": "indexInterval",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -2452,7 +2452,7 @@
                 "name": "compactionStrategyClassName",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -2470,7 +2470,7 @@
                 "name": "compactionStrategyOptions",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -2488,7 +2488,7 @@
                 "name": "compressionParameters",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -2506,7 +2506,7 @@
                 "name": "populateIOCacheOnFlush",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -2524,7 +2524,7 @@
                 "name": "replicateOnWrite",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -2542,7 +2542,7 @@
                 "name": "maxIndexInterval",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -2560,7 +2560,7 @@
                 "name": "minIndexInterval",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -2578,7 +2578,7 @@
                 "name": "column",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -2614,7 +2614,7 @@
                 "name": "columns",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -2632,7 +2632,7 @@
                 "name": "partitionKey",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -2650,7 +2650,7 @@
                 "name": "primaryKey",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -2668,7 +2668,7 @@
                 "name": "clusteringKey",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -2686,7 +2686,7 @@
                 "name": "clusteringOrder",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -2733,7 +2733,7 @@
                 "name": "uuid",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -2751,7 +2751,7 @@
                 "name": "version",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -2784,7 +2784,7 @@
                 "name": "type",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -2817,7 +2817,7 @@
                 "name": "isGarbage",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -2853,7 +2853,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "HALF",
@@ -2861,7 +2862,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "FULL",
@@ -2869,7 +2871,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
@@ -2906,7 +2909,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "S3",
@@ -2914,7 +2918,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "AZURE_BLOB",
@@ -2922,7 +2927,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
@@ -2942,7 +2948,7 @@
                 "name": "metaData",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -2960,7 +2966,7 @@
                 "name": "rows",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -3007,7 +3013,7 @@
                 "name": "content",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -3042,7 +3048,7 @@
                 "name": "name",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -3060,7 +3066,7 @@
                 "name": "start",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -3078,7 +3084,7 @@
                 "name": "end",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -3096,7 +3102,7 @@
                 "name": "count",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -3132,7 +3138,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "MAJORITY",
@@ -3140,7 +3147,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "MAJORITY_AND_PERSIST_TO_ACTIVE",
@@ -3148,7 +3156,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "PERSIST_TO_MAJORITY",
@@ -3156,7 +3165,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
@@ -3179,7 +3189,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "VALUE_ONLY",
@@ -3187,7 +3198,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "NO_EVICTION",
@@ -3195,7 +3207,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "NOT_RECENTLY_USED",
@@ -3203,7 +3216,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
@@ -3223,7 +3237,7 @@
                 "name": "exists",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -3258,7 +3272,7 @@
                 "name": "content",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -3276,7 +3290,7 @@
                 "name": "isReplica",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -3311,7 +3325,7 @@
                 "name": "content",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -3329,7 +3343,7 @@
                 "name": "expiryTime",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -3364,7 +3378,7 @@
                 "name": "content",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -3400,7 +3414,7 @@
                 "name": "exists",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -3436,7 +3450,7 @@
                 "name": "status",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -3472,7 +3486,7 @@
                 "name": "expiryTime",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -3521,7 +3535,7 @@
                 "name": "valueRecorder",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -3589,7 +3603,7 @@
                 "name": "content",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -3656,7 +3670,7 @@
                 "name": "mutationToken",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -3691,7 +3705,7 @@
                 "name": "bucketName",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -3709,7 +3723,7 @@
                 "name": "partitionId",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -3727,7 +3741,7 @@
                 "name": "partitionUuid",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -3745,7 +3759,7 @@
                 "name": "sequenceNumber",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -3778,7 +3792,7 @@
                 "name": "name",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -3796,7 +3810,7 @@
                 "name": "min",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -3814,7 +3828,7 @@
                 "name": "max",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -3832,7 +3846,7 @@
                 "name": "count",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -3865,7 +3879,7 @@
                 "name": "status",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -3883,7 +3897,7 @@
                 "name": "requestId",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -3901,7 +3915,7 @@
                 "name": "clientContextId",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -3919,7 +3933,7 @@
                 "name": "signature",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -3937,7 +3951,7 @@
                 "name": "warnings",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -3955,7 +3969,7 @@
                 "name": "errors",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -3973,7 +3987,7 @@
                 "name": "metrics",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -3991,7 +4005,7 @@
                 "name": "profile",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -4027,7 +4041,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "PHASES",
@@ -4035,7 +4050,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "TIMINGS",
@@ -4043,7 +4059,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
@@ -4063,7 +4080,7 @@
                 "name": "metaData",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -4081,7 +4098,7 @@
                 "name": "rows",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -4117,7 +4134,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "REQUEST_PLUS",
@@ -4125,7 +4143,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "STATEMENT_PLUS",
@@ -4133,7 +4152,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
@@ -4153,7 +4173,7 @@
                 "name": "addTag",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -4206,7 +4226,7 @@
                 "name": "end",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -4239,7 +4259,7 @@
                 "name": "requestSpan",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -4307,7 +4327,7 @@
                 "name": "cas",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -4372,7 +4392,7 @@
                 "name": "field",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -4390,7 +4410,7 @@
                 "name": "total",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -4408,7 +4428,7 @@
                 "name": "missing",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -4426,7 +4446,7 @@
                 "name": "other",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -4444,7 +4464,7 @@
                 "name": "terms",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -4462,7 +4482,7 @@
                 "name": "numericRanges",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -4480,7 +4500,7 @@
                 "name": "dateRanges",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -4516,7 +4536,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "ANSI",
@@ -4524,7 +4545,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "SIMPLE",
@@ -4532,7 +4554,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
@@ -4552,7 +4575,7 @@
                 "name": "successCount",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -4570,7 +4593,7 @@
                 "name": "errorCount",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -4588,7 +4611,7 @@
                 "name": "took",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -4606,7 +4629,7 @@
                 "name": "totalHits",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -4624,7 +4647,7 @@
                 "name": "maxScore",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -4642,7 +4665,7 @@
                 "name": "metrics",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -4703,7 +4726,7 @@
                 "name": "metaData",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -4721,7 +4744,7 @@
                 "name": "facets",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -4739,7 +4762,7 @@
                 "name": "rows",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -4789,7 +4812,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "LAST",
@@ -4797,7 +4821,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
@@ -4820,7 +4845,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "MIN",
@@ -4828,7 +4854,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "MAX",
@@ -4836,7 +4863,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
@@ -4859,7 +4887,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "STRING",
@@ -4867,7 +4896,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "NUMBER",
@@ -4875,7 +4905,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "DATE",
@@ -4883,7 +4914,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
@@ -4906,7 +4938,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "MAGMA",
@@ -4914,7 +4947,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
@@ -4937,7 +4971,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "UPSERT",
@@ -4945,7 +4980,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "INSERT",
@@ -4953,7 +4989,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
@@ -4973,7 +5010,7 @@
                 "name": "term",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -4991,7 +5028,7 @@
                 "name": "count",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -5024,7 +5061,7 @@
                 "name": "recordValue",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -5078,7 +5115,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "REQUEST_PLUS",
@@ -5086,7 +5124,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "UPDATE_AFTER",
@@ -5094,7 +5133,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
@@ -5114,7 +5154,7 @@
                 "name": "totalRows",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -5132,7 +5172,7 @@
                 "name": "debug",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -5168,7 +5208,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "DESCENDING",
@@ -5176,7 +5217,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
@@ -5196,7 +5238,7 @@
                 "name": "encode",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -5229,7 +5271,7 @@
                 "name": "metaData",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -5247,7 +5289,7 @@
                 "name": "rows",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -5280,7 +5322,7 @@
                 "name": "count",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -5313,7 +5355,7 @@
                 "name": "init",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -5335,7 +5377,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "LOADED",
@@ -5343,7 +5386,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "NOT_AVAILABLE",
@@ -5351,7 +5395,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
@@ -5371,7 +5416,7 @@
                 "name": "remove",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -5389,7 +5434,7 @@
                 "name": "before",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -5425,7 +5470,7 @@
                 "name": "after",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -5461,7 +5506,7 @@
                 "name": "replaceWith",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -5512,7 +5557,7 @@
                 "name": "append",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -5548,7 +5593,7 @@
                 "name": "prepend",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -5584,7 +5629,7 @@
                 "name": "replaceChildren",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -5635,7 +5680,7 @@
                 "name": "diff",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -5690,7 +5735,7 @@
                 "name": "format",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -5728,7 +5773,7 @@
                 "name": "getOffset",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -5748,7 +5793,7 @@
                 "name": "getTimestamp",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -5768,7 +5813,7 @@
                 "name": "getTimezone",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -5786,7 +5831,7 @@
                 "name": "__wakeup",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": true,
                 "accessModifier": "public",
                 "parameters": [],
@@ -5804,7 +5849,7 @@
                 "name": "__serialize",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -5822,7 +5867,7 @@
                 "name": "__unserialize",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -5858,7 +5903,7 @@
                 "name": "getMicrosecond",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -5880,7 +5925,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": "7.2",
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "COOKIE",
@@ -5888,15 +5934,18 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": "7.2",
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "ISO8601",
                 "value": "Y-m-d\\TH:i:sO",
                 "visibility": "public",
                 "isFinal": false,
+                "isDeprecated": true,
                 "sinceVersion": "7.2",
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "ISO8601_EXPANDED",
@@ -5904,7 +5953,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": "8.2",
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "RFC822",
@@ -5912,7 +5962,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": "7.2",
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "RFC850",
@@ -5920,7 +5971,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": "7.2",
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "RFC1036",
@@ -5928,7 +5980,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": "7.2",
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "RFC1123",
@@ -5936,7 +5989,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": "7.2",
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "RFC2822",
@@ -5944,7 +5998,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": "7.2",
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "RFC3339",
@@ -5952,7 +6007,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": "7.2",
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "RFC3339_EXTENDED",
@@ -5960,15 +6016,18 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": "7.2",
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "RFC7231",
                 "value": "D, d M Y H:i:s \\G\\M\\T",
                 "visibility": "public",
                 "isFinal": false,
+                "isDeprecated": true,
                 "sinceVersion": "7.2",
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": "8.5"
             },
             {
                 "name": "RSS",
@@ -5976,7 +6035,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": "7.2",
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "W3C",
@@ -5984,7 +6044,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": "7.2",
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
@@ -6004,7 +6065,7 @@
                 "name": "remove",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -6022,7 +6083,7 @@
                 "name": "before",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -6058,7 +6119,7 @@
                 "name": "after",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -6094,7 +6155,7 @@
                 "name": "replaceWith",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -6145,7 +6206,7 @@
                 "name": "append",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -6181,7 +6242,7 @@
                 "name": "prepend",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -6217,7 +6278,7 @@
                 "name": "replaceChildren",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -6253,7 +6314,7 @@
                 "name": "querySelector",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -6289,7 +6350,7 @@
                 "name": "querySelectorAll",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -6340,7 +6401,7 @@
                 "name": "clear",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -6358,7 +6419,7 @@
                 "name": "copy",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -6376,7 +6437,7 @@
                 "name": "isEmpty",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -6394,7 +6455,7 @@
                 "name": "toArray",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -6431,7 +6492,7 @@
                 "name": "equals",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -6467,7 +6528,7 @@
                 "name": "hash",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -6500,7 +6561,7 @@
                 "name": "equals",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -6536,7 +6597,7 @@
                 "name": "hash",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -6569,7 +6630,7 @@
                 "name": "allocate",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -6605,7 +6666,7 @@
                 "name": "apply",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -6641,7 +6702,7 @@
                 "name": "capacity",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -6659,7 +6720,7 @@
                 "name": "contains",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -6695,7 +6756,7 @@
                 "name": "filter",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -6731,7 +6792,7 @@
                 "name": "find",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -6767,7 +6828,7 @@
                 "name": "first",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -6785,7 +6846,7 @@
                 "name": "get",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -6821,7 +6882,7 @@
                 "name": "insert",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -6874,7 +6935,7 @@
                 "name": "join",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -6910,7 +6971,7 @@
                 "name": "last",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -6928,7 +6989,7 @@
                 "name": "map",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -6964,7 +7025,7 @@
                 "name": "merge",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -7000,7 +7061,7 @@
                 "name": "pop",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -7018,7 +7079,7 @@
                 "name": "push",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -7054,7 +7115,7 @@
                 "name": "reduce",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -7107,7 +7168,7 @@
                 "name": "remove",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -7143,7 +7204,7 @@
                 "name": "reverse",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -7161,7 +7222,7 @@
                 "name": "reversed",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -7179,7 +7240,7 @@
                 "name": "rotate",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -7215,7 +7276,7 @@
                 "name": "set",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -7268,7 +7329,7 @@
                 "name": "shift",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -7286,7 +7347,7 @@
                 "name": "slice",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -7339,7 +7400,7 @@
                 "name": "sort",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -7375,7 +7436,7 @@
                 "name": "sorted",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -7411,7 +7472,7 @@
                 "name": "sum",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -7429,7 +7490,7 @@
                 "name": "unshift",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -7483,7 +7544,7 @@
                 "name": "setLabel",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -7551,7 +7612,7 @@
                 "name": "getId",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -7569,7 +7630,7 @@
                 "name": "getTraceId",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -7587,7 +7648,7 @@
                 "name": "getTimestamp",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -7605,7 +7666,7 @@
                 "name": "beginChildSpan",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -7709,7 +7770,7 @@
                 "name": "captureChildSpan",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -7830,7 +7891,7 @@
                 "name": "setName",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -7866,7 +7927,7 @@
                 "name": "setType",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -7902,7 +7963,7 @@
                 "name": "getDistributedTracingData",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": true,
                 "accessModifier": "public",
                 "parameters": [],
@@ -7920,7 +7981,7 @@
                 "name": "injectDistributedTracingHeaders",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -7956,7 +8017,7 @@
                 "name": "end",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -7992,7 +8053,7 @@
                 "name": "hasEnded",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -8010,7 +8071,7 @@
                 "name": "createErrorFromThrowable",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -8046,7 +8107,7 @@
                 "name": "createCustomError",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -8082,7 +8143,7 @@
                 "name": "setOutcome",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -8118,7 +8179,7 @@
                 "name": "getOutcome",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -8136,7 +8197,7 @@
                 "name": "isNoop",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -8154,7 +8215,7 @@
                 "name": "discard",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -8187,7 +8248,7 @@
                 "name": "setStatement",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -8238,7 +8299,7 @@
                 "name": "setService",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -8323,7 +8384,7 @@
                 "name": "setUrl",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -8359,7 +8420,7 @@
                 "name": "setStatusCode",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -8395,7 +8456,7 @@
                 "name": "setMethod",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -8446,7 +8507,7 @@
                 "name": "db",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -8464,7 +8525,7 @@
                 "name": "http",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -8482,7 +8543,7 @@
                 "name": "destination",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -8517,7 +8578,7 @@
                 "name": "getTransactionId",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -8535,7 +8596,7 @@
                 "name": "getParentId",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -8553,7 +8614,7 @@
                 "name": "setAction",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -8589,7 +8650,7 @@
                 "name": "setSubtype",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -8625,7 +8686,7 @@
                 "name": "context",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -8643,7 +8704,7 @@
                 "name": "endSpanEx",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -8713,7 +8774,7 @@
                 "name": "asCurrent",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -8731,7 +8792,7 @@
                 "name": "timestamp",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -8767,7 +8828,7 @@
                 "name": "distributedTracingHeaderExtractor",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -8803,7 +8864,7 @@
                 "name": "begin",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -8821,7 +8882,7 @@
                 "name": "capture",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -8872,7 +8933,7 @@
                 "name": "request",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -8907,7 +8968,7 @@
                 "name": "setMethod",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -8943,7 +9004,7 @@
                 "name": "url",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -8976,7 +9037,7 @@
                 "name": "setDomain",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -9012,7 +9073,7 @@
                 "name": "setFull",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -9048,7 +9109,7 @@
                 "name": "setOriginal",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -9084,7 +9145,7 @@
                 "name": "setPath",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -9120,7 +9181,7 @@
                 "name": "setPort",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -9156,7 +9217,7 @@
                 "name": "setProtocol",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -9192,7 +9253,7 @@
                 "name": "setQuery",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -9243,7 +9304,7 @@
                 "name": "isSampled",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -9261,7 +9322,7 @@
                 "name": "getParentId",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -9279,7 +9340,7 @@
                 "name": "beginCurrentSpan",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -9383,7 +9444,7 @@
                 "name": "captureCurrentSpan",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -9504,7 +9565,7 @@
                 "name": "getCurrentSpan",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -9522,7 +9583,7 @@
                 "name": "context",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -9540,7 +9601,7 @@
                 "name": "setResult",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -9576,7 +9637,7 @@
                 "name": "getResult",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -9594,7 +9655,7 @@
                 "name": "ensureParentId",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -9629,7 +9690,7 @@
                 "name": "from",
                 "isStatic": true,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -9665,7 +9726,7 @@
                 "name": "tryFrom",
                 "isStatic": true,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -9732,7 +9793,7 @@
                 "name": "current",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -9750,7 +9811,7 @@
                 "name": "next",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -9768,7 +9829,7 @@
                 "name": "key",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -9786,7 +9847,7 @@
                 "name": "valid",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -9804,7 +9865,7 @@
                 "name": "rewind",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -9839,7 +9900,7 @@
                 "name": "getIterator",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -9874,7 +9935,7 @@
                 "name": "jsonSerialize",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -9907,7 +9968,7 @@
                 "name": "batchSize",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -9943,7 +10004,7 @@
                 "name": "dead",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -9961,7 +10022,7 @@
                 "name": "info",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -9979,7 +10040,7 @@
                 "name": "getReadPreference",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -9997,7 +10058,7 @@
                 "name": "setReadPreference",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -10050,7 +10111,7 @@
                 "name": "timeout",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -10103,7 +10164,7 @@
                 "name": "getData",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -10121,7 +10182,7 @@
                 "name": "getType",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -10139,7 +10200,7 @@
                 "name": "__toString",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -10172,7 +10233,7 @@
                 "name": "__toString",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -10205,7 +10266,7 @@
                 "name": "getCode",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -10223,7 +10284,7 @@
                 "name": "getScope",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -10241,7 +10302,7 @@
                 "name": "__toString",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -10302,7 +10363,7 @@
                 "name": "getTimestamp",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -10320,7 +10381,7 @@
                 "name": "__toString",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -10353,7 +10414,7 @@
                 "name": "bsonSerialize",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -10389,7 +10450,7 @@
                 "name": "getFlags",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -10407,7 +10468,7 @@
                 "name": "getPattern",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -10425,7 +10486,7 @@
                 "name": "__toString",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -10458,7 +10519,7 @@
                 "name": "bsonSerialize",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -10493,7 +10554,7 @@
                 "name": "getIncrement",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -10511,7 +10572,7 @@
                 "name": "getTimestamp",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -10529,7 +10590,7 @@
                 "name": "__toString",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -10576,7 +10637,7 @@
                 "name": "toDateTime",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -10594,7 +10655,7 @@
                 "name": "toDateTimeImmutable",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -10612,7 +10673,7 @@
                 "name": "__toString",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -10645,7 +10706,7 @@
                 "name": "bsonUnserialize",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -10698,7 +10759,7 @@
                 "name": "current",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -10716,7 +10777,7 @@
                 "name": "getId",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -10734,7 +10795,7 @@
                 "name": "getServer",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -10752,7 +10813,7 @@
                 "name": "isDead",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -10770,7 +10831,7 @@
                 "name": "key",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -10788,7 +10849,7 @@
                 "name": "setTypeMap",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -10824,7 +10885,7 @@
                 "name": "toArray",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -10875,7 +10936,7 @@
                 "name": "commandFailed",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -10911,7 +10972,7 @@
                 "name": "commandStarted",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -10947,7 +11008,7 @@
                 "name": "commandSucceeded",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -11000,7 +11061,7 @@
                 "name": "log",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -11074,7 +11135,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "LEVEL_CRITICAL",
@@ -11082,7 +11144,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "LEVEL_WARNING",
@@ -11090,7 +11153,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "LEVEL_MESSAGE",
@@ -11098,7 +11162,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "LEVEL_INFO",
@@ -11106,7 +11171,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "LEVEL_DEBUG",
@@ -11114,7 +11180,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": [
@@ -11136,7 +11203,7 @@
                 "name": "serverChanged",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -11172,7 +11239,7 @@
                 "name": "serverClosed",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -11208,7 +11275,7 @@
                 "name": "serverOpening",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -11244,7 +11311,7 @@
                 "name": "serverHeartbeatFailed",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -11280,7 +11347,7 @@
                 "name": "serverHeartbeatStarted",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -11316,7 +11383,7 @@
                 "name": "serverHeartbeatSucceeded",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -11352,7 +11419,7 @@
                 "name": "topologyChanged",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -11388,7 +11455,7 @@
                 "name": "topologyClosed",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -11424,7 +11491,7 @@
                 "name": "topologyOpening",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -11491,7 +11558,7 @@
                 "name": "getInnerIterator",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -11542,7 +11609,7 @@
                 "name": "generate",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -11575,7 +11642,7 @@
                 "name": "hasChildren",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -11593,7 +11660,7 @@
                 "name": "getChildren",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -11628,7 +11695,7 @@
                 "name": "export",
                 "isStatic": true,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -11646,7 +11713,7 @@
                 "name": "__toString",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -11683,7 +11750,7 @@
                 "name": "seek",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -11738,7 +11805,7 @@
                 "name": "serialize",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -11756,7 +11823,7 @@
                 "name": "unserialize",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -11809,7 +11876,7 @@
                 "name": "close",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -11827,7 +11894,7 @@
                 "name": "destroy",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -11865,7 +11932,7 @@
                 "name": "gc",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -11905,7 +11972,7 @@
                 "name": "open",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -11962,7 +12029,7 @@
                 "name": "read",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -12000,7 +12067,7 @@
                 "name": "write",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -12072,7 +12139,7 @@
                 "name": "create_sid",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -12105,7 +12172,7 @@
                 "name": "validateId",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -12141,7 +12208,7 @@
                 "name": "updateTimestamp",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -12209,7 +12276,7 @@
                 "name": "update",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -12260,7 +12327,7 @@
                 "name": "attach",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -12296,7 +12363,7 @@
                 "name": "detach",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -12332,7 +12399,7 @@
                 "name": "notify",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -12365,7 +12432,7 @@
                 "name": "from",
                 "isStatic": true,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -12401,7 +12468,7 @@
                 "name": "tryFrom",
                 "isStatic": true,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -12454,7 +12521,7 @@
                 "name": "__toString",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -12487,7 +12554,7 @@
                 "name": "getMessage",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -12505,7 +12572,7 @@
                 "name": "getCode",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -12523,7 +12590,7 @@
                 "name": "getFile",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -12541,7 +12608,7 @@
                 "name": "getLine",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -12559,7 +12626,7 @@
                 "name": "getTrace",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -12577,7 +12644,7 @@
                 "name": "getTraceAsString",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -12595,7 +12662,7 @@
                 "name": "getPrevious",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -12615,7 +12682,7 @@
                 "name": "__toString",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -12668,7 +12735,7 @@
                 "name": "cases",
                 "isStatic": true,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -12701,7 +12768,7 @@
                 "name": "route",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -12737,7 +12804,7 @@
                 "name": "assemble",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -12805,7 +12872,7 @@
                 "name": "assign",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -12858,7 +12925,7 @@
                 "name": "display",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -12911,7 +12978,7 @@
                 "name": "getScriptPath",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -12929,7 +12996,7 @@
                 "name": "render",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -12982,7 +13049,7 @@
                 "name": "setScriptPath",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -13033,7 +13100,7 @@
                 "name": "route",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -13069,7 +13136,7 @@
                 "name": "assemble",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -13137,7 +13204,7 @@
                 "name": "assign",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -13190,7 +13257,7 @@
                 "name": "display",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -13243,7 +13310,7 @@
                 "name": "getScriptPath",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -13261,7 +13328,7 @@
                 "name": "render",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -13314,7 +13381,7 @@
                 "name": "setScriptPath",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -13365,7 +13432,7 @@
                 "name": "init",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -13401,7 +13468,7 @@
                 "name": "once",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -13419,7 +13486,7 @@
                 "name": "send",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -13437,7 +13504,7 @@
                 "name": "socket",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -13490,7 +13557,7 @@
                 "name": "timer",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -13526,7 +13593,7 @@
                 "name": "wait",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -13566,7 +13633,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "POLL_IN",
@@ -13574,7 +13642,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "POLL_OUT",
@@ -13582,7 +13651,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "POLL_INOUT",
@@ -13590,7 +13660,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "POLL_REMOVE",
@@ -13598,7 +13669,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
@@ -13646,7 +13718,7 @@
                 "name": "getWarnings",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -13664,7 +13736,7 @@
                 "name": "getWarningsCount",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -13697,7 +13769,7 @@
                 "name": "bind",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -13748,7 +13820,7 @@
                 "name": "limit",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -13799,7 +13871,7 @@
                 "name": "skip",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -13850,7 +13922,7 @@
                 "name": "sort",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -13901,7 +13973,7 @@
                 "name": "existsInDatabase",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -13919,7 +13991,7 @@
                 "name": "getName",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -13937,7 +14009,7 @@
                 "name": "getSession",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -13970,7 +14042,7 @@
                 "name": "execute",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -14003,7 +14075,7 @@
                 "name": "getSchema",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -14038,7 +14110,7 @@
                 "name": "convertFromString",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -14091,7 +14163,7 @@
                 "name": "convertToString",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [
@@ -14144,7 +14216,7 @@
                 "name": "convertTypes",
                 "isStatic": false,
                 "isFinal": false,
-                "isAbstract": false,
+                "isAbstract": true,
                 "isDeprecated": false,
                 "accessModifier": "public",
                 "parameters": [],
@@ -14180,7 +14252,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "RUNTIME",
@@ -14188,7 +14261,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "CONNECTION_FAILED",
@@ -14196,7 +14270,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "IO",
@@ -14204,7 +14279,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "ESCAPE",
@@ -14212,7 +14288,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "UNINITIALIZED",
@@ -14220,7 +14297,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "BAD_METHODCALL",
@@ -14228,7 +14306,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "SQL",
@@ -14236,7 +14315,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "DOMAIN",
@@ -14244,7 +14324,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
