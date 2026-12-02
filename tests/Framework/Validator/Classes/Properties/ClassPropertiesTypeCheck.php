@@ -6,11 +6,8 @@ use StubTests\Framework\Validator\AbstractMemberFlagCheck;
 use StubTests\Framework\Validator\Contracts\DescribesPropertyMismatch;
 use StubTests\Framework\Validator\Contracts\MemberKind;
 use StubTests\Framework\Model\PHPProperty;
-use StubTests\Framework\Model\Types\IntersectionType;
+use StubTests\Framework\Model\Types\PhpType;
 use StubTests\Framework\Model\Types\NoType;
-use StubTests\Framework\Model\Types\NullableType;
-use StubTests\Framework\Model\Types\StandaloneType;
-use StubTests\Framework\Model\Types\UnionType;
 use StubTests\Framework\Validator\KnownProblems\CheckType;
 use StubTests\Framework\Validator\Services\TypeResolver;
 
@@ -115,7 +112,7 @@ class ClassPropertiesTypeCheck extends AbstractMemberFlagCheck implements Descri
      * Convert a type object to its string representation.
      * Returns null for NoType (whose toString() returns '').
      */
-    private function typeObjectToString(StandaloneType|UnionType|NullableType|NoType|IntersectionType $type): ?string
+    private function typeObjectToString(PhpType $type): ?string
     {
         $s = $type->toString();
         return $s !== '' ? $s : null;

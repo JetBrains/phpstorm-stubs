@@ -2,15 +2,12 @@
 
 namespace StubTests\Framework\Model;
 
-use StubTests\Framework\Model\Types\IntersectionType;
+use StubTests\Framework\Model\Types\PhpType;
 use StubTests\Framework\Model\Types\NoType;
-use StubTests\Framework\Model\Types\NullableType;
-use StubTests\Framework\Model\Types\StandaloneType;
-use StubTests\Framework\Model\Types\UnionType;
 
 class PHPParameter extends BasePHPElement
 {
-    private StandaloneType|UnionType|NullableType|NoType|IntersectionType $type;
+    private PhpType $type;
     private int $position;
     private bool $isOptional;
     private bool $isVariadic;
@@ -40,12 +37,12 @@ class PHPParameter extends BasePHPElement
         return parent::getName() ?? '';
     }
 
-    public function getDeclaredType(): StandaloneType|UnionType|NullableType|NoType|IntersectionType
+    public function getDeclaredType(): PhpType
     {
         return $this->type;
     }
 
-    public function setType(StandaloneType|UnionType|NullableType|NoType|IntersectionType $type): void
+    public function setType(PhpType $type): void
     {
         $this->type = $type;
     }

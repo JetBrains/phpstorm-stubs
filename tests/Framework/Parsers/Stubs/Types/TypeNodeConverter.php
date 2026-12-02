@@ -2,7 +2,7 @@
 
 namespace StubTests\Framework\Parsers\Stubs\Types;
 
-use StubTests\Framework\Model\Types\IntersectionType;
+use StubTests\Framework\Model\Types\PhpType;
 use StubTests\Framework\Model\Types\NoType;
 use StubTests\Framework\Model\Types\NullableType;
 use StubTests\Framework\Model\Types\StandaloneType;
@@ -39,9 +39,9 @@ class TypeNodeConverter
      * Convert a TypeNode to a type object.
      *
      * @param TypeNode|null $typeNode The type node from stub AST
-     * @return StandaloneType|UnionType|NullableType|NoType|IntersectionType The corresponding type object
+     * @return PhpType The corresponding type object
      */
-    public function convert(?TypeNode $typeNode): StandaloneType|UnionType|NullableType|NoType|IntersectionType
+    public function convert(?TypeNode $typeNode): PhpType
     {
         if ($typeNode === null) {
             return new NoType();

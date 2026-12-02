@@ -2,11 +2,7 @@
 
 namespace StubTests\Framework\Parsers\Stubs\Types;
 
-use StubTests\Framework\Model\Types\IntersectionType;
-use StubTests\Framework\Model\Types\NoType;
-use StubTests\Framework\Model\Types\NullableType;
-use StubTests\Framework\Model\Types\StandaloneType;
-use StubTests\Framework\Model\Types\UnionType;
+use StubTests\Framework\Model\Types\PhpType;
 
 /**
  * Value object representing parsed type information from multiple sources.
@@ -20,7 +16,7 @@ class ParsedType
     /**
      * Type object from the actual PHP signature/declaration
      */
-    public StandaloneType|UnionType|NullableType|NoType|IntersectionType|null $typeFromSignature = null;
+    public ?PhpType $typeFromSignature = null;
 
     /**
      * Type extracted from PhpDoc (`@var`, `@param`, `@return`)

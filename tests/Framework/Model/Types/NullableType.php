@@ -2,7 +2,7 @@
 
 namespace StubTests\Framework\Model\Types;
 
-class NullableType
+class NullableType implements PhpType
 {
     private StandaloneType $basicType;
 
