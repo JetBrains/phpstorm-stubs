@@ -253,6 +253,12 @@ enum CheckType: string
     case CLASS_CONSTANTS_DEPRECATION = 'ClassConstantsDeprecationCheck';
 
     /**
+     * Class/interface/enum constant: the type declared in stubs differs from reflection, PHP 8.3+
+     * (typed class constants). Untyped stub constants are not compared.
+     */
+    case CLASS_CONSTANTS_TYPE = 'ClassConstantsTypeCheck';
+
+    /**
      * Validates that global constants from reflection exist in stubs.
      */
     case CONSTANT_EXISTS = 'ConstantExistsCheck';

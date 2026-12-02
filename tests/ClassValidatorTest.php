@@ -38,6 +38,7 @@ use StubTests\Framework\Validator\Classes\Methods\ClassAbstractMethodsCheck;
 use StubTests\Framework\Validator\Classes\Constants\ClassConstantsCheck;
 use StubTests\Framework\Validator\Classes\Constants\ClassConstantsValueCheck;
 use StubTests\Framework\Validator\Classes\Constants\ClassConstantsVisibilityCheck;
+use StubTests\Framework\Validator\Classes\Constants\ClassConstantsTypeCheck;
 use StubTests\Framework\Validator\Classes\TypeForbidden\ClassMethodsNullableTypeForbiddenCheck;
 use StubTests\Framework\Validator\Classes\TypeForbidden\ClassMethodsReturnTypeForbiddenCheck;
 use StubTests\Framework\Validator\Classes\TypeForbidden\ClassMethodsScalarTypeForbiddenCheck;
@@ -109,6 +110,7 @@ class ClassValidatorTest extends ValidatorTestBase
             'checkClassConstants' => new CheckDescriptor(ClassConstantsCheck::class, PhpVersions::EARLIEST, PhpVersions::LATEST, 'Class {entityId} constants check failed in PHP {phpVersion}'),
             'checkClassConstantsVisibility' => new CheckDescriptor(ClassConstantsVisibilityCheck::class, PhpVersions::EARLIEST, PhpVersions::LATEST, 'Class {entityId} constants visibility check failed in PHP {phpVersion}'),
             'checkClassConstantsDeprecation' => new CheckDescriptor(ClassConstantsDeprecationCheck::class, PhpVersions::PHP_8_4, PhpVersions::LATEST, 'Class {entityId} constants deprecation check failed in PHP {phpVersion}'),
+            'checkClassConstantsType' => new CheckDescriptor(ClassConstantsTypeCheck::class, PhpVersions::PHP_8_3, PhpVersions::LATEST, 'Class {entityId} constants type check failed in PHP {phpVersion}'),
             // Constant values are compared against reflection at the latest version only, so the
             // range matches ClassConstantsValueCheck::supports() rather than advertising 13.
             'checkClassConstantsValue' => new CheckDescriptor(ClassConstantsValueCheck::class, PhpVersions::LATEST, PhpVersions::LATEST, 'Class {entityId} constants value check failed in PHP {phpVersion}'),

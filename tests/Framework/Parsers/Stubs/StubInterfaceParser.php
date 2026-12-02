@@ -123,7 +123,7 @@ class StubInterfaceParser implements MultiEntityStubParserInterface
 
         // Constants
         foreach ($node->getConstants() as $constantNode) {
-            $constant = $this->constantParser->parseNode($constantNode, $imports);
+            $constant = $this->constantParser->parseNode($constantNode, $imports, $phpInterface->getNamespace());
             $phpInterface->addConstant($constant);
             StubConstantRegistry::register($phpInterface->getId() . '::' . $constant->getName(), $constant->getValue());
         }

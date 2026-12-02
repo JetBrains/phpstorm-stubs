@@ -3,6 +3,7 @@
 namespace StubTests\Framework\Model;
 
 use StubTests\Framework\Model\Access\AccessModifier;
+use StubTests\Framework\Model\Types\PhpType;
 
 class PHPClassConstant extends BasePHPElement
 {
@@ -11,6 +12,7 @@ class PHPClassConstant extends BasePHPElement
     private ?string $parentId = null;
     private AccessModifier $accessModifier = AccessModifier::PUBLIC;
     private bool $isFinal = false;
+    private ?PhpType $type = null;
 
     public function getValue(): mixed
     {
@@ -60,5 +62,18 @@ class PHPClassConstant extends BasePHPElement
     public function setIsFinal(bool $isFinal): void
     {
         $this->isFinal = $isFinal;
+    }
+
+    /**
+     * The declared type (PHP 8.3+), or null when the constant has none.
+     */
+    public function getType(): ?PhpType
+    {
+        return $this->type;
+    }
+
+    public function setType(?PhpType $type): void
+    {
+        $this->type = $type;
     }
 }

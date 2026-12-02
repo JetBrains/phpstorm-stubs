@@ -6,6 +6,7 @@ use PhpParser\Node\Const_;
 use PhpParser\Node\Stmt\ClassConst;
 use StubTests\Framework\Parsers\Stubs\Nodes\ConstantNode;
 use StubTests\Framework\Parsers\Stubs\Nodes\DocCommentNode;
+use StubTests\Framework\Parsers\Stubs\Nodes\TypeNode;
 
 /**
  * Adapter for nikic/php-parser Const_ nodes.
@@ -32,6 +33,14 @@ class NikicConstantNode implements ConstantNode
     public function getValue(): mixed
     {
         return self::resolveExprValue($this->constant->value);
+    }
+
+    public function getType(): ?TypeNode
+    {
+        if ($this->classConst->type === null) {
+            return null;
+        }
+        return new NikicTypeNode($this->classConst->type);
     }
 
     public function isPublic(): bool

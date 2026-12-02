@@ -19,6 +19,11 @@ interface ConstantNode
     public function getValue(): mixed;
 
     /**
+     * Get the declared type (PHP 8.3+), or null if the constant has none.
+     */
+    public function getType(): ?TypeNode;
+
+    /**
      * Check if the constant is public (PHP 7.1+).
      */
     public function isPublic(): bool;

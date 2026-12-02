@@ -126,6 +126,11 @@ trait SubEntitySerializerTrait
         if ($constant->isDeprecated()) {
             $data['isDeprecated'] = true;
         }
+        // Only written for a typed constant (PHP 8.3+), so older caches stay unchanged.
+        $type = $constant->getType()?->toString();
+        if ($type !== null && $type !== '') {
+            $data['type'] = $type;
+        }
 
         $this->enrichSerializedClassConstant($data, $constant);
 
@@ -240,6 +245,9 @@ trait SubEntitySerializerTrait
         });
         $constant->setIsFinal($data['isFinal'] ?? false);
         $constant->setDeprecated($data['isDeprecated'] ?? false);
+        if (isset($data['type'])) {
+            $constant->setType($this->parseType($data['type']));
+        }
 
         $this->enrichDeserializedClassConstant($constant, $data);
 

@@ -206,4 +206,35 @@ class StubClassConstantParserTest extends BaseTestCase
 
         self::assertFalse($class->getConstants()[0]->isDeprecated());
     }
+
+    public function testDeclaredTypeIsParsed(): void
+    {
+        $class = $this->classParser->parse("<?php\nclass IntlListFormatter {\n    public const int TYPE_AND = 0;\n    public const ?string LABEL = null;\n}");
+
+        self::assertSame('int', $class->getConstants()[0]->getType()?->toString());
+        self::assertSame('string|null', $class->getConstants()[1]->getType()?->toString());
+    }
+
+    public function testUntypedConstantHasNoType(): void
+    {
+        $class = $this->classParser->parse("<?php\nclass ZipArchive {\n    public const CREATE = 1;\n}");
+
+        self::assertNull($class->getConstants()[0]->getType());
+    }
+
+    public function testClassNameTypeIsResolvedAgainstTheNamespace(): void
+    {
+        $class = $this->classParser->parse("<?php\nnamespace Foo;\nclass Bar {\n    public const Baz|null DEFAULT = null;\n}");
+
+        self::assertSame('\\Foo\\Baz|null', $class->getConstants()[0]->getType()?->toString());
+    }
+
+    public function testInterfaceAndEnumConstantTypesAreParsed(): void
+    {
+        $interface = (new \StubTests\Framework\Parsers\Stubs\StubInterfaceParser())->parse("<?php\ninterface DateTimeInterface {\n    public const string ATOM = 'Y';\n}");
+        $enum = (new \StubTests\Framework\Parsers\Stubs\StubEnumParser())->parse("<?php\nenum Suit {\n    case Hearts;\n    public const int COUNT = 4;\n}");
+
+        self::assertSame('string', $interface->getConstants()[0]->getType()?->toString());
+        self::assertSame('int', $enum->getConstants()[0]->getType()?->toString());
+    }
 }

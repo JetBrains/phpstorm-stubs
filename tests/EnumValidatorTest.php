@@ -30,6 +30,7 @@ use StubTests\Framework\Validator\Classes\Methods\ClassMethodsParameterVariadicC
 use StubTests\Framework\Validator\Classes\Constants\ClassConstantsCheck;
 use StubTests\Framework\Validator\Classes\Constants\ClassConstantsValueCheck;
 use StubTests\Framework\Validator\Classes\Constants\ClassConstantsVisibilityCheck;
+use StubTests\Framework\Validator\Classes\Constants\ClassConstantsTypeCheck;
 use StubTests\Framework\Validator\Classes\Methods\ClassMethodsPhpDocConformsSignatureCheck;
 use StubTests\Framework\Storage\StubDataQueryInterface;
 use StubTests\Framework\Validator\Contracts\CheckDescriptor;
@@ -90,6 +91,7 @@ class EnumValidatorTest extends ValidatorTestBase
             'checkEnumConstants' => new CheckDescriptor(ClassConstantsCheck::class, PhpVersions::PHP_8_1, PhpVersions::LATEST, 'Enum {entityId} constants check failed in PHP {phpVersion}', $e),
             'checkEnumConstantsVisibility' => new CheckDescriptor(ClassConstantsVisibilityCheck::class, PhpVersions::PHP_8_1, PhpVersions::LATEST, 'Enum {entityId} constants visibility check failed in PHP {phpVersion}', $e),
             'checkEnumConstantsDeprecation' => new CheckDescriptor(ClassConstantsDeprecationCheck::class, PhpVersions::PHP_8_4, PhpVersions::LATEST, 'Enum {entityId} constants deprecation check failed in PHP {phpVersion}', $e),
+            'checkEnumConstantsType' => new CheckDescriptor(ClassConstantsTypeCheck::class, PhpVersions::PHP_8_3, PhpVersions::LATEST, 'Enum {entityId} constants type check failed in PHP {phpVersion}', $e),
             // Constant values are compared against reflection at the latest version only, so the
             // range matches ClassConstantsValueCheck::supports() rather than advertising 8.1+.
             'checkEnumConstantsValue' => new CheckDescriptor(ClassConstantsValueCheck::class, PhpVersions::LATEST, PhpVersions::LATEST, 'Enum {entityId} constants value check failed in PHP {phpVersion}', $e),
