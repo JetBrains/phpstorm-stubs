@@ -3,6 +3,8 @@
 namespace StubTests\Unit\Validator\Classes\Constants;
 
 use PHPUnit\Framework\Attributes\DataProvider;
+use StubTests\Framework\Model\Access\AccessModifier;
+use StubTests\Framework\Model\PHPClass;
 use StubTests\Framework\Model\PHPClassConstant;
 use StubTests\Framework\Parsers\Types\TypeStringParser;
 use StubTests\Framework\Runner\PhpVersionRange;
@@ -33,11 +35,11 @@ class ClassConstantsTypeCheckTest extends CheckTestCase
         parent::tearDown();
     }
 
-    public function testSupportsFromPhp83(): void
+    public function testSupportsEveryVersion(): void
     {
         $check = new ClassConstantsTypeCheck();
-        $this->assertFalse($check->supports(PhpVersions::PHP_8_2->value));
-        $this->assertTrue($check->supports(PhpVersions::PHP_8_3->value));
+        $this->assertTrue($check->supports(PhpVersions::EARLIEST->value));
+        $this->assertTrue($check->supports(PhpVersions::PHP_8_2->value));
         $this->assertTrue($check->supports(PhpVersions::LATEST->value));
     }
 
@@ -52,7 +54,6 @@ class ClassConstantsTypeCheckTest extends CheckTestCase
             'union in another order' => ['int|string', 'string|int'],
             'class name with and without leading backslash' => ['\\Foo\\Bar', 'Foo\\Bar'],
             'untyped in stubs is not reported' => ['int', null],
-            'untyped in reflection is not reported' => [null, 'int'],
             'untyped on both sides' => [null, null],
         ];
     }
@@ -85,11 +86,102 @@ class ClassConstantsTypeCheckTest extends CheckTestCase
         $this->assertSame([self::CLASS_ID . '::TARGET_CLASS' => $expectedMessage], $result->getFailures());
     }
 
-    public function testRunBelowPhp83ComparesNothing(): void
+    /**
+     * A stub type applies to every PHP version, so it must not be there while PHP has no type on an
+     * overridable constant: an untyped user override would look incompatible.
+     *
+     * @return array<string, array{string}>
+     */
+    public static function versionsWithoutReflectionType(): array
     {
-        $result = $this->runCheck('int', 'string', '8.2');
+        return [
+            'earliest version' => [PhpVersions::EARLIEST->value],
+            'before typed constants existed' => ['8.2'],
+            'typed constants exist, this one not yet' => ['8.3'],
+        ];
+    }
 
-        $this->assertFalse($result->hasFailures());
+    #[DataProvider('versionsWithoutReflectionType')]
+    public function testStubTypeOnOverridableUntypedConstantFails(string $phpVersion): void
+    {
+        $result = $this->runCheck(null, 'string', $phpVersion);
+
+        $this->assertSame(
+            [self::CLASS_ID . '::TARGET_CLASS' => "Constant \\Attribute::TARGET_CLASS has no type in PHP {$phpVersion} but 'string' in stubs;"
+                . ' it can be overridden there, so an untyped override would look incompatible (remove the type from the stub)'],
+            $result->getFailures()
+        );
+    }
+
+    public function testStubTypeOnFinalConstantPasses(): void
+    {
+        $reflConstant = $this->makeClassConstant('TARGET_CLASS', 1, isFinal: true);
+        $result = $this->runWithConstants($this->makeClass(self::CLASS_ID, constants: [$reflConstant]), '8.2');
+
+        $this->assertFalse($result->hasFailures(), implode('; ', $result->getFailures()));
+    }
+
+    public function testStubTypeOnPrivateConstantPasses(): void
+    {
+        $reflConstant = $this->makeClassConstant('TARGET_CLASS', 1, AccessModifier::PRIVATE);
+        $result = $this->runWithConstants($this->makeClass(self::CLASS_ID, constants: [$reflConstant]), '8.2');
+
+        $this->assertFalse($result->hasFailures(), implode('; ', $result->getFailures()));
+    }
+
+    public function testStubTypeOnConstantOfFinalClassPasses(): void
+    {
+        $reflClass = $this->makeClass(self::CLASS_ID, constants: [$this->typedConstant('TARGET_CLASS', null)], isFinal: true);
+        $result = $this->runWithConstants($reflClass, '8.2');
+
+        $this->assertFalse($result->hasFailures(), implode('; ', $result->getFailures()));
+    }
+
+    public function testStubTypeOnEnumConstantPasses(): void
+    {
+        $enumId = '\\RoundingMode';
+        // Not marked final on purpose: an enum cannot be extended whatever the flag says.
+        $reflEnum = $this->makeEnum($enumId, constants: [$this->typedConstant('X', null)]);
+        $stubEnum = $this->makeEnum($enumId, constants: [$this->typedConstant('X', 'int')]);
+        $stubs = $this->createMockStorageManager();
+        $stubs->method('getEnums')->willReturn([$stubEnum]);
+        $check = new ClassConstantsTypeCheck(
+            $this->createMockReflectionProviderWithEnums([$reflEnum]),
+            entityTypeConfig: EntityTypeConfig::forEnum()
+        );
+
+        $result = $check->run($stubs, $enumId, '8.2');
+
+        $this->assertFalse($result->hasFailures(), implode('; ', $result->getFailures()));
+    }
+
+    /**
+     * @return array<string, array{string, bool}>
+     */
+    public static function interfaceVersions(): array
+    {
+        return [
+            'interface constants cannot be overridden before 8.1' => ['8.0', false],
+            'interface constants can be overridden from 8.1' => ['8.1', true],
+        ];
+    }
+
+    #[DataProvider('interfaceVersions')]
+    public function testStubTypeOnUntypedInterfaceConstant(string $phpVersion, bool $expectFailure): void
+    {
+        $interfaceId = '\\DateTimeInterface';
+        $reflInterface = $this->makeInterface($interfaceId, constants: [$this->typedConstant('ATOM', null)]);
+        $stubInterface = $this->makeInterface($interfaceId, constants: [$this->typedConstant('ATOM', 'string')]);
+        $stubs = $this->createMockStorageManager();
+        $stubs->method('getInterfaces')->willReturn([$stubInterface]);
+        $check = new ClassConstantsTypeCheck(
+            $this->createMockReflectionProviderWithInterfaces([$reflInterface]),
+            entityTypeConfig: EntityTypeConfig::forInterface()
+        );
+
+        $result = $check->run($stubs, $interfaceId, $phpVersion);
+
+        $this->assertSame($expectFailure ? [$interfaceId . '::ATOM'] : [], array_keys($result->getFailures()));
     }
 
     public function testConstantMissingFromReflectionIsLeftToTheConstantsCheck(): void
@@ -159,6 +251,17 @@ class ClassConstantsTypeCheckTest extends CheckTestCase
         $stubClass = $this->makeClass(self::CLASS_ID, constants: [$this->typedConstant('TARGET_CLASS', $stubType)]);
 
         return (new ClassConstantsTypeCheck($this->createMockReflectionProviderWithClasses([$reflClass]), $registry))
+            ->run($this->stubsWithClasses([$stubClass]), self::CLASS_ID, $phpVersion);
+    }
+
+    /**
+     * Runs the check with the given reflection class against a stub that types TARGET_CLASS as int.
+     */
+    private function runWithConstants(PHPClass $reflClass, string $phpVersion)
+    {
+        $stubClass = $this->makeClass(self::CLASS_ID, constants: [$this->typedConstant('TARGET_CLASS', 'int')]);
+
+        return (new ClassConstantsTypeCheck($this->createMockReflectionProviderWithClasses([$reflClass])))
             ->run($this->stubsWithClasses([$stubClass]), self::CLASS_ID, $phpVersion);
     }
 

@@ -3,6 +3,7 @@
 namespace StubTests\Framework\Validator;
 
 use StubTests\Framework\Model\PHPClassConstant;
+use StubTests\Framework\Model\PHPClassLikeObject;
 use StubTests\Framework\Storage\StubDataQueryInterface;
 use StubTests\Framework\Validator\Contracts\CheckResultSet;
 use StubTests\Framework\Validator\KnownProblems\CheckType;
@@ -19,6 +20,9 @@ use StubTests\Framework\Validator\KnownProblems\CheckType;
  * Subclasses must implement:
  * - getCheckName(): the name used for known-problem lookups
  * - describeMismatch(): returns a failure message when the attribute differs, or null when it matches
+ *
+ * A subclass whose comparison also depends on the entity that holds the constant (e.g. whether it
+ * can be subclassed) overrides {@see describeMismatchInEntity()} instead.
  */
 abstract class AbstractConstantFlagCheck extends AbstractClassCheck
 {
@@ -34,6 +38,20 @@ abstract class AbstractConstantFlagCheck extends AbstractClassCheck
         PHPClassConstant $stubConstant,
         string $phpVersion
     ): ?string;
+
+    /**
+     * Same as {@see describeMismatch()}, with the reflection entity that holds the constant at
+     * $phpVersion. Delegates to describeMismatch() unless a subclass needs the entity.
+     */
+    protected function describeMismatchInEntity(
+        PHPClassLikeObject $reflEntity,
+        string $constantEntityId,
+        PHPClassConstant $reflConstant,
+        PHPClassConstant $stubConstant,
+        string $phpVersion
+    ): ?string {
+        return $this->describeMismatch($constantEntityId, $reflConstant, $stubConstant, $phpVersion);
+    }
 
     public function supports(string $phpVersion): bool
     {
@@ -96,7 +114,7 @@ abstract class AbstractConstantFlagCheck extends AbstractClassCheck
                 continue;
             }
 
-            $mismatchMessage = $this->describeMismatch($constantId, $reflMap[$name], $stubConstant, $phpVersion);
+            $mismatchMessage = $this->describeMismatchInEntity($reflEntity, $constantId, $reflMap[$name], $stubConstant, $phpVersion);
             if ($mismatchMessage !== null) {
                 $results->addFailure($constantId, $mismatchMessage);
                 $hasMismatch = true;
