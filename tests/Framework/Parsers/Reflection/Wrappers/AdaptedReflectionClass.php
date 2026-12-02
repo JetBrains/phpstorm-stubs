@@ -143,6 +143,33 @@ class AdaptedReflectionClass extends AbstractReflectionAdapter
         } else {
             $this->setData('getAttributes', []);
         }
+
+        $this->extractEnumBacking($reflectionObject);
+    }
+
+    /**
+     * Records an enum's backing type and its cases' backing values (PHP 8.1+).
+     *
+     * They live on ReflectionEnum, not ReflectionClass, so they are read through a ReflectionEnum
+     * built here. Pure enums and non-enums get null and an empty map. Nothing in this method is
+     * PHP 8 syntax: Stage 1 loads this class on every reflected version, down to 5.6.
+     */
+    protected function extractEnumBacking($reflectionObject)
+    {
+        $backingType = null;
+        $caseValues = [];
+        if (method_exists($reflectionObject, 'isEnum') && $reflectionObject->isEnum()) {
+            $enum = new \ReflectionEnum($reflectionObject->getName());
+            $type = $enum->getBackingType();
+            if ($type !== null) {
+                $backingType = (string)$type;
+                foreach ($enum->getCases() as $case) {
+                    $caseValues[$case->getName()] = $case->getBackingValue();
+                }
+            }
+        }
+        $this->setData('getBackingType', $backingType);
+        $this->setData('getCaseBackingValues', $caseValues);
     }
 
     // Implement ReflectionClass interface methods explicitly for IDE support
@@ -184,6 +211,27 @@ class AdaptedReflectionClass extends AbstractReflectionAdapter
     public function isEnum()
     {
         return $this->getData('isEnum', false);
+    }
+
+    /**
+     * The enum's backing type ('int' or 'string'), or null for a pure enum, a non-enum, or data
+     * collected before the backing type was recorded.
+     *
+     * @return string|null
+     */
+    public function getBackingType()
+    {
+        return $this->getData('getBackingType', null);
+    }
+
+    /**
+     * Backing value per case name; empty for a pure enum or a non-enum.
+     *
+     * @return array<string, int|string>
+     */
+    public function getCaseBackingValues()
+    {
+        return $this->getData('getCaseBackingValues', []);
     }
 
     public function isAbstract()

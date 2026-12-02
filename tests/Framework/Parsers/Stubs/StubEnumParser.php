@@ -122,6 +122,22 @@ class StubEnumParser implements MultiEntityStubParserInterface
         $caseNames = $node->getCaseNames();
         $phpEnum->setCases($caseNames);
 
+        // Backing. The stubs do not declare a backing type the way real code does (`enum E: string`):
+        // for PhpStorm they implement \BackedEnum (or only \UnitEnum for a pure enum) and write the
+        // case values. So an enum is backed if it implements \BackedEnum or declares a type, and its
+        // type is the declared one or else the one all its case values share. A case whose value
+        // cannot be resolved statically is left out, so EnumCaseValuesCheck reports it as missing.
+        $caseValues = array_filter($node->getCaseValues(), fn ($value) => $value !== null);
+        $declaredType = $node->getBackingType()?->toString();
+        $implementsBackedEnum = in_array(
+            '\\BackedEnum',
+            array_map(fn (PHPInterface $interface) => $interface->getId(), $phpEnum->getImplementedInterfaces()),
+            true
+        );
+        $phpEnum->setIsBacked($declaredType !== null || $implementsBackedEnum);
+        $phpEnum->setBackingType($declaredType !== null ? strtolower($declaredType) : ($implementsBackedEnum ? self::sharedValueType($caseValues) : null));
+        $phpEnum->setCaseValues($caseValues);
+
         // Register each case so a parameter default that references one
         // (e.g. `\Uri\UriComparisonMode::ExcludeFragment`) can still be resolved
         // when the declaring extension is not loaded in the cache-generating
@@ -164,5 +180,16 @@ class StubEnumParser implements MultiEntityStubParserInterface
         }
 
         return $enums;
+    }
+
+    /**
+     * 'int' or 'string' when every case value has that type, null when there are none or they mix.
+     *
+     * @param array<string, int|string> $caseValues
+     */
+    private static function sharedValueType(array $caseValues): ?string
+    {
+        $types = array_unique(array_map(fn ($value) => is_int($value) ? 'int' : 'string', $caseValues));
+        return count($types) === 1 ? reset($types) : null;
     }
 }

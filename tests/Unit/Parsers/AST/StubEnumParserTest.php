@@ -198,4 +198,89 @@ class StubEnumParserTest extends BaseTestCase
 
         self::assertSame(['UnitEnum' => '\UnitEnum'], $this->interfaceIds($source));
     }
+
+    public function testItReadsTheBackingTypeAndCaseValues()
+    {
+        $enum = $this->enumParser->parse("<?php\nenum AdjacentPosition: string { case BeforeBegin = 'beforebegin'; case AfterEnd = 'afterend'; }");
+
+        self::assertTrue($enum->isBacked());
+        self::assertSame('string', $enum->getBackingType());
+        self::assertSame(['BeforeBegin' => 'beforebegin', 'AfterEnd' => 'afterend'], $enum->getCaseValues());
+    }
+
+    public function testIntBackedCaseValuesStayIntegers()
+    {
+        $enum = $this->enumParser->parse("<?php\nenum Level: Int { case Low = 1; case Below = -1; }");
+
+        self::assertSame('int', $enum->getBackingType());
+        self::assertSame(['Low' => 1, 'Below' => -1], $enum->getCaseValues());
+    }
+
+    public function testPureEnumHasNoBackingTypeOrValues()
+    {
+        $enum = $this->enumParser->parse("<?php\nenum SortDirection { case Ascending; case Descending; }");
+
+        self::assertFalse($enum->isBacked());
+        self::assertNull($enum->getBackingType());
+        self::assertSame([], $enum->getCaseValues());
+    }
+
+    public function testStubConventionBackedEnumTakesItsTypeFromTheCaseValues()
+    {
+        // Stubs implement \BackedEnum for PhpStorm instead of declaring `enum PropertyHookType: string`.
+        $enum = $this->enumParser->parse("<?php\nenum PropertyHookType implements \\BackedEnum, \\UnitEnum { case Get = 'get'; case Set = 'set'; }");
+
+        self::assertTrue($enum->isBacked());
+        self::assertSame('string', $enum->getBackingType());
+        self::assertSame(['Get' => 'get', 'Set' => 'set'], $enum->getCaseValues());
+    }
+
+    public function testStubConventionIntBackedEnum()
+    {
+        $enum = $this->enumParser->parse("<?php\nenum Level implements \\BackedEnum { case Low = 1; case High = 2; }");
+
+        self::assertTrue($enum->isBacked());
+        self::assertSame('int', $enum->getBackingType());
+    }
+
+    public static function unsettledTypeProvider(): array
+    {
+        return [
+            'no case values' => ["<?php\nenum Kind implements \\BackedEnum { case A; }"],
+            'mixed case values' => ["<?php\nenum Kind implements \\BackedEnum { case A = 1; case B = 'b'; }"],
+        ];
+    }
+
+    #[\PHPUnit\Framework\Attributes\DataProvider('unsettledTypeProvider')]
+    public function testBackedEnumWhoseValuesDoNotSettleTheTypeIsBackedWithoutAType(string $source)
+    {
+        $enum = $this->enumParser->parse($source);
+
+        self::assertTrue($enum->isBacked());
+        self::assertNull($enum->getBackingType());
+    }
+
+    public function testUnitEnumOnlyIsPure()
+    {
+        $enum = $this->enumParser->parse("<?php\nenum SortDirection implements \\UnitEnum { case Ascending; }");
+
+        self::assertFalse($enum->isBacked());
+        self::assertNull($enum->getBackingType());
+    }
+
+    public function testBackedEnumImportedUnderItsShortNameIsRecognised()
+    {
+        // extractAndParseAll() resolves the file's imports, as the stubs cache build does.
+        [$enum] = $this->enumParser->extractAndParseAll("<?php\nnamespace Dom;\nuse BackedEnum;\nenum AdjacentPosition implements BackedEnum { case BeforeBegin = 'beforebegin'; }");
+
+        self::assertTrue($enum->isBacked());
+    }
+
+    public function testCaseValueThatIsNotALiteralIsLeftOut()
+    {
+        $enum = $this->enumParser->parse("<?php\nenum KeyType: int { case NotFound = Relay::REDIS_NOT_FOUND; case String = 1; }");
+
+        self::assertSame(['NotFound', 'String'], $enum->getCaseNames());
+        self::assertSame(['String' => 1], $enum->getCaseValues());
+    }
 }

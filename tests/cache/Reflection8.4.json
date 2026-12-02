@@ -117590,6 +117590,13 @@
             "BeforeEnd",
             "AfterEnd"
         ],
+        "backingType": "string",
+        "caseValues": {
+            "BeforeBegin": "beforebegin",
+            "AfterBegin": "afterbegin",
+            "BeforeEnd": "beforeend",
+            "AfterEnd": "afterend"
+        },
         "constants": [],
         "methods": [
             {
@@ -117668,6 +117675,8 @@
             "OpenClosed",
             "OpenOpen"
         ],
+        "backingType": null,
+        "caseValues": [],
         "constants": [],
         "methods": [
             {
@@ -117697,6 +117706,11 @@
             "Get",
             "Set"
         ],
+        "backingType": "string",
+        "caseValues": {
+            "Get": "get",
+            "Set": "set"
+        },
         "constants": [],
         "methods": [
             {
@@ -117779,6 +117793,8 @@
             "NegativeInfinity",
             "PositiveInfinity"
         ],
+        "backingType": null,
+        "caseValues": [],
         "constants": [],
         "methods": [
             {
@@ -117811,6 +117827,8 @@
             "Utility",
             "Background"
         ],
+        "backingType": null,
+        "caseValues": [],
         "constants": [],
         "methods": [
             {

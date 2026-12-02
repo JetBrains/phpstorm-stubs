@@ -87693,6 +87693,8 @@
             "OpenClosed",
             "OpenOpen"
         ],
+        "backingType": null,
+        "caseValues": [],
         "constants": [],
         "methods": [
             {

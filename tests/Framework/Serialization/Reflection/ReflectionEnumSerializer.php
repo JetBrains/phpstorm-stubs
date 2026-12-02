@@ -36,6 +36,8 @@ class ReflectionEnumSerializer implements EntityTypeSerializerInterface
         // Cases and constants were previously not serialized at all, so the reflection side
         // of EnumCasesCheck always compared against an empty list and could never fail.
         $data['cases'] = $entity->getCaseNames();
+        $data['backingType'] = $entity->getBackingType();
+        $data['caseValues'] = $entity->getCaseValues();
 
         $data['constants'] = [];
         foreach ($entity->getConstants() as $constant) {
@@ -65,6 +67,10 @@ class ReflectionEnumSerializer implements EntityTypeSerializerInterface
         $enum->setIsReadonly((bool)($data['isReadonly'] ?? false));
 
         $enum->setCases(isset($data['cases']) && is_array($data['cases']) ? $data['cases'] : []);
+        // Reflection knows the backing type exactly, so backed-ness is derived rather than stored.
+        $enum->setBackingType($data['backingType'] ?? null);
+        $enum->setIsBacked($enum->getBackingType() !== null);
+        $enum->setCaseValues(isset($data['caseValues']) && is_array($data['caseValues']) ? $data['caseValues'] : []);
 
         if (isset($data['constants']) && is_array($data['constants'])) {
             foreach ($data['constants'] as $constantData) {
