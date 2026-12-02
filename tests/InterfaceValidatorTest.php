@@ -24,6 +24,7 @@ use StubTests\Framework\Validator\Classes\Methods\ClassMethodsParameterVariadicC
 use StubTests\Framework\Validator\Classes\Constants\ClassConstantsCheck;
 use StubTests\Framework\Validator\Classes\Constants\ClassConstantsValueCheck;
 use StubTests\Framework\Validator\Classes\Constants\ClassConstantsVisibilityCheck;
+use StubTests\Framework\Validator\Classes\Constants\ClassConstantsTypeCheck;
 use StubTests\Framework\Validator\Classes\TypeForbidden\ClassMethodsNullableTypeForbiddenCheck;
 use StubTests\Framework\Validator\Classes\Methods\ClassMethodsPhpDocConformsSignatureCheck;
 use StubTests\Framework\Validator\Classes\TypeForbidden\ClassMethodsReturnTypeForbiddenCheck;
@@ -80,6 +81,7 @@ class InterfaceValidatorTest extends ValidatorTestBase
             'checkInterfaceConstants' => new CheckDescriptor(ClassConstantsCheck::class, PhpVersions::EARLIEST, PhpVersions::LATEST, 'Interface {entityId} constants check failed in PHP {phpVersion}', $i),
             'checkInterfaceConstantsVisibility' => new CheckDescriptor(ClassConstantsVisibilityCheck::class, PhpVersions::EARLIEST, PhpVersions::LATEST, 'Interface {entityId} constants visibility check failed in PHP {phpVersion}', $i),
             'checkInterfaceConstantsDeprecation' => new CheckDescriptor(ClassConstantsDeprecationCheck::class, PhpVersions::PHP_8_4, PhpVersions::LATEST, 'Interface {entityId} constants deprecation check failed in PHP {phpVersion}', $i),
+            'checkInterfaceConstantsType' => new CheckDescriptor(ClassConstantsTypeCheck::class, PhpVersions::PHP_8_3, PhpVersions::LATEST, 'Interface {entityId} constants type check failed in PHP {phpVersion}', $i),
             // Constant values are compared against reflection at the latest version only, so the
             // range matches ClassConstantsValueCheck::supports() rather than advertising 13.
             'checkInterfaceConstantsValue' => new CheckDescriptor(ClassConstantsValueCheck::class, PhpVersions::LATEST, PhpVersions::LATEST, 'Interface {entityId} constants value check failed in PHP {phpVersion}', $i),

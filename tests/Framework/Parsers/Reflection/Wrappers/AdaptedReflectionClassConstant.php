@@ -43,6 +43,15 @@ class AdaptedReflectionClassConstant extends AbstractReflectionAdapter
         $docComment = $reflectionObject->getDocComment();
         $this->setData('getDocComment', $docComment !== false ? $docComment : false);
 
+        // Typed class constants (PHP 8.3+). Stored as an adapted type, like a property's type.
+        if (method_exists($reflectionObject, 'hasType') && $reflectionObject->hasType()) {
+            $this->setData('hasType', true);
+            $this->setData('getType', new AdaptedReflectionType($reflectionObject->getType()));
+        } else {
+            $this->setData('hasType', false);
+            $this->setData('getType', null);
+        }
+
         // Extract attributes (PHP 8.0+)
         if (method_exists($reflectionObject, 'getAttributes')) {
             try {
@@ -102,6 +111,16 @@ class AdaptedReflectionClassConstant extends AbstractReflectionAdapter
     public function isEnumCase()
     {
         return $this->getData('isEnumCase', false);
+    }
+
+    public function hasType()
+    {
+        return $this->getData('hasType', false);
+    }
+
+    public function getType()
+    {
+        return $this->getData('getType');
     }
 
     public function getDocComment()

@@ -10,11 +10,12 @@ use StubTests\Framework\Parsers\Stubs\Versions\DefaultAvailableVersionParser;
 use StubTests\Framework\Parsers\Stubs\Versions\DeprecationParser;
 use StubTests\Framework\Model\PHPClassConstant;
 use StubTests\Framework\Parsers\Stubs\Nodes\ConstantNode;
+use StubTests\Framework\Parsers\Stubs\Types\TypeNodeConverter;
 
 /**
  * Parses ConstantNode AST nodes into PHPClassConstant domain objects.
  * Extracts all constant metadata: name, visibility modifiers (PHP 7.1+), final flag (PHP 8.1+),
- * and version availability from @since/@removed PhpDoc tags and PhpStormStubsElementAvailable attributes.
+ * declared type (PHP 8.3+), and version availability from @since/@removed PhpDoc tags and PhpStormStubsElementAvailable attributes.
  */
 class StubClassConstantParser
 {
@@ -35,10 +36,11 @@ class StubClassConstantParser
      * Parses a constant AST node into PHPClassConstant domain object.
      *
      * @param ConstantNode $node    The constant AST node
-     * @param array        $imports Map of import aliases to fully qualified names
+     * @param array        $imports   Map of import aliases to fully qualified names
+     * @param string       $namespace Namespace of the declaring class, to resolve a class-name type
      * @return PHPClassConstant
      */
-    public function parseNode(ConstantNode $node, array $imports = []): PHPClassConstant
+    public function parseNode(ConstantNode $node, array $imports = [], string $namespace = '\\'): PHPClassConstant
     {
         $constant = new PHPClassConstant();
         $constant->setName($node->getName());
@@ -54,6 +56,11 @@ class StubClassConstantParser
         $constant->setValue($node->getValue());
         // Final flag (PHP 8.1+)
         $constant->setIsFinal($node->isFinal());
+        // Declared type (PHP 8.3+). Left null when the stub declares none: the stubs type only some
+        // constants, and ClassConstantsTypeCheck compares just the declared ones.
+        if ($node->getType() !== null) {
+            $constant->setType((new TypeNodeConverter($imports, $namespace))->convert($node->getType()));
+        }
 
         // Parse version availability from PhpDoc + attributes
         $parsedPhpDoc = $this->phpDocParser->parseElementPhpDoc($node->getDocComment());

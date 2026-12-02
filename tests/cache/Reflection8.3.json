@@ -3174,49 +3174,57 @@
                 "name": "TARGET_CLASS",
                 "value": 1,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "TARGET_FUNCTION",
                 "value": 2,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "TARGET_METHOD",
                 "value": 4,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "TARGET_PROPERTY",
                 "value": 8,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "TARGET_CLASS_CONSTANT",
                 "value": 16,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "TARGET_PARAMETER",
                 "value": 32,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "TARGET_ALL",
                 "value": 63,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "IS_REPEATABLE",
                 "value": 64,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             }
         ],
         "parentClass": null,
@@ -57827,97 +57835,113 @@
                 "name": "BZ2",
                 "value": 8192,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "GZ",
                 "value": 4096,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "NONE",
                 "value": 0,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "PHAR",
                 "value": 1,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "TAR",
                 "value": 2,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ZIP",
                 "value": 3,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "COMPRESSED",
                 "value": 61440,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "PHP",
                 "value": 0,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "PHPS",
                 "value": 1,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "MD5",
                 "value": 1,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "OPENSSL",
                 "value": 16,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "OPENSSL_SHA256",
                 "value": 17,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "OPENSSL_SHA512",
                 "value": 18,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "SHA1",
                 "value": 2,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "SHA256",
                 "value": 3,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "SHA512",
                 "value": 4,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             }
         ],
         "parentClass": "RecursiveDirectoryIterator",
@@ -61627,7 +61651,8 @@
                 "name": "__BIGGEST_ALIGNMENT__",
                 "value": 16,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             }
         ],
         "parentClass": null,
@@ -61877,229 +61902,267 @@
                 "name": "TYPE_VOID",
                 "value": 0,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "TYPE_FLOAT",
                 "value": 1,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "TYPE_DOUBLE",
                 "value": 2,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "TYPE_LONGDOUBLE",
                 "value": 3,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "TYPE_UINT8",
                 "value": 4,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "TYPE_SINT8",
                 "value": 5,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "TYPE_UINT16",
                 "value": 6,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "TYPE_SINT16",
                 "value": 7,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "TYPE_UINT32",
                 "value": 8,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "TYPE_SINT32",
                 "value": 9,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "TYPE_UINT64",
                 "value": 10,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "TYPE_SINT64",
                 "value": 11,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "TYPE_ENUM",
                 "value": 12,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "TYPE_BOOL",
                 "value": 13,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "TYPE_CHAR",
                 "value": 14,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "TYPE_POINTER",
                 "value": 15,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "TYPE_FUNC",
                 "value": 16,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "TYPE_ARRAY",
                 "value": 17,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "TYPE_STRUCT",
                 "value": 18,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ATTR_CONST",
                 "value": 1,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ATTR_INCOMPLETE_TAG",
                 "value": 2,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ATTR_VARIADIC",
                 "value": 4,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ATTR_INCOMPLETE_ARRAY",
                 "value": 8,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ATTR_VLA",
                 "value": 16,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ATTR_UNION",
                 "value": 32,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ATTR_PACKED",
                 "value": 64,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ATTR_MS_STRUCT",
                 "value": 128,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ATTR_GCC_STRUCT",
                 "value": 256,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ABI_DEFAULT",
                 "value": 0,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ABI_CDECL",
                 "value": 1,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ABI_FASTCALL",
                 "value": 2,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ABI_THISCALL",
                 "value": 3,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ABI_STDCALL",
                 "value": 4,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ABI_PASCAL",
                 "value": 5,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ABI_REGISTER",
                 "value": 6,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ABI_MS",
                 "value": 7,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ABI_SYSV",
                 "value": 8,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ABI_VECTORCALL",
                 "value": 9,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             }
         ],
         "parentClass": null,
@@ -85442,655 +85505,764 @@
                 "name": "CREATE",
                 "value": 1,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "EXCL",
                 "value": 2,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "CHECKCONS",
                 "value": 4,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "OVERWRITE",
                 "value": 8,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "RDONLY",
                 "value": 16,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "FL_NOCASE",
                 "value": 1,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "FL_NODIR",
                 "value": 2,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "FL_COMPRESSED",
                 "value": 4,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "FL_UNCHANGED",
                 "value": 8,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "FL_RECOMPRESS",
                 "value": 16,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "FL_ENCRYPTED",
                 "value": 32,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "FL_OVERWRITE",
                 "value": 8192,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "FL_LOCAL",
                 "value": 256,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "FL_CENTRAL",
                 "value": 512,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "FL_ENC_GUESS",
                 "value": 0,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "FL_ENC_RAW",
                 "value": 64,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "FL_ENC_STRICT",
                 "value": 128,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "FL_ENC_UTF_8",
                 "value": 2048,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "FL_ENC_CP437",
                 "value": 4096,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "FL_OPEN_FILE_NOW",
                 "value": 1073741824,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "CM_DEFAULT",
                 "value": -1,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "CM_STORE",
                 "value": 0,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "CM_SHRINK",
                 "value": 1,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "CM_REDUCE_1",
                 "value": 2,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "CM_REDUCE_2",
                 "value": 3,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "CM_REDUCE_3",
                 "value": 4,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "CM_REDUCE_4",
                 "value": 5,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "CM_IMPLODE",
                 "value": 6,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "CM_DEFLATE",
                 "value": 8,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "CM_DEFLATE64",
                 "value": 9,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "CM_PKWARE_IMPLODE",
                 "value": 10,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "CM_BZIP2",
                 "value": 12,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "CM_LZMA",
                 "value": 14,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "CM_LZMA2",
                 "value": 33,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "CM_ZSTD",
                 "value": 93,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "CM_XZ",
                 "value": 95,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "CM_TERSE",
                 "value": 18,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "CM_LZ77",
                 "value": 19,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "CM_WAVPACK",
                 "value": 97,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "CM_PPMD",
                 "value": 98,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_OK",
                 "value": 0,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_MULTIDISK",
                 "value": 1,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_RENAME",
                 "value": 2,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_CLOSE",
                 "value": 3,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_SEEK",
                 "value": 4,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_READ",
                 "value": 5,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_WRITE",
                 "value": 6,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_CRC",
                 "value": 7,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_ZIPCLOSED",
                 "value": 8,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_NOENT",
                 "value": 9,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_EXISTS",
                 "value": 10,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_OPEN",
                 "value": 11,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_TMPOPEN",
                 "value": 12,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_ZLIB",
                 "value": 13,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_MEMORY",
                 "value": 14,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_CHANGED",
                 "value": 15,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_COMPNOTSUPP",
                 "value": 16,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_EOF",
                 "value": 17,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_INVAL",
                 "value": 18,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_NOZIP",
                 "value": 19,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_INTERNAL",
                 "value": 20,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_INCONS",
                 "value": 21,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_REMOVE",
                 "value": 22,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_DELETED",
                 "value": 23,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_ENCRNOTSUPP",
                 "value": 24,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_RDONLY",
                 "value": 25,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_NOPASSWD",
                 "value": 26,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_WRONGPASSWD",
                 "value": 27,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_OPNOTSUPP",
                 "value": 28,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_INUSE",
                 "value": 29,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_TELL",
                 "value": 30,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_COMPRESSED_DATA",
                 "value": 31,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_CANCELLED",
                 "value": 32,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_DATA_LENGTH",
                 "value": 33,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "ER_NOT_ALLOWED",
                 "value": 34,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "AFL_RDONLY",
                 "value": 2,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "AFL_IS_TORRENTZIP",
                 "value": 4,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "AFL_WANT_TORRENTZIP",
                 "value": 8,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "AFL_CREATE_OR_KEEP_FILE_FOR_EMPTY_ARCHIVE",
                 "value": 16,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "OPSYS_DOS",
                 "value": 0,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "OPSYS_AMIGA",
                 "value": 1,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "OPSYS_OPENVMS",
                 "value": 2,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "OPSYS_UNIX",
                 "value": 3,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "OPSYS_VM_CMS",
                 "value": 4,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "OPSYS_ATARI_ST",
                 "value": 5,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "OPSYS_OS_2",
                 "value": 6,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "OPSYS_MACINTOSH",
                 "value": 7,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "OPSYS_Z_SYSTEM",
                 "value": 8,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "OPSYS_CPM",
                 "value": 9,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "OPSYS_WINDOWS_NTFS",
                 "value": 10,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "OPSYS_MVS",
                 "value": 11,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "OPSYS_VSE",
                 "value": 12,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "OPSYS_ACORN_RISC",
                 "value": 13,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "OPSYS_VFAT",
                 "value": 14,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "OPSYS_ALTERNATE_MVS",
                 "value": 15,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "OPSYS_BEOS",
                 "value": 16,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "OPSYS_TANDEM",
                 "value": 17,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "OPSYS_OS_400",
                 "value": 18,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "OPSYS_OS_X",
                 "value": 19,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "OPSYS_DEFAULT",
                 "value": 3,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "EM_NONE",
                 "value": 0,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "EM_TRAD_PKWARE",
                 "value": 1,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "EM_AES_128",
                 "value": 257,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "EM_AES_192",
                 "value": 258,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "EM_AES_256",
                 "value": 259,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "EM_UNKNOWN",
                 "value": 65535,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "LIBZIP_VERSION",
                 "value": "1.12.1",
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "string"
             },
             {
                 "name": "LENGTH_TO_END",
                 "value": 0,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             },
             {
                 "name": "LENGTH_UNCHECKED",
                 "value": -2,
                 "visibility": "public",
-                "isFinal": false
+                "isFinal": false,
+                "type": "int"
             }
         ],
         "parentClass": null,

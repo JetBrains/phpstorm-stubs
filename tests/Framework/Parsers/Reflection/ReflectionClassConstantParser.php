@@ -12,6 +12,13 @@ use StubTests\Framework\Parsers\Parser;
  */
 class ReflectionClassConstantParser implements Parser
 {
+    private ReflectionTypeParser $typeParser;
+
+    public function __construct(?ReflectionTypeParser $typeParser = null)
+    {
+        $this->typeParser = $typeParser ?? new ReflectionTypeParser();
+    }
+
     public function canParse($object): bool
     {
         return false;
@@ -52,6 +59,11 @@ class ReflectionClassConstantParser implements Parser
             $hasIsDeprecated = method_exists($object, 'isDeprecated')
                 || (method_exists($object, 'hasMethod') && $object->hasMethod('isDeprecated'));
             $constant->setDeprecated($hasIsDeprecated && (bool)$object->isDeprecated());
+            // Typed class constants are PHP 8.3+; an untyped constant, or an adapter collected by
+            // an older runtime (or mocked without these methods), keeps the null type.
+            if (method_exists($object, 'hasType') && $object->hasType() && $object->getType() !== null) {
+                $constant->setType($this->typeParser->parse($object->getType()));
+            }
         } else {
             if (!is_array($object) || empty($object)) {
                 throw new \InvalidArgumentException('ReflectionClassConstantParser::parse() expects a non-empty array or an adapted reflection object');

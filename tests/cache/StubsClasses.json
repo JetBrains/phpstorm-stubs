@@ -98162,6 +98162,7 @@
                 "value": 1,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -98171,6 +98172,7 @@
                 "value": 2,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -98180,6 +98182,7 @@
                 "value": 4,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -98189,6 +98192,7 @@
                 "value": 8,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -98198,6 +98202,7 @@
                 "value": 16,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -98207,6 +98212,7 @@
                 "value": 32,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -128022,6 +128028,7 @@
                 "value": 8,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -200144,6 +200151,7 @@
                 "value": 0,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -200153,6 +200161,7 @@
                 "value": 1,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -200162,6 +200171,7 @@
                 "value": 2,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -200171,6 +200181,7 @@
                 "value": 0,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -200180,6 +200191,7 @@
                 "value": 1,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -200189,6 +200201,7 @@
                 "value": 2,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -200414,6 +200427,7 @@
                 "value": 0,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -200423,6 +200437,7 @@
                 "value": 1,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -200432,6 +200447,7 @@
                 "value": 2,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -200441,6 +200457,7 @@
                 "value": 3,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -200450,6 +200467,7 @@
                 "value": 0,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -200459,6 +200477,7 @@
                 "value": 1,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -200468,6 +200487,7 @@
                 "value": 2,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -200477,6 +200497,7 @@
                 "value": 3,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -202088,6 +202109,7 @@
                 "value": 0,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -202097,6 +202119,7 @@
                 "value": 1,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -202106,6 +202129,7 @@
                 "value": 2,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -202115,6 +202139,7 @@
                 "value": 3,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -202124,6 +202149,7 @@
                 "value": 4,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -202133,6 +202159,7 @@
                 "value": 5,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -202142,6 +202169,7 @@
                 "value": 6,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -202151,6 +202179,7 @@
                 "value": 7,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -202160,6 +202189,7 @@
                 "value": 8,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -202169,6 +202199,7 @@
                 "value": 9,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -202178,6 +202209,7 @@
                 "value": 10,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -202187,6 +202219,7 @@
                 "value": 11,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -264632,6 +264665,7 @@
                 "value": 1000,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -264641,6 +264675,7 @@
                 "value": 1001,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -264650,6 +264685,7 @@
                 "value": 1002,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -264659,6 +264695,7 @@
                 "value": 1003,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -264668,6 +264705,7 @@
                 "value": 1004,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -264677,6 +264715,7 @@
                 "value": 1005,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -264686,6 +264725,7 @@
                 "value": 1006,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -264735,6 +264775,7 @@
                 "value": 1000,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -264744,6 +264785,7 @@
                 "value": 1001,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -264753,6 +264795,7 @@
                 "value": 1002,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -264762,6 +264805,7 @@
                 "value": 1003,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -264771,6 +264815,7 @@
                 "value": 1004,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -264780,6 +264825,7 @@
                 "value": 1005,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -264789,6 +264835,7 @@
                 "value": 1006,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -264798,6 +264845,7 @@
                 "value": 1007,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -264847,6 +264895,7 @@
                 "value": 1000,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -264856,6 +264905,7 @@
                 "value": 1001,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -264865,6 +264915,7 @@
                 "value": 1002,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -264874,6 +264925,7 @@
                 "value": 1003,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": "8.4",
                 "deprecatedSinceVersion": null
@@ -264883,6 +264935,7 @@
                 "value": 1004,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": "8.4",
                 "deprecatedSinceVersion": null
@@ -264892,6 +264945,7 @@
                 "value": 1005,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": "8.4",
                 "deprecatedSinceVersion": null
@@ -264901,6 +264955,7 @@
                 "value": 1003,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -264910,6 +264965,7 @@
                 "value": 20,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -264919,6 +264975,7 @@
                 "value": 1004,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -264928,6 +264985,7 @@
                 "value": 1005,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -264937,6 +264995,7 @@
                 "value": 1006,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -264946,6 +265005,7 @@
                 "value": 1007,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -264955,6 +265015,7 @@
                 "value": 1008,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -264964,6 +265025,7 @@
                 "value": 1009,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -264973,6 +265035,7 @@
                 "value": 1010,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -264982,6 +265045,7 @@
                 "value": 1011,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -264991,6 +265055,7 @@
                 "value": 1012,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -265000,6 +265065,7 @@
                 "value": 1013,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -265009,6 +265075,7 @@
                 "value": 1014,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -265039,6 +265106,7 @@
                 "value": 1000,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -265048,6 +265116,7 @@
                 "value": 1001,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -265057,6 +265126,7 @@
                 "value": 0,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -265066,6 +265136,7 @@
                 "value": 1,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -265075,6 +265146,7 @@
                 "value": 2,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -265755,6 +265827,7 @@
                 "value": 1000,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -265764,6 +265837,7 @@
                 "value": 1001,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -265773,6 +265847,7 @@
                 "value": 1002,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": "8.6",
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -265783,6 +265858,7 @@
                 "visibility": "public",
                 "isFinal": false,
                 "isDeprecated": true,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": "8.5"
@@ -265793,6 +265869,7 @@
                 "visibility": "public",
                 "isFinal": false,
                 "isDeprecated": true,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": "8.5"
@@ -265803,6 +265880,7 @@
                 "visibility": "public",
                 "isFinal": false,
                 "isDeprecated": true,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": "8.5"
@@ -265813,6 +265891,7 @@
                 "visibility": "public",
                 "isFinal": false,
                 "isDeprecated": true,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": "8.5"
@@ -265823,6 +265902,7 @@
                 "visibility": "public",
                 "isFinal": false,
                 "isDeprecated": true,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": "8.5"
@@ -266257,6 +266337,7 @@
                 "value": 2048,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -266266,6 +266347,7 @@
                 "value": 1,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -266275,6 +266357,7 @@
                 "value": 2,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -266284,6 +266367,7 @@
                 "value": 4,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -266293,6 +266377,7 @@
                 "value": 1000,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -266302,6 +266387,7 @@
                 "value": 1001,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -266311,6 +266397,7 @@
                 "value": 1002,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": null,
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -336640,6 +336727,7 @@
                 "value": 8,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": "8.4",
                 "removedVersion": null,
                 "deprecatedSinceVersion": null
@@ -336649,6 +336737,7 @@
                 "value": 16,
                 "visibility": "public",
                 "isFinal": false,
+                "type": "int",
                 "sinceVersion": "8.4",
                 "removedVersion": null,
                 "deprecatedSinceVersion": null

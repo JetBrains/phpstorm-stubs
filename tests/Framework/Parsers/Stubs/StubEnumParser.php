@@ -106,7 +106,7 @@ class StubEnumParser implements MultiEntityStubParserInterface
 
         // Constants
         foreach ($node->getConstants() as $constantNode) {
-            $constant = $this->constantParser->parseNode($constantNode, $imports);
+            $constant = $this->constantParser->parseNode($constantNode, $imports, $phpEnum->getNamespace());
             $phpEnum->addConstant($constant);
             StubConstantRegistry::register($phpEnum->getId() . '::' . $constant->getName(), $constant->getValue());
         }

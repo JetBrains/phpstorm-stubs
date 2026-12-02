@@ -852,4 +852,35 @@ class ReflectionEntitySerializerTest extends TestCase
 
         self::assertSame(['One' => '1'], $restored->getCaseValues());
     }
+
+    public function testClassConstantTypeSurvivesARoundtrip(): void
+    {
+        $restored = $this->serializer->deserialize($this->serializer->serialize($this->classWithConstantOfType('int|string')));
+
+        self::assertSame('int|string', $restored->getConstants()[0]->getType()?->toString());
+    }
+
+    public function testUntypedClassConstantWritesNoType(): void
+    {
+        $data = $this->serializer->serialize($this->classWithConstantOfType(null));
+
+        self::assertArrayNotHasKey('type', $data['constants'][0]);
+        self::assertNull($this->serializer->deserialize($data)->getConstants()[0]->getType());
+    }
+
+    private function classWithConstantOfType(?string $type): PHPClass
+    {
+        $constant = new PHPClassConstant();
+        $constant->setName('TYPE_AND');
+        $constant->setValue(0);
+        if ($type !== null) {
+            $constant->setType((new \StubTests\Framework\Parsers\Types\TypeStringParser())->parse($type, static fn (string $name): string => $name));
+        }
+        $class = new PHPClass();
+        $class->setName('IntlListFormatter');
+        $class->setNamespace('\\');
+        $class->setId('\\IntlListFormatter');
+        $class->addConstant($constant);
+        return $class;
+    }
 }
