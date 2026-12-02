@@ -3,18 +3,14 @@
 namespace StubTests\Framework\Model;
 
 use StubTests\Framework\Model\Access\AccessModifier;
-use StubTests\Framework\Model\Types\IntersectionType;
-use StubTests\Framework\Model\Types\NoType;
-use StubTests\Framework\Model\Types\NullableType;
-use StubTests\Framework\Model\Types\StandaloneType;
-use StubTests\Framework\Model\Types\UnionType;
+use StubTests\Framework\Model\Types\PhpType;
 
 class PHPProperty extends BasePHPElement
 {
     private ?AccessModifier $accessModifier = null;
     private bool $isStatic = false;
     private bool $isReadonly = false;
-    private StandaloneType|UnionType|NullableType|NoType|IntersectionType|null $type = null;
+    private ?PhpType $type = null;
     private mixed $defaultValue = null;
     private bool $hasDefaultValue = false;
     private bool $defaultValueResolved = true;
@@ -49,12 +45,12 @@ class PHPProperty extends BasePHPElement
         $this->isReadonly = $isReadonly;
     }
 
-    public function setTypeFromSignature(StandaloneType|UnionType|NullableType|NoType|IntersectionType $type): void
+    public function setTypeFromSignature(PhpType $type): void
     {
         $this->type = $type;
     }
 
-    public function getType(): StandaloneType|UnionType|NullableType|NoType|IntersectionType|null
+    public function getType(): ?PhpType
     {
         return $this->type;
     }

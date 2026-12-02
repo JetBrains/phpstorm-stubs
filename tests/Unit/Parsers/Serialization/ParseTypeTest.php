@@ -3,6 +3,7 @@
 namespace StubTests\Unit\Parsers\Serialization;
 
 use PHPUnit\Framework\TestCase;
+use StubTests\Framework\Model\Types\PhpType;
 use StubTests\Framework\Model\Types\IntersectionType;
 use StubTests\Framework\Model\Types\NoType;
 use StubTests\Framework\Model\Types\NullableType;
@@ -17,7 +18,7 @@ class ParseTypeTestHelper
 {
     use SerializerUtilsTrait;
 
-    public function parse(?string $typeStr): StandaloneType|UnionType|NullableType|NoType|IntersectionType
+    public function parse(?string $typeStr): PhpType
     {
         return $this->parseType($typeStr);
     }
@@ -25,11 +26,11 @@ class ParseTypeTestHelper
 
 class ParseTypeTest extends TestCase
 {
-    private \StubTests\Unit\Parsers\Serialization\ParseTypeTestHelper $helper;
+    private ParseTypeTestHelper $helper;
 
     protected function setUp(): void
     {
-        $this->helper = new \StubTests\Unit\Parsers\Serialization\ParseTypeTestHelper();
+        $this->helper = new ParseTypeTestHelper();
     }
 
     // ------------------------------------------------------------------

@@ -2,7 +2,7 @@
 
 namespace StubTests\Framework\Model\Types;
 
-class NoType
+class NoType implements PhpType
 {
     public function toString(): string
     {

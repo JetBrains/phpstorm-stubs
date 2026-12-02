@@ -2,6 +2,7 @@
 
 namespace StubTests\Framework\Parsers\Types;
 
+use StubTests\Framework\Model\Types\PhpType;
 use StubTests\Framework\Model\Types\IntersectionType;
 use StubTests\Framework\Model\Types\NoType;
 use StubTests\Framework\Model\Types\NullableType;
@@ -35,7 +36,7 @@ class TypeStringParser
      * @param string   $typeString  The type string to parse
      * @param callable $resolveName  fn(string $leafName): string — resolves a single leaf name
      */
-    public function parse(string $typeString, callable $resolveName): StandaloneType|UnionType|NullableType|NoType|IntersectionType
+    public function parse(string $typeString, callable $resolveName): PhpType
     {
         if ($typeString === '') {
             return new NoType();

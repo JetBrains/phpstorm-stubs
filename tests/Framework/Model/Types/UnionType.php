@@ -2,7 +2,7 @@
 
 namespace StubTests\Framework\Model\Types;
 
-class UnionType
+class UnionType implements PhpType
 {
     /** @var array<StandaloneType|IntersectionType> */
     private array $types = [];

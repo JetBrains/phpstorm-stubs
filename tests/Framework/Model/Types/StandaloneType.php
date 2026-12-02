@@ -2,7 +2,7 @@
 
 namespace StubTests\Framework\Model\Types;
 
-class StandaloneType
+class StandaloneType implements PhpType
 {
     private string $typeName;
 

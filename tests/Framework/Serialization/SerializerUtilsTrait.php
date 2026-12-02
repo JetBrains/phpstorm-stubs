@@ -2,11 +2,7 @@
 
 namespace StubTests\Framework\Serialization;
 
-use StubTests\Framework\Model\Types\IntersectionType;
-use StubTests\Framework\Model\Types\NoType;
-use StubTests\Framework\Model\Types\NullableType;
-use StubTests\Framework\Model\Types\StandaloneType;
-use StubTests\Framework\Model\Types\UnionType;
+use StubTests\Framework\Model\Types\PhpType;
 use StubTests\Framework\Parsers\Types\TypeStringParser;
 
 /**
@@ -88,7 +84,7 @@ trait SerializerUtilsTrait
      * the correct type object. Leaf names are used verbatim — see {@see TypeStringParser}
      * for the grammar handled.
      */
-    protected function parseType(?string $typeStr): StandaloneType|UnionType|NullableType|NoType|IntersectionType
+    protected function parseType(?string $typeStr): PhpType
     {
         $this->typeStringParser ??= new TypeStringParser();
         return $this->typeStringParser->parse($typeStr ?? '', static fn (string $name): string => $name);

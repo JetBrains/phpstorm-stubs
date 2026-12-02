@@ -2,6 +2,7 @@
 
 namespace StubTests\Framework\Parsers\Reflection;
 
+use StubTests\Framework\Model\Types\PhpType;
 use StubTests\Framework\Model\Types\IntersectionType;
 use StubTests\Framework\Model\Types\NoType;
 use StubTests\Framework\Model\Types\NullableType;
@@ -24,7 +25,7 @@ class ReflectionTypeParser
      * Parse a ReflectionType (or AdaptedReflectionType) into our type model
      *
      * @param \ReflectionType|object|null $reflectionType The reflection type object to parse
-     * @return StandaloneType|UnionType|NullableType|NoType|IntersectionType Returns our type model representation
+     * @return PhpType Returns our type model representation
      */
     public function parse($reflectionType)
     {

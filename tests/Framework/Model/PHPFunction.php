@@ -2,25 +2,21 @@
 
 namespace StubTests\Framework\Model;
 
-use StubTests\Framework\Model\Types\IntersectionType;
-use StubTests\Framework\Model\Types\NoType;
-use StubTests\Framework\Model\Types\NullableType;
-use StubTests\Framework\Model\Types\StandaloneType;
-use StubTests\Framework\Model\Types\UnionType;
+use StubTests\Framework\Model\Types\PhpType;
 
 class PHPFunction extends PHPNamespacedElement
 {
-    protected StandaloneType|UnionType|NullableType|NoType|IntersectionType|null $returnTypesFromSignature = null;
+    protected ?PhpType $returnTypesFromSignature = null;
     protected bool $isDeprecated = false;
     protected array $parameters = [];
     protected bool $hasTentativeReturnType = false;
 
-    public function getReturnTypeFromSignature(): StandaloneType|UnionType|NullableType|NoType|IntersectionType|null
+    public function getReturnTypeFromSignature(): ?PhpType
     {
         return $this->returnTypesFromSignature;
     }
 
-    public function setReturnTypeFromSignature(StandaloneType|UnionType|NullableType|NoType|IntersectionType $returnTypesFromSignature): void
+    public function setReturnTypeFromSignature(PhpType $returnTypesFromSignature): void
     {
         $this->returnTypesFromSignature = $returnTypesFromSignature;
     }
