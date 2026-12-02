@@ -528,6 +528,9 @@ abstract class CheckTestCase extends TestCase
         array $cases = [],
         ?string $namespace = null,
         bool $isFinal = false,
+        ?string $backingType = null,
+        array $caseValues = [],
+        ?bool $isBacked = null,
     ): PHPEnum {
         $enum = new PHPEnum();
         $enum->setId($id);
@@ -542,6 +545,10 @@ abstract class CheckTestCase extends TestCase
             $enum->setNamespace($namespace);
         }
         $enum->setIsFinal($isFinal);
+        // Backed whenever a type is given, unless the test says otherwise (a stub backed with no settled type).
+        $enum->setIsBacked($isBacked ?? $backingType !== null);
+        $enum->setBackingType($backingType);
+        $enum->setCaseValues($caseValues);
         return $enum;
     }
 

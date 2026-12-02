@@ -163,6 +163,16 @@ enum CheckType: string
     case ENUM_CASES = 'EnumCasesCheck';
 
     /**
+     * Validates that an enum's backing type (pure, int or string) in stubs matches reflection.
+     */
+    case ENUM_BACKING_TYPE = 'EnumBackingTypeCheck';
+
+    /**
+     * Validates that each enum case's backing value in stubs matches reflection, strictly.
+     */
+    case ENUM_CASE_VALUES = 'EnumCaseValuesCheck';
+
+    /**
      * Validates that the `final` modifier in stubs matches reflection.
      * Reused for classes and enums via EntityTypeConfig; the check reports this
      * name regardless of entity type, so known problems for enums are keyed by

@@ -17,6 +17,7 @@ use StubTests\Framework\Parsers\Stubs\Nodes\TypeNode;
 class NikicEnumNode implements EnumNode
 {
     use NikicClassLikeNameTrait;
+    use NikicExprValueResolverTrait;
     private Enum_ $enum;
     private string $namespace = '\\';
 
@@ -57,6 +58,18 @@ class NikicEnumNode implements EnumNode
             }
         }
         return $caseNames;
+    }
+
+    public function getCaseValues(): array
+    {
+        $caseValues = [];
+        foreach ($this->enum->stmts as $stmt) {
+            if ($stmt instanceof EnumCase && $stmt->expr !== null) {
+                $value = self::resolveExprValue($stmt->expr);
+                $caseValues[$stmt->name->toString()] = is_int($value) || is_string($value) ? $value : null;
+            }
+        }
+        return $caseValues;
     }
 
     public function getMethods(): array

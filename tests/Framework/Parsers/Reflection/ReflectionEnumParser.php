@@ -77,6 +77,10 @@ class ReflectionEnumParser implements Parser
             }
         }
         $parsedEnum->setCases($caseNames);
+        $parsedEnum->setBackingType($object->getBackingType());
+        $parsedEnum->setIsBacked($object->getBackingType() !== null);
+        // An adapter mocked without these returns null, hence the fallback.
+        $parsedEnum->setCaseValues($object->getCaseBackingValues() ?? []);
         foreach ($object->getInterfaces() ?? [] as $interface) {
             $parsedEnum->addImplementedInterface($this->interfaceParser->parse($interface));
         }

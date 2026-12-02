@@ -2853,7 +2853,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "HALF",
@@ -2861,7 +2862,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "FULL",
@@ -2869,7 +2871,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
@@ -2906,7 +2909,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "S3",
@@ -2914,7 +2918,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "AZURE_BLOB",
@@ -2922,7 +2927,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
@@ -3132,7 +3138,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "MAJORITY",
@@ -3140,7 +3147,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "MAJORITY_AND_PERSIST_TO_ACTIVE",
@@ -3148,7 +3156,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "PERSIST_TO_MAJORITY",
@@ -3156,7 +3165,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
@@ -3179,7 +3189,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "VALUE_ONLY",
@@ -3187,7 +3198,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "NO_EVICTION",
@@ -3195,7 +3207,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "NOT_RECENTLY_USED",
@@ -3203,7 +3216,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
@@ -4027,7 +4041,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "PHASES",
@@ -4035,7 +4050,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "TIMINGS",
@@ -4043,7 +4059,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
@@ -4117,7 +4134,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "REQUEST_PLUS",
@@ -4125,7 +4143,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "STATEMENT_PLUS",
@@ -4133,7 +4152,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
@@ -4516,7 +4536,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "ANSI",
@@ -4524,7 +4545,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "SIMPLE",
@@ -4532,7 +4554,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
@@ -4789,7 +4812,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "LAST",
@@ -4797,7 +4821,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
@@ -4820,7 +4845,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "MIN",
@@ -4828,7 +4854,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "MAX",
@@ -4836,7 +4863,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
@@ -4859,7 +4887,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "STRING",
@@ -4867,7 +4896,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "NUMBER",
@@ -4875,7 +4905,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "DATE",
@@ -4883,7 +4914,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
@@ -4906,7 +4938,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "MAGMA",
@@ -4914,7 +4947,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
@@ -4937,7 +4971,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "UPSERT",
@@ -4945,7 +4980,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "INSERT",
@@ -4953,7 +4989,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
@@ -5078,7 +5115,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "REQUEST_PLUS",
@@ -5086,7 +5124,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "UPDATE_AFTER",
@@ -5094,7 +5133,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
@@ -5168,7 +5208,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "DESCENDING",
@@ -5176,7 +5217,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
@@ -5335,7 +5377,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "LOADED",
@@ -5343,7 +5386,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "NOT_AVAILABLE",
@@ -5351,7 +5395,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
@@ -5880,7 +5925,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": "7.2",
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "COOKIE",
@@ -5888,15 +5934,18 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": "7.2",
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "ISO8601",
                 "value": "Y-m-d\\TH:i:sO",
                 "visibility": "public",
                 "isFinal": false,
+                "isDeprecated": true,
                 "sinceVersion": "7.2",
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "ISO8601_EXPANDED",
@@ -5904,7 +5953,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": "8.2",
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "RFC822",
@@ -5912,7 +5962,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": "7.2",
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "RFC850",
@@ -5920,7 +5971,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": "7.2",
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "RFC1036",
@@ -5928,7 +5980,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": "7.2",
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "RFC1123",
@@ -5936,7 +5989,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": "7.2",
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "RFC2822",
@@ -5944,7 +5998,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": "7.2",
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "RFC3339",
@@ -5952,7 +6007,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": "7.2",
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "RFC3339_EXTENDED",
@@ -5960,15 +6016,18 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": "7.2",
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "RFC7231",
                 "value": "D, d M Y H:i:s \\G\\M\\T",
                 "visibility": "public",
                 "isFinal": false,
+                "isDeprecated": true,
                 "sinceVersion": "7.2",
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": "8.5"
             },
             {
                 "name": "RSS",
@@ -5976,7 +6035,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": "7.2",
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "W3C",
@@ -5984,7 +6044,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": "7.2",
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
@@ -11074,7 +11135,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "LEVEL_CRITICAL",
@@ -11082,7 +11144,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "LEVEL_WARNING",
@@ -11090,7 +11153,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "LEVEL_MESSAGE",
@@ -11098,7 +11162,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "LEVEL_INFO",
@@ -11106,7 +11171,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "LEVEL_DEBUG",
@@ -11114,7 +11180,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": [
@@ -13566,7 +13633,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "POLL_IN",
@@ -13574,7 +13642,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "POLL_OUT",
@@ -13582,7 +13651,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "POLL_INOUT",
@@ -13590,7 +13660,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "POLL_REMOVE",
@@ -13598,7 +13669,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []
@@ -14180,7 +14252,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "RUNTIME",
@@ -14188,7 +14261,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "CONNECTION_FAILED",
@@ -14196,7 +14270,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "IO",
@@ -14204,7 +14279,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "ESCAPE",
@@ -14212,7 +14288,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "UNINITIALIZED",
@@ -14220,7 +14297,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "BAD_METHODCALL",
@@ -14228,7 +14306,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "SQL",
@@ -14236,7 +14315,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             },
             {
                 "name": "DOMAIN",
@@ -14244,7 +14324,8 @@
                 "visibility": "public",
                 "isFinal": false,
                 "sinceVersion": null,
-                "removedVersion": null
+                "removedVersion": null,
+                "deprecatedSinceVersion": null
             }
         ],
         "parentInterfaces": []

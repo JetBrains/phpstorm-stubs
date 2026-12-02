@@ -115097,7 +115097,7 @@
         "sinceVersion": null,
         "removedVersion": null,
         "deprecatedSinceVersion": null,
-        "returnTypeFromPhpDoc": "int",
+        "returnTypeFromPhpDoc": "int|false",
         "languageLevelTypes": null,
         "defaultType": null,
         "parameters": [
@@ -191412,7 +191412,7 @@
         "sinceVersion": "5.5",
         "removedVersion": null,
         "deprecatedSinceVersion": null,
-        "returnTypeFromPhpDoc": "string|false|null",
+        "returnTypeFromPhpDoc": "string",
         "languageLevelTypes": {
             "8.0": "string"
         },

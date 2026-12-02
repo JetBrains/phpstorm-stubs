@@ -43,6 +43,9 @@ class PHPEnumSerializer implements EntityTypeSerializerInterface
 
         // Serialize cases
         $data['cases'] = $entity->getCaseNames();
+        $data['isBacked'] = $entity->isBacked();
+        $data['backingType'] = $entity->getBackingType();
+        $data['caseValues'] = $entity->getCaseValues();
 
         // Serialize constants
         $data['constants'] = [];
@@ -95,6 +98,9 @@ class PHPEnumSerializer implements EntityTypeSerializerInterface
 
         // Deserialize cases
         $enum->setCases(isset($data['cases']) && is_array($data['cases']) ? $data['cases'] : []);
+        $enum->setIsBacked((bool)($data['isBacked'] ?? false));
+        $enum->setBackingType($data['backingType'] ?? null);
+        $enum->setCaseValues(isset($data['caseValues']) && is_array($data['caseValues']) ? $data['caseValues'] : []);
 
         // Deserialize constants
         if (isset($data['constants']) && is_array($data['constants'])) {

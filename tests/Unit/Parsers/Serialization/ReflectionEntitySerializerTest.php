@@ -818,4 +818,38 @@ class ReflectionEntitySerializerTest extends TestCase
 
         self::assertArrayNotHasKey('isDeprecated', $data['constants'][0]);
     }
+
+    public function testEnumBackingTypeAndCaseValuesSurviveARoundtrip(): void
+    {
+        $enum = new PHPEnum();
+        $enum->setName('Level');
+        $enum->setNamespace('\\');
+        $enum->setId('\\Level');
+        $enum->setCases(['Low', 'High']);
+        $enum->setIsBacked(true);
+        $enum->setBackingType('int');
+        $enum->setCaseValues(['Low' => 1, 'High' => 2]);
+
+        $restored = $this->serializer->deserialize($this->serializer->serialize($enum));
+
+        self::assertTrue($restored->isBacked());
+        self::assertSame('int', $restored->getBackingType());
+        self::assertSame(['Low' => 1, 'High' => 2], $restored->getCaseValues());
+    }
+
+    public function testStringCaseValueThatLooksNumericStaysAString(): void
+    {
+        $enum = new PHPEnum();
+        $enum->setName('Code');
+        $enum->setNamespace('\\');
+        $enum->setId('\\Code');
+        $enum->setCases(['One']);
+        $enum->setBackingType('string');
+        $enum->setCaseValues(['One' => '1']);
+
+        $json = json_encode($this->serializer->serialize($enum));
+        $restored = $this->serializer->deserialize(json_decode($json, true));
+
+        self::assertSame(['One' => '1'], $restored->getCaseValues());
+    }
 }

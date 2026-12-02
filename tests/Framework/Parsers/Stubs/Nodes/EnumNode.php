@@ -36,6 +36,14 @@ interface EnumNode
     public function getCaseNames(): array;
 
     /**
+     * Get the value of each case that declares one, keyed by case name. A value that is not a
+     * literal (e.g. a constant reference) cannot be resolved statically and maps to null.
+     *
+     * @return array<string, int|string|null>
+     */
+    public function getCaseValues(): array;
+
+    /**
      * Get the enum methods.
      *
      * @return MethodNode[]

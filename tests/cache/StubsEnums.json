@@ -17,6 +17,14 @@
             "BeforeEnd",
             "AfterEnd"
         ],
+        "isBacked": true,
+        "backingType": "string",
+        "caseValues": {
+            "BeforeBegin": "beforebegin",
+            "AfterBegin": "afterbegin",
+            "BeforeEnd": "beforeend",
+            "AfterEnd": "afterend"
+        },
         "constants": [],
         "methods": [
             {
@@ -135,6 +143,9 @@
             "EventPorts",
             "WSAPoll"
         ],
+        "isBacked": false,
+        "backingType": null,
+        "caseValues": [],
         "constants": [],
         "methods": [
             {
@@ -217,6 +228,9 @@
             "OneShot",
             "EdgeTriggered"
         ],
+        "isBacked": false,
+        "backingType": null,
+        "caseValues": [],
         "constants": [],
         "methods": [],
         "interfaces": [
@@ -240,6 +254,9 @@
             "Int8",
             "PackedBit"
         ],
+        "isBacked": false,
+        "backingType": null,
+        "caseValues": [],
         "constants": [],
         "methods": [],
         "interfaces": []
@@ -263,6 +280,9 @@
             "UserInitiated",
             "UserInteractive"
         ],
+        "isBacked": false,
+        "backingType": null,
+        "caseValues": [],
         "constants": [],
         "methods": [
             {
@@ -304,6 +324,12 @@
             "Get",
             "Set"
         ],
+        "isBacked": true,
+        "backingType": "string",
+        "caseValues": {
+            "Get": "get",
+            "Set": "set"
+        },
         "constants": [],
         "methods": [
             {
@@ -420,6 +446,9 @@
             "OpenClosed",
             "OpenOpen"
         ],
+        "isBacked": false,
+        "backingType": null,
+        "caseValues": [],
         "constants": [],
         "methods": [
             {
@@ -467,6 +496,9 @@
             "Stream",
             "Vectorset"
         ],
+        "isBacked": true,
+        "backingType": "int",
+        "caseValues": [],
         "constants": [],
         "methods": [],
         "interfaces": []
@@ -493,6 +525,9 @@
             "NegativeInfinity",
             "PositiveInfinity"
         ],
+        "isBacked": false,
+        "backingType": null,
+        "caseValues": [],
         "constants": [],
         "methods": [
             {
@@ -535,6 +570,9 @@
             "CommentTerm",
             "Replace"
         ],
+        "isBacked": false,
+        "backingType": null,
+        "caseValues": [],
         "constants": [],
         "methods": [
             {
@@ -580,6 +618,9 @@
             "Ucd",
             "None"
         ],
+        "isBacked": false,
+        "backingType": null,
+        "caseValues": [],
         "constants": [],
         "methods": [
             {
@@ -627,6 +668,9 @@
             "DontPrintUnits",
             "ExtendedIndex"
         ],
+        "isBacked": false,
+        "backingType": null,
+        "caseValues": [],
         "constants": [],
         "methods": [
             {
@@ -669,6 +713,9 @@
             "Ascii",
             "Hex"
         ],
+        "isBacked": false,
+        "backingType": null,
+        "caseValues": [],
         "constants": [],
         "methods": [
             {
@@ -710,6 +757,9 @@
             "Ascending",
             "Descending"
         ],
+        "isBacked": false,
+        "backingType": null,
+        "caseValues": [],
         "constants": [],
         "methods": [],
         "interfaces": [
@@ -808,6 +858,9 @@
             "UserspaceInvalidReturn",
             "UserspaceCallFailed"
         ],
+        "isBacked": false,
+        "backingType": null,
+        "caseValues": [],
         "constants": [],
         "methods": [],
         "interfaces": [
@@ -831,6 +884,9 @@
             "Exception",
             "Silent"
         ],
+        "isBacked": false,
+        "backingType": null,
+        "caseValues": [],
         "constants": [],
         "methods": [],
         "interfaces": [
@@ -856,6 +912,9 @@
             "Terminating",
             "All"
         ],
+        "isBacked": false,
+        "backingType": null,
+        "caseValues": [],
         "constants": [],
         "methods": [],
         "interfaces": [
@@ -880,6 +939,9 @@
             "IpVFuture",
             "RegisteredName"
         ],
+        "isBacked": false,
+        "backingType": null,
+        "caseValues": [],
         "constants": [],
         "methods": [],
         "interfaces": [
@@ -904,6 +966,9 @@
             "NetworkPathReference",
             "Uri"
         ],
+        "isBacked": false,
+        "backingType": null,
+        "caseValues": [],
         "constants": [],
         "methods": [],
         "interfaces": [
@@ -926,6 +991,9 @@
             "IncludeFragment",
             "ExcludeFragment"
         ],
+        "isBacked": false,
+        "backingType": null,
+        "caseValues": [],
         "constants": [],
         "methods": [
             {
@@ -970,6 +1038,9 @@
             "Opaque",
             "Empty"
         ],
+        "isBacked": false,
+        "backingType": null,
+        "caseValues": [],
         "constants": [],
         "methods": [],
         "interfaces": [
@@ -1000,6 +1071,9 @@
             "FormQuery",
             "Fragment"
         ],
+        "isBacked": false,
+        "backingType": null,
+        "caseValues": [],
         "constants": [],
         "methods": [],
         "interfaces": [
@@ -1049,6 +1123,9 @@
             "FileInvalidWindowsDriveLetter",
             "FileInvalidWindowsDriveLetterHost"
         ],
+        "isBacked": false,
+        "backingType": null,
+        "caseValues": [],
         "constants": [],
         "methods": [
             {
