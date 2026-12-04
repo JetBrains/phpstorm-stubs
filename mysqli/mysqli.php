@@ -313,7 +313,7 @@ class mysqli
      *
      * Opens a connection to the MySQL Server.
      *
-     * @link https://php.net/manual/en/function.mysqli-connect.php
+     * @link https://www.php.net/manual/en/mysqli.construct.php
      * @param string|null $hostname [optional]
      * @param string|null $username [optional]
      * @param string|null $password [optional]
@@ -879,7 +879,7 @@ class mysqli
     public function set_charset(#[LanguageLevelTypeAware(['8.0' => 'string'], default: '')] $charset): bool {}
 
     /**
-     * @link https://php.net/manual/en/function.mysqli-set-opt
+     * @link https://www.php.net/manual/en/mysqli.options.php
      * @param int $option
      * @param string|int $value
      */
@@ -2517,7 +2517,7 @@ function mysqli_prepare(mysqli $mysql, string $query): mysqli_stmt|false {}
 
 /**
  * Enables or disables internal report functions
- * @link https://php.net/manual/en/function.mysqli-report.php
+ * @link https://php-legacy-docs.zend.com/manual/php5/en/function.mysqli-report
  * @param int $flags <p>
  * <table>
  * Supported flags
@@ -3120,7 +3120,7 @@ function mysqli_client_encoding(mysqli $mysql): string {}
 
 /**
  * Alias of <b>mysqli_real_escape_string</b>
- * @link https://php.net/manual/en/function.mysqli-escape-string.php
+ * @link https://www.php.net/manual/en/mysqli.real-escape-string.php
  * @param mysqli $mysql A link identifier returned by mysqli_connect() or mysqli_init()
  * @param string $string The string to be escaped
  * @return string
@@ -3175,7 +3175,7 @@ function mysqli_send_long_data(mysqli_stmt $statement, int $param_num, string $d
 
 /**
  * Alias of <b>mysqli_options</b>
- * @link https://php.net/manual/en/function.mysqli-set-opt.php
+ * @link https://www.php.net/manual/en/mysqli.options.php
  * @param mysqli $mysql A link identifier returned by mysqli_connect() or mysqli_init()
  * @param int $option
  * @param string|int $value

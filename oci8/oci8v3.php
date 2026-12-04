@@ -370,7 +370,7 @@ class OCICollection
 /**
  * (PHP 7.2 &gt;= 7.2.14, PHP 8, PHP 7 &gt;= 7.3.1, PHP 8, PECL OCI8 &gt;= 2.2.0)<br/>
  * Sets a millisecond timeout for database calls
- * @link https://php.net/manual/en/function.oci-set-call-timout.php
+ * @link https://www.php.net/manual/en/function.oci-set-call-timeout.php
  * @param resource $connection <p>An Oracle connection identifier,
  * returned by {@see oci_connect}, {@see oci_pconnect},
  * or {@see oci_new_connect}.</p>

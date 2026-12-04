@@ -694,7 +694,8 @@ class Memcached
     /**
      * (PECL memcached &gt;= 0.1.0)<br/>
      * Create a Memcached instance
-     * @link https://php.net/manual/en/memcached.construct.php, https://github.com/php-memcached-dev/php-memcached/blob/v3.1.5/php_memcached.c
+     * @link https://www.php.net/manual/en/memcached.construct.php
+     * @link https://github.com/php-memcached-dev/php-memcached/blob/v3.1.5/php_memcached.c
      * @param string $persistent_id [optional]
      * @param callable $on_new_object_cb [optional]
      * @param string $connection_str [optional]

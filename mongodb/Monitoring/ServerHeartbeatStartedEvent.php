@@ -38,7 +38,7 @@ final class ServerHeartbeatStartedEvent
 
     /**
      * Returns whether the heartbeat used a streaming protocol
-     * @link https://www.php.net/manual/en/mongodb-driver-monitoring-serverheartbeatstartedevent.isstreaming.php
+     * @link https://www.php.net/manual/en/mongodb-driver-monitoring-serverheartbeatstartedevent.isawaited.php
      */
     final public function isAwaited(): bool {}
 

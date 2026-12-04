@@ -241,23 +241,14 @@ final class Yaf_Application
     public function clearLastError() {}
 
     /**
-     * @link https://secure.php.net/manual/en/yaf-application.destruct.php
+     * @link https://php-legacy-docs.zend.com/manual/php5/en/yaf-application.destruct
      */
     public function __destruct() {}
 
-    /**
-     * @link https://secure.php.net/manual/en/yaf-application.clone.php
-     */
     private function __clone() {}
 
-    /**
-     * @link https://secure.php.net/manual/en/yaf-application.sleep.php
-     */
     private function __sleep() {}
 
-    /**
-     * @link https://secure.php.net/manual/en/yaf-application.wakeup.php
-     */
     private function __wakeup() {}
 }
 
@@ -329,19 +320,10 @@ final class Yaf_Dispatcher
      */
     private function __construct() {}
 
-    /**
-     * @link https://secure.php.net/manual/en/yaf-dispatcher.clone.php
-     */
     private function __clone() {}
 
-    /**
-     * @link https://secure.php.net/manual/en/yaf-dispatcher.sleep.php
-     */
     private function __sleep() {}
 
-    /**
-     * @link https://secure.php.net/manual/en/yaf-dispatcher.wakeup.php
-     */
     private function __wakeup() {}
 
     /**
@@ -620,19 +602,10 @@ class Yaf_Loader
      */
     private function __construct() {}
 
-    /**
-     * @link https://secure.php.net/manual/en/yaf-loader.clone.php
-     */
     private function __clone() {}
 
-    /**
-     * @link https://secure.php.net/manual/en/yaf-loader.sleep.php
-     */
     private function __sleep() {}
 
-    /**
-     * @link https://secure.php.net/manual/en/yaf-loader.wakeup.php
-     */
     private function __wakeup() {}
 
     /**
@@ -762,9 +735,6 @@ final class Yaf_Registry
      */
     private function __construct() {}
 
-    /**
-     * @link https://secure.php.net/manual/en/yaf-registry.clone.php
-     */
     private function __clone() {}
 
     /**
@@ -835,19 +805,10 @@ final class Yaf_Session implements Iterator, ArrayAccess, Countable
      */
     private function __construct() {}
 
-    /**
-     * @link https://secure.php.net/manual/en/yaf-session.clone.php
-     */
     private function __clone() {}
 
-    /**
-     * @link https://secure.php.net/manual/en/yaf-session.sleep.php
-     */
     private function __sleep() {}
 
-    /**
-     * @link https://secure.php.net/manual/en/yaf-session.wakeup.php
-     */
     private function __wakeup() {}
 
     /**
@@ -1310,9 +1271,6 @@ abstract class Yaf_Controller_Abstract
      */
     public function __construct($request, $response, $view, ?array $args = null) {}
 
-    /**
-     * @link https://secure.php.net/manual/en/yaf-controller-abstract.clone.php
-     */
     private function __clone() {}
 }
 
@@ -1958,13 +1916,10 @@ abstract class Yaf_Response_Abstract
     public function __construct() {}
 
     /**
-     * @link https://secure.php.net/manual/en/yaf-response-abstract.destruct.php
+     * @link https://php-legacy-docs.zend.com/manual/php5/en/yaf-response-abstract.destruct
      */
     public function __destruct() {}
 
-    /**
-     * @link https://secure.php.net/manual/en/yaf-response-abstract.clone.php
-     */
     private function __clone() {}
 
     /**
@@ -2287,7 +2242,7 @@ class Yaf_Request_Simple extends Yaf_Request_Abstract
      * <p>
      * This method depends on the request header: HTTP_X_REQUESTED_WITH, some Javascript library doesn't set this header while doing Ajax request
      * </p>
-     * @link https://secure.php.net/manual/en/yaf-request-simple.isxmlhttprequest.php
+     * @link https://php-legacy-docs.zend.com/manual/php5/en/yaf-request-simple.isxmlhttprequest
      *
      * @return bool Always returns false for Yaf_Request_Simple
      */
