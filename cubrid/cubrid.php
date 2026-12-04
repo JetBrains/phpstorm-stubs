@@ -1046,7 +1046,6 @@ function cubrid_db_name($result, $index) {}
 /**
  * (PHP 5, CUBRID &gt;= 8.3.1)<br/>
  * Get result data
- * @link https://php.net/manual/en/function.cubrid-db-parameter.php
  * @param resource $conn_identifier <p>
  * The CUBRID connection. If the connection identifier is not specified,
  * the last link opened by cubrid_connect() is assumed.
@@ -1113,7 +1112,6 @@ function cubrid_set_query_timeout($req_identifier, $timeout) {}
 /**
  * (PHP 5, CUBRID &gt;= 8.3.0)<br/>
  * Get the class name using OID
- * @link https://php.net/manual/en/function.cubrid-tablename.php
  * @param resource $conn_identifier <p>
  * Connection identifier.
  * </p>
@@ -1781,7 +1779,6 @@ function cubrid_seq_put($conn_identifier, $oid, $attr_name, $index, $seq_element
 /**
  * (PHP 5, CUBRID &gt;= 8.3.0)<br/>
  * Insert a single element to set type column using OID
- * @link https://php.net/manual/en/function.cubrid-seq-add.php
  * @param resource $conn_identifier <p>
  * Connection identifier.
  * </p>

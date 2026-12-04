@@ -1237,7 +1237,7 @@ class RedisCluster
      *
      * @return  RedisCluster|int|false     the set's cardinality
      * @throws  RedisClusterException
-     * @link    https://redis.io/commands/zsize
+     * @link    https://redis.io/commands/zcard
      * @example
      * <pre>
      * $redisCluster->zAdd('key', 0, 'val0');
@@ -5107,7 +5107,6 @@ class RedisCluster
      * @return RedisCluster|array|false An array with rate limiting information, or false on failure.
      * @throws RedisClusterException
      * @see gcra()
-     * @link https://redis.io/commands/gcra
      * @example $redisCluster->gcra('user:123', 10, 100, 3600);
      */
     public function gcra(string $key, int $maxBurst, int $requestsPerPeriod, int $period, int $tokens = 0): RedisCluster|array|false {}

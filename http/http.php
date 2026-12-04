@@ -22,9 +22,6 @@ class HttpResponseException extends HttpException {}
 class HttpUrlException extends HttpException {}
 class HttpQueryStringException extends HttpException {}
 
-/**
- * @link https://php.net/manual/en/class.httpdeflatestream.php
- */
 class HttpDeflateStream
 {
     public const TYPE_GZIP = 16;
@@ -45,7 +42,6 @@ class HttpDeflateStream
     /**
      * (PECL pecl_http &gt;= 0.21.0)<br/>
      * HttpDeflateStream class constructor
-     * @link https://php.net/manual/en/function.httpdeflatestream-construct.php
      * @param int $flags [optional] <p>
      * initialization flags
      * </p>
@@ -55,7 +51,6 @@ class HttpDeflateStream
     /**
      * (PECL pecl_http &gt;= 0.21.0)<br/>
      * Update deflate stream
-     * @link https://php.net/manual/en/function.httpdeflatestream-update.php
      * @param string $data <p>
      * data to deflate
      * </p>
@@ -66,7 +61,6 @@ class HttpDeflateStream
     /**
      * (PECL pecl_http &gt;= 0.21.0)<br/>
      * Flush deflate stream
-     * @link https://php.net/manual/en/function.httpdeflatestream-flush.php
      * @param string $data [optional] <p>
      * more data to deflate
      * </p>
@@ -77,7 +71,6 @@ class HttpDeflateStream
     /**
      * (PECL pecl_http &gt;= 0.21.0)<br/>
      * Finalize deflate stream
-     * @link https://php.net/manual/en/function.httpdeflatestream-finish.php
      * @param string $data [optional] <p>
      * data to deflate
      * </p>
@@ -88,7 +81,6 @@ class HttpDeflateStream
     /**
      * (PECL pecl_http &gt;= 1.4.0)<br/>
      * HttpDeflateStream class factory
-     * @link https://php.net/manual/en/function.httpdeflatestream-factory.php
      * @param int $flags [optional] <p>
      * initialization flags
      * </p>
@@ -100,9 +92,6 @@ class HttpDeflateStream
     public static function factory($flags = null, $class_name = null) {}
 }
 
-/**
- * @link https://php.net/manual/en/class.httpinflatestream.php
- */
 class HttpInflateStream
 {
     public const FLUSH_NONE = 0;
@@ -112,7 +101,6 @@ class HttpInflateStream
     /**
      * (PECL pecl_http &gt;= 1.0.0)<br/>
      * HttpInflateStream class constructor
-     * @link https://php.net/manual/en/function.httpinflatestream-construct.php
      * @param int $flags [optional] <p>
      * initialization flags
      * </p>
@@ -122,7 +110,6 @@ class HttpInflateStream
     /**
      * (PECL pecl_http &gt;= 0.21.0)<br/>
      * Update inflate stream
-     * @link https://php.net/manual/en/function.httpinflatestream-update.php
      * @param string $data <p>
      * data to inflate
      * </p>
@@ -133,7 +120,6 @@ class HttpInflateStream
     /**
      * (PECL pecl_http &gt;= 0.21.0)<br/>
      * Flush inflate stream
-     * @link https://php.net/manual/en/function.httpinflatestream-flush.php
      * @param string $data [optional] <p>
      * more data to inflate
      * </p>
@@ -144,7 +130,6 @@ class HttpInflateStream
     /**
      * (PECL pecl_http &gt;= 0.21.0)<br/>
      * Finalize inflate stream
-     * @link https://php.net/manual/en/function.httpinflatestream-finish.php
      * @param string $data [optional] <p>
      * data to inflate
      * </p>
@@ -155,7 +140,6 @@ class HttpInflateStream
     /**
      * (PECL pecl_http &gt;= 1.4.0)<br/>
      * HttpInflateStream class factory
-     * @link https://php.net/manual/en/function.httpinflatestream-factory.php
      * @param int $flags [optional] <p>
      * initialization flags
      * </p>
@@ -167,9 +151,6 @@ class HttpInflateStream
     public static function factory($flags = null, $class_name = null) {}
 }
 
-/**
- * @link https://php.net/manual/en/class.httpmessage.php
- */
 class HttpMessage implements Countable, Serializable, Iterator
 {
     public const TYPE_NONE = 0;
@@ -188,7 +169,6 @@ class HttpMessage implements Countable, Serializable, Iterator
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * HttpMessage constructor
-     * @link https://php.net/manual/en/function.httpmessage-construct.php
      * @param string $message [optional] <p>
      * a single or several consecutive HTTP messages
      * </p>
@@ -198,7 +178,6 @@ class HttpMessage implements Countable, Serializable, Iterator
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get message body
-     * @link https://php.net/manual/en/function.httpmessage-getbody.php
      * @return string the message body as string.
      */
     #[Pure]
@@ -207,7 +186,6 @@ class HttpMessage implements Countable, Serializable, Iterator
     /**
      * (PECL pecl_http &gt;= 0.14.0)<br/>
      * Set message body
-     * @link https://php.net/manual/en/function.httpmessage-setbody.php
      * @param string $body <p>
      * the new body of the message
      * </p>
@@ -218,7 +196,6 @@ class HttpMessage implements Countable, Serializable, Iterator
     /**
      * (PECL pecl_http &gt;= 1.1.0)<br/>
      * Get header
-     * @link https://php.net/manual/en/function.httpmessage-getheader.php
      * @param string $header <p>
      * header name
      * </p>
@@ -230,7 +207,6 @@ class HttpMessage implements Countable, Serializable, Iterator
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get message headers
-     * @link https://php.net/manual/en/function.httpmessage-getheaders.php
      * @return array an associative array containing the messages HTTP headers.
      */
     #[Pure]
@@ -239,7 +215,6 @@ class HttpMessage implements Countable, Serializable, Iterator
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Set headers
-     * @link https://php.net/manual/en/function.httpmessage-setheaders.php
      * @param array $header <p>
      * associative array containing the new HTTP headers, which will replace all previous HTTP headers of the message
      * </p>
@@ -250,7 +225,6 @@ class HttpMessage implements Countable, Serializable, Iterator
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Add headers
-     * @link https://php.net/manual/en/function.httpmessage-addheaders.php
      * @param array $headers <p>
      * associative array containing the additional HTTP headers to add to the messages existing headers
      * </p>
@@ -266,7 +240,6 @@ class HttpMessage implements Countable, Serializable, Iterator
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get message type
-     * @link https://php.net/manual/en/function.httpmessage-gettype.php
      * @return int the HttpMessage::TYPE.
      */
     #[Pure]
@@ -275,7 +248,6 @@ class HttpMessage implements Countable, Serializable, Iterator
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Set message type
-     * @link https://php.net/manual/en/function.httpmessage-settype.php
      * @param int $type <p>
      * the HttpMessage::TYPE
      * </p>
@@ -294,7 +266,6 @@ class HttpMessage implements Countable, Serializable, Iterator
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get response code
-     * @link https://php.net/manual/en/function.httpmessage-getresponsecode.php
      * @return int|false the HTTP response code if the message is of type HttpMessage::TYPE_RESPONSE, else FALSE.
      */
     #[Pure]
@@ -303,7 +274,6 @@ class HttpMessage implements Countable, Serializable, Iterator
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Set response code
-     * @link https://php.net/manual/en/function.httpmessage-setresponsecode.php
      * @param int $code <p>
      * HTTP response code
      * </p>
@@ -315,7 +285,6 @@ class HttpMessage implements Countable, Serializable, Iterator
     /**
      * (PECL pecl_http &gt;= 0.23.0)<br/>
      * Get response status
-     * @link https://php.net/manual/en/function.httpmessage-getresponsestatus.php
      * @return string the HTTP response status string if the message is of type
      * HttpMessage::TYPE_RESPONSE, else FALSE.
      */
@@ -325,7 +294,6 @@ class HttpMessage implements Countable, Serializable, Iterator
     /**
      * (PECL pecl_http &gt;= 0.23.0)<br/>
      * Set response status
-     * @link https://php.net/manual/en/function.httpmessage-setresponsestatus.php
      * @param string $status <p>
      * the response status text
      * </p>
@@ -337,7 +305,6 @@ class HttpMessage implements Countable, Serializable, Iterator
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get request method
-     * @link https://php.net/manual/en/function.httpmessage-getrequestmethod.php
      * @return string|false the request method name on success, or FALSE if the message is
      * not of type HttpMessage::TYPE_REQUEST.
      */
@@ -347,7 +314,6 @@ class HttpMessage implements Countable, Serializable, Iterator
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Set request method
-     * @link https://php.net/manual/en/function.httpmessage-setrequestmethod.php
      * @param string $method <p>
      * the request method name
      * </p>
@@ -359,7 +325,6 @@ class HttpMessage implements Countable, Serializable, Iterator
     /**
      * (PECL pecl_http &gt;= 0.21.0)<br/>
      * Get request URL
-     * @link https://php.net/manual/en/function.httpmessage-getrequesturl.php
      * @return string|false the request URL as string on success, or FALSE if the message
      * is not of type HttpMessage::TYPE_REQUEST.
      */
@@ -369,7 +334,6 @@ class HttpMessage implements Countable, Serializable, Iterator
     /**
      * (PECL pecl_http &gt;= 0.21.0)<br/>
      * Set request URL
-     * @link https://php.net/manual/en/function.httpmessage-setrequesturl.php
      * @param string $url <p>
      * the request URL
      * </p>
@@ -381,7 +345,6 @@ class HttpMessage implements Countable, Serializable, Iterator
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get HTTP version
-     * @link https://php.net/manual/en/function.httpmessage-gethttpversion.php
      * @return string the HTTP protocol version as string.
      */
     #[Pure]
@@ -390,7 +353,6 @@ class HttpMessage implements Countable, Serializable, Iterator
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Set HTTP version
-     * @link https://php.net/manual/en/function.httpmessage-sethttpversion.php
      * @param string $version <p>
      * the HTTP protocol version
      * </p>
@@ -401,7 +363,6 @@ class HttpMessage implements Countable, Serializable, Iterator
     /**
      * (PECL pecl_http &gt;= 1.0.0)<br/>
      * Guess content type
-     * @link https://php.net/manual/en/function.httpmessage-guesscontenttype.php
      * @param string $magic_file <p>
      * the magic.mime database to use
      * </p>
@@ -415,7 +376,6 @@ class HttpMessage implements Countable, Serializable, Iterator
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get parent message
-     * @link https://php.net/manual/en/function.httpmessage-getparentmessage.php
      * @return HttpMessage the parent HttpMessage object.
      */
     #[Pure]
@@ -424,7 +384,6 @@ class HttpMessage implements Countable, Serializable, Iterator
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Send message
-     * @link https://php.net/manual/en/function.httpmessage-send.php
      * @return bool true on success or false on failure.
      */
     public function send() {}
@@ -432,7 +391,6 @@ class HttpMessage implements Countable, Serializable, Iterator
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get string representation
-     * @link https://php.net/manual/en/function.httpmessage-tostring.php
      * @param bool $include_parent [optional] <p>
      * specifies whether the returned string should also contain any parent messages
      * </p>
@@ -443,7 +401,6 @@ class HttpMessage implements Countable, Serializable, Iterator
     /**
      * (PECL pecl_http &gt;= 0.22.0)<br/>
      * Create HTTP object regarding message type
-     * @link https://php.net/manual/en/function.httpmessage-tomessagetypeobject.php
      * @return HttpRequest|HttpResponse|null either an HttpRequest or HttpResponse object on success, or NULL on failure.
      */
     public function toMessageTypeObject() {}
@@ -475,7 +432,6 @@ class HttpMessage implements Countable, Serializable, Iterator
     /**
      * (PECL pecl_http &gt;= 1.4.0)<br/>
      * Create HttpMessage from string
-     * @link https://php.net/manual/en/function.httpmessage-factory.php
      * @param string $raw_message [optional] <p>
      * a single or several consecutive HTTP messages
      * </p>
@@ -489,7 +445,6 @@ class HttpMessage implements Countable, Serializable, Iterator
     /**
      * (PECL pecl_http 0.10.0-1.3.3)<br/>
      * Create HttpMessage from string
-     * @link https://php.net/manual/en/function.httpmessage-fromstring.php
      * @param string $raw_message [optional] <p>
      * a single or several consecutive HTTP messages
      * </p>
@@ -503,7 +458,6 @@ class HttpMessage implements Countable, Serializable, Iterator
     /**
      * (PECL pecl_http &gt;= 1.5.0)<br/>
      * Create HttpMessage from environment
-     * @link https://php.net/manual/en/function.httpmessage-fromenv.php
      * @param int $message_type <p>
      * The message type. See HttpMessage type constants.
      * </p>
@@ -517,7 +471,6 @@ class HttpMessage implements Countable, Serializable, Iterator
     /**
      * (PECL pecl_http &gt;= 0.22.0)<br/>
      * Detach HttpMessage
-     * @link https://php.net/manual/en/function.httpmessage-detach.php
      * @return HttpMessage detached HttpMessage object copy.
      */
     public function detach() {}
@@ -525,7 +478,6 @@ class HttpMessage implements Countable, Serializable, Iterator
     /**
      * (PECL pecl_http &gt;= 0.22.0)<br/>
      * Prepend message(s)
-     * @link https://php.net/manual/en/function.httpmessage-prepend.php
      * @param HttpMessage $message <p>
      * HttpMessage object to prepend
      * </p>
@@ -539,15 +491,11 @@ class HttpMessage implements Countable, Serializable, Iterator
     /**
      * (PECL pecl_http &gt;= 0.23.0)<br/>
      * Reverse message chain
-     * @link https://php.net/manual/en/function.httpmessage-reverse.php
      * @return HttpMessage the most parent HttpMessage object.
      */
     public function reverse() {}
 }
 
-/**
- * @link https://php.net/manual/en/class.httpquerystring.php
- */
 class HttpQueryString implements Serializable, ArrayAccess
 {
     public const TYPE_BOOL = 3;
@@ -563,7 +511,6 @@ class HttpQueryString implements Serializable, ArrayAccess
     /**
      * (PECL pecl_http &gt;= 0.22.0)<br/>
      * HttpQueryString constructor
-     * @link https://php.net/manual/en/function.httpquerystring-construct.php
      * @param bool $global [optional] <p>
      * whether to operate on $_GET and
      * $_SERVER['QUERY_STRING']
@@ -577,7 +524,6 @@ class HttpQueryString implements Serializable, ArrayAccess
     /**
      * (PECL pecl_http &gt;= 0.22.0)<br/>
      * Get query string as array
-     * @link https://php.net/manual/en/function.httpquerystring-toarray.php
      * @return array the array representation of the query string.
      */
     public function toArray() {}
@@ -585,7 +531,6 @@ class HttpQueryString implements Serializable, ArrayAccess
     /**
      * (PECL pecl_http &gt;= 0.22.0)<br/>
      * Get query string
-     * @link https://php.net/manual/en/function.httpquerystring-tostring.php
      * @return string the string representation of the query string.
      */
     public function toString() {}
@@ -598,7 +543,6 @@ class HttpQueryString implements Serializable, ArrayAccess
     /**
      * (PECL pecl_http &gt;= 0.22.0)<br/>
      * Get (part of) query string
-     * @link https://php.net/manual/en/function.httpquerystring-get.php
      * @param string $key [optional] <p>
      * key of the query string param to retrieve
      * </p>
@@ -619,7 +563,6 @@ class HttpQueryString implements Serializable, ArrayAccess
     /**
      * (PECL pecl_http &gt;= 0.22.0)<br/>
      * Set query string params
-     * @link https://php.net/manual/en/function.httpquerystring-set.php
      * @param mixed $params <p>
      * query string params to add
      * </p>
@@ -630,7 +573,6 @@ class HttpQueryString implements Serializable, ArrayAccess
     /**
      * (PECL pecl_http &gt;= 1.1.0)<br/>
      * Modifiy query string copy
-     * @link https://php.net/manual/en/function.httpquerystring-mod.php
      * @param mixed $params <p>
      * query string params to add
      * </p>
@@ -696,7 +638,6 @@ class HttpQueryString implements Serializable, ArrayAccess
     /**
      * (PECL pecl_http &gt;= 0.25.0)<br/>
      * HttpQueryString singleton
-     * @link https://php.net/manual/en/function.httpquerystring-singleton.php
      * @param bool $global [optional] <p>
      * whether to operate on $_GET and
      * $_SERVER['QUERY_STRING']
@@ -708,7 +649,6 @@ class HttpQueryString implements Serializable, ArrayAccess
     /**
      * (PECL pecl_http &gt;= 0.25.0)<br/>
      * Change query strings charset
-     * @link https://php.net/manual/en/function.httpquerystring-xlate.php
      * @param string $ie <p>
      * input encoding
      * </p>
@@ -789,9 +729,6 @@ class HttpQueryString implements Serializable, ArrayAccess
     public function offsetUnset($offset) {}
 }
 
-/**
- * @link https://php.net/manual/en/class.httprequest.php
- */
 class HttpRequest
 {
     public const METH_GET = 1;
@@ -860,7 +797,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * HttpRequest constructor
-     * @link https://php.net/manual/en/function.httprequest-construct.php
      * @param string $url [optional] <p>
      * the target request url
      * </p>
@@ -876,7 +812,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Set options
-     * @link https://php.net/manual/en/function.httprequest-setoptions.php
      * @param null|array $options [optional] <p>
      * an associative array, which values will overwrite the
      * currently set request options;
@@ -889,7 +824,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get options
-     * @link https://php.net/manual/en/function.httprequest-getoptions.php
      * @return array an associative array containing currently set options.
      */
     #[Pure]
@@ -898,7 +832,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Set ssl options
-     * @link https://php.net/manual/en/function.httprequest-setssloptions.php
      * @param null|array $options [optional] <p>
      * an associative array containing any SSL specific options;
      * if empty or omitted, the SSL options will be reset
@@ -910,7 +843,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get ssl options
-     * @link https://php.net/manual/en/function.httprequest-getssloptions.php
      * @return array an associative array containing any previously set SSL options.
      */
     #[Pure]
@@ -919,7 +851,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.12.0)<br/>
      * Add ssl options
-     * @link https://php.net/manual/en/function.httprequest-addssloptions.php
      * @param array $option <p>
      * an associative array as parameter containing additional SSL specific options
      * </p>
@@ -930,7 +861,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Add headers
-     * @link https://php.net/manual/en/function.httprequest-addheaders.php
      * @param array $headers <p>
      * an associative array as parameter containing additional header name/value pairs
      * </p>
@@ -941,7 +871,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get headers
-     * @link https://php.net/manual/en/function.httprequest-getheaders.php
      * @return array an associative array containing all currently set headers.
      */
     #[Pure]
@@ -950,7 +879,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.12.0)<br/>
      * Set headers
-     * @link https://php.net/manual/en/function.httprequest-setheaders.php
      * @param null|array $headers [optional] <p>
      * an associative array as parameter containing header name/value pairs;
      * if empty or omitted, all previously set headers will be unset
@@ -962,7 +890,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Add cookies
-     * @link https://php.net/manual/en/function.httprequest-addcookies.php
      * @param array $cookies <p>
      * an associative array containing any cookie name/value pairs to add
      * </p>
@@ -973,7 +900,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get cookies
-     * @link https://php.net/manual/en/function.httprequest-getcookies.php
      * @return array an associative array containing any previously set cookies.
      */
     #[Pure]
@@ -982,7 +908,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.12.0)<br/>
      * Set cookies
-     * @link https://php.net/manual/en/function.httprequest-setcookies.php
      * @param null|array $cookies [optional] <p>
      * an associative array as parameter containing cookie name/value pairs;
      * if empty or omitted, all previously set cookies will be unset
@@ -994,7 +919,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 1.0.0)<br/>
      * Enable cookies
-     * @link https://php.net/manual/en/function.httprequest-enablecookies.php
      * @return bool true on success or false on failure.
      */
     public function enableCookies() {}
@@ -1002,7 +926,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 1.0.0)<br/>
      * Reset cookies
-     * @link https://php.net/manual/en/function.httprequest-resetcookies.php
      * @param bool $session_only [optional] <p>
      * whether only session cookies should be reset (needs libcurl >= v7.15.4, else libcurl >= v7.14.1)
      * </p>
@@ -1015,7 +938,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Set method
-     * @link https://php.net/manual/en/function.httprequest-setmethod.php
      * @param int $request_method <p>
      * the request method to use
      * </p>
@@ -1026,7 +948,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get method
-     * @link https://php.net/manual/en/function.httprequest-getmethod.php
      * @return int the currently set request method.
      */
     #[Pure]
@@ -1035,7 +956,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Set URL
-     * @link https://php.net/manual/en/function.httprequest-seturl.php
      * @param string $url <p>
      * the request url
      * </p>
@@ -1046,7 +966,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get url
-     * @link https://php.net/manual/en/function.httprequest-geturl.php
      * @return string the currently set request url as string.
      */
     #[Pure]
@@ -1055,7 +974,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Set content type
-     * @link https://php.net/manual/en/function.httprequest-setcontenttype.php
      * @param string $content_type <p>
      * the content type of the request (primary/secondary)
      * </p>
@@ -1067,7 +985,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get content type
-     * @link https://php.net/manual/en/function.httprequest-getcontenttype.php
      * @return string the previously set content type as string.
      */
     #[Pure]
@@ -1076,7 +993,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Set query data
-     * @link https://php.net/manual/en/function.httprequest-setquerydata.php
      * @param mixed $query_data <p>
      * a string or associative array parameter containing the pre-encoded
      * query string or to be encoded query fields;
@@ -1089,7 +1005,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get query data
-     * @link https://php.net/manual/en/function.httprequest-getquerydata.php
      * @return string a string containing the urlencoded query.
      */
     #[Pure]
@@ -1098,7 +1013,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Add query data
-     * @link https://php.net/manual/en/function.httprequest-addquerydata.php
      * @param array $query_params <p>
      * an associative array as parameter containing the query fields to add
      * </p>
@@ -1109,7 +1023,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Set post fields
-     * @link https://php.net/manual/en/function.httprequest-setpostfields.php
      * @param array $post_data <p>
      * an associative array containing the post fields;
      * if empty, the post data will be unset
@@ -1121,7 +1034,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get post fields
-     * @link https://php.net/manual/en/function.httprequest-getpostfields.php
      * @return array the currently set post fields as associative array.
      */
     #[Pure]
@@ -1130,7 +1042,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Add post fields
-     * @link https://php.net/manual/en/function.httprequest-addpostfields.php
      * @param array $post_data <p>
      * an associative array as parameter containing the post fields
      * </p>
@@ -1154,7 +1065,6 @@ class HttpRequest
     /**
      * (PECL pecl_http 0.14.0-1.4.1)<br/>
      * Set raw post data
-     * @link https://php.net/manual/en/function.httprequest-setrawpostdata.php
      * @param string $raw_post_data [optional] <p>
      * raw post data
      * </p>
@@ -1165,7 +1075,6 @@ class HttpRequest
     /**
      * (PECL pecl_http 0.14.0-1.4.1)<br/>
      * Get raw post data
-     * @link https://php.net/manual/en/function.httprequest-getrawpostdata.php
      * @return string a string containing the currently set raw post data.
      */
     #[Pure]
@@ -1174,7 +1083,6 @@ class HttpRequest
     /**
      * (PECL pecl_http 0.14.0-1.4.1)<br/>
      * Add raw post data
-     * @link https://php.net/manual/en/function.httprequest-addrawpostdata.php
      * @param string $raw_post_data <p>
      * the raw post data to concatenate
      * </p>
@@ -1185,7 +1093,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Set post files
-     * @link https://php.net/manual/en/function.httprequest-setpostfiles.php
      * @param array $post_files <p>
      * an array containing the files to post;
      * if empty, the post files will be unset
@@ -1197,7 +1104,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Add post file
-     * @link https://php.net/manual/en/function.httprequest-addpostfile.php
      * @param string $name <p>
      * the form element name
      * </p>
@@ -1215,7 +1121,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get post files
-     * @link https://php.net/manual/en/function.httprequest-getpostfiles.php
      * @return array an array containing currently set post files.
      */
     #[Pure]
@@ -1224,7 +1129,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Set put file
-     * @link https://php.net/manual/en/function.httprequest-setputfile.php
      * @param string $file [optional] <p>
      * the path to the file to send;
      * if empty or omitted the put file will be unset
@@ -1236,7 +1140,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get put file
-     * @link https://php.net/manual/en/function.httprequest-getputfile.php
      * @return string a string containing the path to the currently set put file.
      */
     #[Pure]
@@ -1245,7 +1148,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.25.0)<br/>
      * Set put data
-     * @link https://php.net/manual/en/function.httprequest-setputdata.php
      * @param string $put_data [optional] <p>
      * the data to upload
      * </p>
@@ -1256,7 +1158,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.25.0)<br/>
      * Get put data
-     * @link https://php.net/manual/en/function.httprequest-getputdata.php
      * @return string a string containing the currently set PUT data.
      */
     #[Pure]
@@ -1265,7 +1166,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.25.0)<br/>
      * Add put data
-     * @link https://php.net/manual/en/function.httprequest-addputdata.php
      * @param string $put_data <p>
      * the data to concatenate
      * </p>
@@ -1276,7 +1176,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Send request
-     * @link https://php.net/manual/en/function.httprequest-send.php
      * @return HttpMessage the received response as HttpMessage object.
      */
     public function send() {}
@@ -1284,7 +1183,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get response data
-     * @link https://php.net/manual/en/function.httprequest-getresponsedata.php
      * @return array an associative array with the key "headers" containing an associative
      * array holding all response headers, as well as the key "body" containing a
      * string with the response body.
@@ -1295,7 +1193,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get response header(s)
-     * @link https://php.net/manual/en/function.httprequest-getresponseheader.php
      * @param string $name [optional] <p>
      * header to read; if empty, all response headers will be returned
      * </p>
@@ -1308,7 +1205,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.23.0)<br/>
      * Get response cookie(s)
-     * @link https://php.net/manual/en/function.httprequest-getresponsecookies.php
      * @param int $flags [optional] <p>
      * http_parse_cookie flags
      * </p>
@@ -1323,7 +1219,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get response code
-     * @link https://php.net/manual/en/function.httprequest-getresponsecode.php
      * @return int an int representing the response code.
      */
     #[Pure]
@@ -1332,7 +1227,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.23.0)<br/>
      * Get response status
-     * @link https://php.net/manual/en/function.httprequest-getresponsestatus.php
      * @return string a string containing the response status text.
      */
     #[Pure]
@@ -1341,7 +1235,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get response body
-     * @link https://php.net/manual/en/function.httprequest-getresponsebody.php
      * @return string a string containing the response body.
      */
     #[Pure]
@@ -1350,7 +1243,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get response info
-     * @link https://php.net/manual/en/function.httprequest-getresponseinfo.php
      * @param string $name [optional] <p>
      * the info to read; if empty or omitted, an associative array containing
      * all available info will be returned
@@ -1365,7 +1257,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get response message
-     * @link https://php.net/manual/en/function.httprequest-getresponsemessage.php
      * @return HttpMessage an HttpMessage object of the response.
      */
     #[Pure]
@@ -1374,7 +1265,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.21.0)<br/>
      * Get raw response message
-     * @link https://php.net/manual/en/function.httprequest-getrawresponsemessage.php
      * @return string the complete web server response, including the headers in a form of a string.
      */
     #[Pure]
@@ -1383,7 +1273,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.11.0)<br/>
      * Get request message
-     * @link https://php.net/manual/en/function.httprequest-getrequestmessage.php
      * @return HttpMessage an HttpMessage object representing the sent request.
      */
     #[Pure]
@@ -1392,7 +1281,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.21.0)<br/>
      * Get raw request message
-     * @link https://php.net/manual/en/function.httprequest-getrawrequestmessage.php
      * @return string an HttpMessage in a form of a string.
      */
     #[Pure]
@@ -1401,7 +1289,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.15.0)<br/>
      * Get history
-     * @link https://php.net/manual/en/function.httprequest-gethistory.php
      * @return HttpMessage an HttpMessage object representing the complete request/response history.
      */
     #[Pure]
@@ -1410,7 +1297,6 @@ class HttpRequest
     /**
      * (PECL pecl_http &gt;= 0.15.0)<br/>
      * Clear history
-     * @link https://php.net/manual/en/function.httprequest-clearhistory.php
      * @return void
      */
     public function clearHistory() {}
@@ -1540,15 +1426,11 @@ class HttpRequestDataShare implements Countable
     public static function singleton($global) {}
 }
 
-/**
- * @link https://php.net/manual/en/class.httprequestpool.php
- */
 class HttpRequestPool implements Countable, Iterator
 {
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * HttpRequestPool constructor
-     * @link https://php.net/manual/en/function.httprequestpool-construct.php
      * @param null|HttpRequest $request [optional] <p>
      * HttpRequest object to attach
      * </p>
@@ -1558,7 +1440,6 @@ class HttpRequestPool implements Countable, Iterator
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * HttpRequestPool destructor
-     * @link https://php.net/manual/en/function.httprequestpool-destruct.php
      * @return void
      */
     public function __destruct() {}
@@ -1566,7 +1447,6 @@ class HttpRequestPool implements Countable, Iterator
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Attach HttpRequest
-     * @link https://php.net/manual/en/function.httprequestpool-attach.php
      * @param HttpRequest $request <p>
      * an HttpRequest object not already attached to any HttpRequestPool object
      * </p>
@@ -1577,7 +1457,6 @@ class HttpRequestPool implements Countable, Iterator
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Detach HttpRequest
-     * @link https://php.net/manual/en/function.httprequestpool-detach.php
      * @param HttpRequest $request <p>
      * an HttpRequest object attached to this HttpRequestPool object
      * </p>
@@ -1588,7 +1467,6 @@ class HttpRequestPool implements Countable, Iterator
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Send all requests
-     * @link https://php.net/manual/en/function.httprequestpool-send.php
      * @return bool true on success or false on failure.
      */
     public function send() {}
@@ -1596,7 +1474,6 @@ class HttpRequestPool implements Countable, Iterator
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Reset request pool
-     * @link https://php.net/manual/en/function.httprequestpool-reset.php
      * @return void
      */
     public function reset() {}
@@ -1604,7 +1481,6 @@ class HttpRequestPool implements Countable, Iterator
     /**
      * (PECL pecl_http &gt;= 0.15.0)<br/>
      * Perform socket actions
-     * @link https://php.net/manual/en/function.httprequestpool-socketperform.php
      * @return bool TRUE until each request has finished its transaction.
      */
     protected function socketPerform() {}
@@ -1612,7 +1488,6 @@ class HttpRequestPool implements Countable, Iterator
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Perform socket select
-     * @link https://php.net/manual/en/function.httprequestpool-socketselect.php
      * @return bool true on success or false on failure.
      */
     protected function socketSelect() {}
@@ -1632,7 +1507,6 @@ class HttpRequestPool implements Countable, Iterator
     /**
      * (PECL pecl_http &gt;= 0.16.0)<br/>
      * Get attached requests
-     * @link https://php.net/manual/en/function.httprequestpool-getattachedrequests.php
      * @return array an array containing all currently attached HttpRequest objects.
      */
     #[Pure]
@@ -1641,7 +1515,6 @@ class HttpRequestPool implements Countable, Iterator
     /**
      * (PECL pecl_http &gt;= 0.16.0)<br/>
      * Get finished requests
-     * @link https://php.net/manual/en/function.httprequestpool-getfinishedrequests.php
      * @return array an array containing all attached HttpRequest objects that already have finished their work.
      */
     #[Pure]
@@ -1658,9 +1531,6 @@ class HttpRequestPool implements Countable, Iterator
     public function enableEvents($enable) {}
 }
 
-/**
- * @link https://php.net/manual/en/class.httpresponse.php
- */
 class HttpResponse
 {
     public const REDIRECT = 0;
@@ -1688,7 +1558,6 @@ class HttpResponse
     /**
      * (PECL pecl_http &gt;= 0.12.0)<br/>
      * Set header
-     * @link https://php.net/manual/en/function.httpresponse-setheader.php
      * @param string $name <p>
      * the name of the header
      * </p>
@@ -1706,7 +1575,6 @@ class HttpResponse
     /**
      * (PECL pecl_http &gt;= 0.12.0)<br/>
      * Get header
-     * @link https://php.net/manual/en/function.httpresponse-getheader.php
      * @param string $name [optional] <p>
      * specifies the name of the header to read;
      * if empty or omitted, an associative array with all headers will be returned
@@ -1719,7 +1587,6 @@ class HttpResponse
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Set ETag
-     * @link https://php.net/manual/en/function.httpresponse-setetag.php
      * @param string $etag <p>
      * unquoted string as parameter containing the ETag
      * </p>
@@ -1730,7 +1597,6 @@ class HttpResponse
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get ETag
-     * @link https://php.net/manual/en/function.httpresponse-getetag.php
      * @return string the calculated or previously set ETag as unquoted string.
      */
     public static function getETag() {}
@@ -1738,7 +1604,6 @@ class HttpResponse
     /**
      * (PECL pecl_http &gt;= 0.12.0)<br/>
      * Set last modified
-     * @link https://php.net/manual/en/function.httpresponse-setlastmodified.php
      * @param int $timestamp <p>
      * Unix timestamp representing the last modification time of the sent entity
      * </p>
@@ -1749,7 +1614,6 @@ class HttpResponse
     /**
      * (PECL pecl_http &gt;= 0.12.0)<br/>
      * Get last modified
-     * @link https://php.net/manual/en/function.httpresponse-getlastmodified.php
      * @return int the calculated or previously set Unix timestamp.
      */
     public static function getLastModified() {}
@@ -1757,7 +1621,6 @@ class HttpResponse
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Set content disposition
-     * @link https://php.net/manual/en/function.httpresponse-setcontentdisposition.php
      * @param string $filename <p>
      * the file name the &quot;Save as...&quot; dialog should display
      * </p>
@@ -1772,7 +1635,6 @@ class HttpResponse
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get content disposition
-     * @link https://php.net/manual/en/function.httpresponse-getcontentdisposition.php
      * @return string the current content disposition as string like sent in a header.
      */
     public static function getContentDisposition() {}
@@ -1780,7 +1642,6 @@ class HttpResponse
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Set content type
-     * @link https://php.net/manual/en/function.httpresponse-setcontenttype.php
      * @param string $content_type <p>
      * the content type of the sent entity (primary/secondary)
      * </p>
@@ -1792,7 +1653,6 @@ class HttpResponse
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get content type
-     * @link https://php.net/manual/en/function.httpresponse-getcontenttype.php
      * @return string the currently set content type as string.
      */
     public static function getContentType() {}
@@ -1800,7 +1660,6 @@ class HttpResponse
     /**
      * (PECL pecl_http &gt;= 0.13.0)<br/>
      * Guess content type
-     * @link https://php.net/manual/en/function.httpresponse-guesscontenttype.php
      * @param string $magic_file <p>
      * specifies the magic.mime database to use
      * </p>
@@ -1814,7 +1673,6 @@ class HttpResponse
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Set cache
-     * @link https://php.net/manual/en/function.httpresponse-setcache.php
      * @param bool $cache <p>
      * whether caching should be attempted
      * </p>
@@ -1825,7 +1683,6 @@ class HttpResponse
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get cache
-     * @link https://php.net/manual/en/function.httpresponse-getcache.php
      * @return bool true if caching should be attempted, else false.
      */
     public static function getCache() {}
@@ -1833,7 +1690,6 @@ class HttpResponse
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Set cache control
-     * @link https://php.net/manual/en/function.httpresponse-setcachecontrol.php
      * @param string $control <p>
      * the primary cache control setting
      * </p>
@@ -1850,7 +1706,6 @@ class HttpResponse
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get cache control
-     * @link https://php.net/manual/en/function.httpresponse-getcachecontrol.php
      * @return string the current cache control setting as a string like sent in a header.
      */
     public static function getCacheControl() {}
@@ -1858,7 +1713,6 @@ class HttpResponse
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Set gzip
-     * @link https://php.net/manual/en/function.httpresponse-setgzip.php
      * @param bool $gzip <p>
      * whether GZip compression should be enabled
      * </p>
@@ -1869,7 +1723,6 @@ class HttpResponse
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get gzip
-     * @link https://php.net/manual/en/function.httpresponse-getgzip.php
      * @return bool true if GZip compression is enabled, else false.
      */
     public static function getGzip() {}
@@ -1877,7 +1730,6 @@ class HttpResponse
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Set throttle delay
-     * @link https://php.net/manual/en/function.httpresponse-setthrottledelay.php
      * @param float $seconds <p>
      * seconds to sleep after each chunk sent
      * </p>
@@ -1888,7 +1740,6 @@ class HttpResponse
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get throttle delay
-     * @link https://php.net/manual/en/function.httpresponse-getthrottledelay.php
      * @return float a float representing the throttle delay in seconds.
      */
     public static function getThrottleDelay() {}
@@ -1896,7 +1747,6 @@ class HttpResponse
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Set buffer size
-     * @link https://php.net/manual/en/function.httpresponse-setbuffersize.php
      * @param int $bytes <p>
      * the chunk size in bytes
      * </p>
@@ -1907,7 +1757,6 @@ class HttpResponse
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get buffer size
-     * @link https://php.net/manual/en/function.httpresponse-getbuffersize.php
      * @return int an int representing the current buffer size in bytes.
      */
     public static function getBufferSize() {}
@@ -1915,7 +1764,6 @@ class HttpResponse
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Set data
-     * @link https://php.net/manual/en/function.httpresponse-setdata.php
      * @param mixed $data <p>
      * data to send
      * </p>
@@ -1926,7 +1774,6 @@ class HttpResponse
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get data
-     * @link https://php.net/manual/en/function.httpresponse-getdata.php
      * @return string a string containing the previously set data to send.
      */
     public static function getData() {}
@@ -1934,7 +1781,6 @@ class HttpResponse
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Set file
-     * @link https://php.net/manual/en/function.httpresponse-setfile.php
      * @param string $file <p>
      * the path to the file to send
      * </p>
@@ -1945,7 +1791,6 @@ class HttpResponse
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get file
-     * @link https://php.net/manual/en/function.httpresponse-getfile.php
      * @return string the previously set path to the file to send as string.
      */
     public static function getFile() {}
@@ -1953,7 +1798,6 @@ class HttpResponse
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Set stream
-     * @link https://php.net/manual/en/function.httpresponse-setstream.php
      * @param resource $stream <p>
      * already opened stream from which the data to send will be read
      * </p>
@@ -1964,7 +1808,6 @@ class HttpResponse
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get Stream
-     * @link https://php.net/manual/en/function.httpresponse-getstream.php
      * @return resource the previously set resource.
      */
     public static function getStream() {}
@@ -1972,7 +1815,6 @@ class HttpResponse
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Send response
-     * @link https://php.net/manual/en/function.httpresponse-send.php
      * @param bool $clean_ob [optional] <p>
      * whether to destroy all previously started output handlers and their buffers
      * </p>
@@ -1983,7 +1825,6 @@ class HttpResponse
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Capture script output
-     * @link https://php.net/manual/en/function.httpresponse-capture.php
      * @return void
      */
     public static function capture() {}
@@ -1991,7 +1832,6 @@ class HttpResponse
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Redirect
-     * @link https://php.net/manual/en/function.httpresponse-redirect.php
      * @param null|string $url [optional]
      * @param null|array $params [optional]
      * @param null|bool $session [optional]
@@ -2003,7 +1843,6 @@ class HttpResponse
     /**
      * (PECL pecl_http &gt;= 0.12.0)<br/>
      * Send HTTP response status
-     * @link https://php.net/manual/en/function.httpresponse-status.php
      * @param int $status
      * @return bool
      */
@@ -2012,7 +1851,6 @@ class HttpResponse
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get request headers
-     * @link https://php.net/manual/en/function.httpresponse-getrequestheaders.php
      * @return array
      */
     public static function getRequestHeaders() {}
@@ -2020,7 +1858,6 @@ class HttpResponse
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get request body
-     * @link https://php.net/manual/en/function.httpresponse-getrequestbody.php
      * @return string
      */
     public static function getRequestBody() {}
@@ -2028,7 +1865,6 @@ class HttpResponse
     /**
      * (PECL pecl_http &gt;= 0.10.0)<br/>
      * Get request body stream
-     * @link https://php.net/manual/en/function.httpresponse-getrequestbodystream.php
      * @return resource
      */
     public static function getRequestBodyStream() {}
@@ -2144,7 +1980,6 @@ class HttpUtil
 /**
  * (PECL pecl_http &gt;= 0.1.0)<br/>
  * Compose HTTP RFC compliant date
- * @link https://php.net/manual/en/function.http-date.php
  * @param int $timestamp [optional] <p>
  * Unix timestamp; current time if omitted
  * </p>
@@ -2156,7 +1991,6 @@ function http_date($timestamp = null) {}
 /**
  * (PECL pecl_http &gt;= 0.21.0)<br/>
  * Build an URL
- * @link https://php.net/manual/en/function.http-build-url.php
  * @param mixed $url [optional] <p>
  * (part(s) of) an URL in form of a string or associative array like parse_url returns
  * </p>
@@ -2177,7 +2011,6 @@ function http_build_url($url = null, $parts = null, $flags = null, ?array &$new_
 /**
  * (PECL pecl_http &gt;= 0.23.0)<br/>
  * Build query string
- * @link https://php.net/manual/en/function.http-build-str.php
  * @param array $query <p>
  * associative array of query string parameters
  * </p>
@@ -2195,7 +2028,6 @@ function http_build_str(array $query, $prefix = null, $arg_separator = null) {}
 /**
  * (PECL pecl_http &gt;= 0.1.0)<br/>
  * Negotiate clients preferred language
- * @link https://php.net/manual/en/function.http-negotiate-language.php
  * @param array $supported <p>
  * array containing the supported languages as values
  * </p>
@@ -2209,7 +2041,6 @@ function http_negotiate_language(array $supported, ?array &$result = null) {}
 /**
  * (PECL pecl_http &gt;= 0.1.0)<br/>
  * Negotiate clients preferred character set
- * @link https://php.net/manual/en/function.http-negotiate-charset.php
  * @param array $supported <p>
  * array containing the supported charsets as values
  * </p>
@@ -2223,7 +2054,6 @@ function http_negotiate_charset(array $supported, ?array &$result = null) {}
 /**
  * (PECL pecl_http &gt;= 0.19.0)<br/>
  * Negotiate clients preferred content type
- * @link https://php.net/manual/en/function.http-negotiate-content-type.php
  * @param array $supported <p>
  * array containing the supported content types as values
  * </p>
@@ -2237,7 +2067,6 @@ function http_negotiate_content_type(array $supported, ?array &$result = null) {
 /**
  * (PECL pecl_http &gt;= 0.1.0)<br/>
  * Issue HTTP redirect
- * @link https://php.net/manual/en/function.http-redirect.php
  * @param string $url [optional] <p>
  * the URL to redirect to
  * </p>
@@ -2257,7 +2086,6 @@ function http_redirect($url = null, ?array $params = null, $session = null, $sta
 /**
  * (PECL pecl_http &gt;= 0.10.0)<br/>
  * HTTP throttling
- * @link https://php.net/manual/en/function.http-throttle.php
  * @param float $sec [optional] <p>
  * seconds to sleep after each chunk sent
  * </p>
@@ -2271,7 +2099,6 @@ function http_throttle($sec = null, $bytes = null) {}
 /**
  * (PECL pecl_http &gt;= 0.1.0)<br/>
  * Send HTTP response status
- * @link https://php.net/manual/en/function.http-send-status.php
  * @param int $status <p>
  * HTTP status code (100-599)
  * </p>
@@ -2282,7 +2109,6 @@ function http_send_status($status) {}
 /**
  * (PECL pecl_http &gt;= 0.1.0)<br/>
  * Send Last-Modified
- * @link https://php.net/manual/en/function.http-send-last-modified.php
  * @param int $timestamp [optional] <p>
  * a Unix timestamp, converted to a valid HTTP date;
  * if omitted, the current time will be sent
@@ -2294,7 +2120,6 @@ function http_send_last_modified($timestamp = null) {}
 /**
  * (PECL pecl_http &gt;= 0.10.0)<br/>
  * Send Content-Type
- * @link https://php.net/manual/en/function.http-send-content-type.php
  * @param string $content_type [optional] <p>
  * the desired content type (primary/secondary)
  * </p>
@@ -2305,7 +2130,6 @@ function http_send_content_type($content_type = null) {}
 /**
  * (PECL pecl_http &gt;= 0.10.0)<br/>
  * Send Content-Disposition
- * @link https://php.net/manual/en/function.http-send-content-disposition.php
  * @param string $filename <p>
  * the file name the &quot;Save as...&quot; dialog should display
  * </p>
@@ -2320,7 +2144,6 @@ function http_send_content_disposition($filename, $inline = null) {}
 /**
  * (PECL pecl_http &gt;= 0.1.0)<br/>
  * Match last modification
- * @link https://php.net/manual/en/function.http-match-modified.php
  * @param int $timestamp [optional] <p>
  * Unix timestamp; current time, if omitted
  * </p>
@@ -2335,7 +2158,6 @@ function http_match_modified($timestamp = null, $for_range = null) {}
 /**
  * (PECL pecl_http &gt;= 0.1.0)<br/>
  * Match ETag
- * @link https://php.net/manual/en/function.http-match-etag.php
  * @param string $etag <p>
  * the ETag to match
  * </p>
@@ -2350,7 +2172,6 @@ function http_match_etag($etag, $for_range = null) {}
 /**
  * (PECL pecl_http &gt;= 0.1.0)<br/>
  * Caching by last modification
- * @link https://php.net/manual/en/function.http-cache-last-modified.php
  * @param int $timestamp_or_expires [optional] <p>
  * Unix timestamp
  * </p>
@@ -2363,7 +2184,6 @@ function http_cache_last_modified($timestamp_or_expires = null) {}
 /**
  * (PECL pecl_http &gt;= 0.1.0)<br/>
  * Caching by ETag
- * @link https://php.net/manual/en/function.http-cache-etag.php
  * @param string $etag [optional] <p>
  * custom ETag
  * </p>
@@ -2376,7 +2196,6 @@ function http_cache_etag($etag = null) {}
 /**
  * (PECL pecl_http &gt;= 0.1.0)<br/>
  * Send arbitrary data
- * @link https://php.net/manual/en/function.http-send-data.php
  * @param string $data <p>
  * data to send
  * </p>
@@ -2387,7 +2206,6 @@ function http_send_data($data) {}
 /**
  * (PECL pecl_http &gt;= 0.1.0)<br/>
  * Send file
- * @link https://php.net/manual/en/function.http-send-file.php
  * @param string $file <p>
  * the file to send
  * </p>
@@ -2398,7 +2216,6 @@ function http_send_file($file) {}
 /**
  * (PECL pecl_http &gt;= 0.1.0)<br/>
  * Send stream
- * @link https://php.net/manual/en/function.http-send-stream.php
  * @param resource $stream <p>
  * stream to read from (must be seekable)
  * </p>
@@ -2409,7 +2226,6 @@ function http_send_stream($stream) {}
 /**
  * (PECL pecl_http &gt;= 0.1.0)<br/>
  * Decode chunked-encoded data
- * @link https://php.net/manual/en/function.http-chunked-decode.php
  * @param string $encoded <p>
  * chunked encoded string
  * </p>
@@ -2421,7 +2237,6 @@ function http_chunked_decode($encoded) {}
 /**
  * (PECL pecl_http &gt;= 0.12.0)<br/>
  * Parse HTTP messages
- * @link https://php.net/manual/en/function.http-parse-message.php
  * @param string $message <p>
  * string containing a single HTTP message or several consecutive HTTP messages
  * </p>
@@ -2433,7 +2248,6 @@ function http_parse_message($message) {}
 /**
  * (PECL pecl_http &gt;= 0.10.0)<br/>
  * Parse HTTP headers
- * @link https://php.net/manual/en/function.http-parse-headers.php
  * @param string $header <p>
  * string containing HTTP headers
  * </p>
@@ -2445,7 +2259,6 @@ function http_parse_headers($header) {}
 /**
  * (PECL pecl_http &gt;= 0.20.0)<br/>
  * Parse HTTP cookie
- * @link https://php.net/manual/en/function.http-parse-cookie.php
  * @param string $cookie <p>
  * string containing the value of a Set-Cookie response header
  * </p>
@@ -2464,7 +2277,6 @@ function http_parse_cookie($cookie, $flags = null, ?array $allowed_extras = null
 /**
  * (PECL pecl_http &gt;= 1.2.0)<br/>
  * Build cookie string
- * @link https://php.net/manual/en/function.http-build-cookie.php
  * @param array $cookie <p>
  * a cookie list like returned from http_parse_cookie
  * </p>
@@ -2476,7 +2288,6 @@ function http_build_cookie(array $cookie) {}
 /**
  * (PECL pecl_http &gt;= 1.0.0)<br/>
  * Parse parameter list
- * @link https://php.net/manual/en/function.http-parse-params.php
  * @param string $param <p>
  * Parameters
  * </p>
@@ -2491,7 +2302,6 @@ function http_parse_params($param, $flags = null) {}
 /**
  * (PECL pecl_http &gt;= 0.10.0)<br/>
  * Get request headers as array
- * @link https://php.net/manual/en/function.http-get-request-headers.php
  * @return array an associative array of incoming request headers.
  */
 #[Pure]
@@ -2500,7 +2310,6 @@ function http_get_request_headers() {}
 /**
  * (PECL pecl_http &gt;= 0.10.0)<br/>
  * Get request body as string
- * @link https://php.net/manual/en/function.http-get-request-body.php
  * @return string|null the raw request body as string on success or NULL on failure.
  */
 #[Pure]
@@ -2509,7 +2318,6 @@ function http_get_request_body() {}
 /**
  * (PECL pecl_http &gt;= 0.22.0)<br/>
  * Get request body as stream
- * @link https://php.net/manual/en/function.http-get-request-body-stream.php
  * @return resource|null the raw request body as stream on success or NULL on failure.
  */
 #[Pure]
@@ -2518,7 +2326,6 @@ function http_get_request_body_stream() {}
 /**
  * (PECL pecl_http &gt;= 0.10.0)<br/>
  * Match any header
- * @link https://php.net/manual/en/function.http-match-request-header.php
  * @param string $header <p>
  * the header name (case-insensitive)
  * </p>
@@ -2536,7 +2343,6 @@ function http_match_request_header($header, $value, $match_case = null) {}
 /**
  * (PECL pecl_http &gt;= 1.5.0)<br/>
  * Stat persistent handles
- * @link https://php.net/manual/en/function.http-persistent-handles-count.php
  * @return stdClass|false persistent handles statistics as stdClass object on success or false on failure.
  */
 function http_persistent_handles_count() {}
@@ -2544,7 +2350,6 @@ function http_persistent_handles_count() {}
 /**
  * (PECL pecl_http &gt;= 1.5.0)<br/>
  * Clean up persistent handles
- * @link https://php.net/manual/en/function.http-persistent-handles-clean.php
  * @param string $ident [optional]
  * @return string
  */
@@ -2553,7 +2358,6 @@ function http_persistent_handles_clean($ident = null) {}
 /**
  * (PECL pecl_http &gt;= 1.5.0)<br/>
  * Get/set ident of persistent handles
- * @link https://php.net/manual/en/function.http-persistent-handles-ident.php
  * @param string $ident <p>
  * the identification string
  * </p>
@@ -2564,7 +2368,6 @@ function http_persistent_handles_ident($ident) {}
 /**
  * (PECL pecl_http &gt;= 0.1.0)<br/>
  * Perform GET request
- * @link https://php.net/manual/en/function.http-get.php
  * @param string $url <p>
  * URL
  * </p>
@@ -2580,7 +2383,6 @@ function http_get($url, ?array $options = null, ?array &$info = null) {}
 /**
  * (PECL pecl_http &gt;= 0.1.0)<br/>
  * Perform HEAD request
- * @link https://php.net/manual/en/function.http-head.php
  * @param string $url [optional] <p>
  * URL
  * </p>
@@ -2595,7 +2397,6 @@ function http_head($url = null, ?array $options = null, ?array &$info = null) {}
 /**
  * (PECL pecl_http &gt;= 0.1.0)<br/>
  * Perform POST request with pre-encoded data
- * @link https://php.net/manual/en/function.http-post-data.php
  * @param string $url <p>
  * URL
  * </p>
@@ -2613,7 +2414,6 @@ function http_post_data($url, $data = null, ?array $options = null, ?array &$inf
 /**
  * (PECL pecl_http &gt;= 0.10.0)<br/>
  * Perform POST request with data to be encoded
- * @link https://php.net/manual/en/function.http-post-fields.php
  * @param string $url <p>
  * URL
  * </p>
@@ -2634,7 +2434,6 @@ function http_post_fields($url, ?array $data = null, ?array $files = null, ?arra
 /**
  * (PECL pecl_http &gt;= 0.25.0)<br/>
  * Perform PUT request with data
- * @link https://php.net/manual/en/function.http-put-data.php
  * @param string $url <p>
  * URL
  * </p>
@@ -2652,7 +2451,6 @@ function http_put_data($url, $data = null, ?array $options = null, ?array &$info
 /**
  * (PECL pecl_http &gt;= 0.10.0)<br/>
  * Perform PUT request with file
- * @link https://php.net/manual/en/function.http-put-file.php
  * @param string $url <p>
  * URL
  * </p>
@@ -2670,7 +2468,6 @@ function http_put_file($url, $file = null, ?array $options = null, ?array &$info
 /**
  * (PECL pecl_http &gt;= 0.10.0)<br/>
  * Perform PUT request with stream
- * @link https://php.net/manual/en/function.http-put-stream.php
  * @param string $url <p>
  * URL
  * </p>
@@ -2688,7 +2485,6 @@ function http_put_stream($url, $stream = null, ?array $options = null, ?array &$
 /**
  * (PECL pecl_http &gt;= 1.0.0)<br/>
  * Perform custom request
- * @link https://php.net/manual/en/function.http-request.php
  * @param int $method <p>
  * Request method
  * </p>
@@ -2709,7 +2505,6 @@ function http_request($method, $url = null, $body = null, ?array $options = null
 /**
  * (PECL pecl_http &gt;= 1.0.0)<br/>
  * Encode request body
- * @link https://php.net/manual/en/function.http-request-body-encode.php
  * @param array $fields <p>
  * POST fields
  * </p>
@@ -2724,7 +2519,6 @@ function http_request_body_encode(array $fields, array $files) {}
 /**
  * (PECL pecl_http &gt;= 0.10.0)<br/>
  * Register request method
- * @link https://php.net/manual/en/function.http-request-method-register.php
  * @param string $method <p>
  * the request method name to register
  * </p>
@@ -2735,7 +2529,6 @@ function http_request_method_register($method) {}
 /**
  * (PECL pecl_http &gt;= 0.10.0)<br/>
  * Unregister request method
- * @link https://php.net/manual/en/function.http-request-method-unregister.php
  * @param mixed $method <p>
  * The request method name or ID
  * </p>
@@ -2746,7 +2539,6 @@ function http_request_method_unregister($method) {}
 /**
  * (PECL pecl_http &gt;= 0.10.0)<br/>
  * Check whether request method exists
- * @link https://php.net/manual/en/function.http-request-method-exists.php
  * @param mixed $method <p>
  * request method name or ID
  * </p>
@@ -2758,7 +2550,6 @@ function http_request_method_exists($method) {}
 /**
  * (PECL pecl_http &gt;= 0.10.0)<br/>
  * Get request method name
- * @link https://php.net/manual/en/function.http-request-method-name.php
  * @param int $method <p>
  * request method ID
  * </p>
@@ -2770,7 +2561,6 @@ function http_request_method_name($method) {}
 /**
  * (PECL pecl_http &gt;= 0.10.0)<br/>
  * ETag output handler
- * @link https://php.net/manual/en/function.ob-etaghandler.php
  * @param string $data
  * @param int $mode
  * @return string
@@ -2781,7 +2571,6 @@ function ob_etaghandler($data, $mode) {}
 /**
  * (PECL pecl_http &gt;= 0.15.0)<br/>
  * Deflate data
- * @link https://php.net/manual/en/function.http-deflate.php
  * @param string $data <p>
  * String containing the data that should be encoded
  * </p>
@@ -2796,7 +2585,6 @@ function http_deflate($data, $flags = null) {}
 /**
  * (PECL pecl_http &gt;= 0.15.0)<br/>
  * Inflate data
- * @link https://php.net/manual/en/function.http-inflate.php
  * @param string $data <p>
  * string containing the compressed data
  * </p>
@@ -2808,7 +2596,6 @@ function http_inflate($data) {}
 /**
  * (PECL pecl_http &gt;= 0.21.0)<br/>
  * Deflate output handler
- * @link https://php.net/manual/en/function.ob-deflatehandler.php
  * @param string $data
  * @param int $mode
  * @return string
@@ -2818,7 +2605,6 @@ function ob_deflatehandler($data, $mode) {}
 /**
  * (PECL pecl_http &gt;= 0.21.0)<br/>
  * Inflate output handler
- * @link https://php.net/manual/en/function.ob-inflatehandler.php
  * @param string $data
  * @param int $mode
  * @return string
@@ -2828,7 +2614,6 @@ function ob_inflatehandler($data, $mode) {}
 /**
  * (PECL pecl_http &gt;= 0.15.0)<br/>
  * Check built-in HTTP support
- * @link https://php.net/manual/en/function.http-support.php
  * @param int $feature [optional] <p>
  * feature to probe for
  * </p>

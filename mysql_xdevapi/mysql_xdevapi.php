@@ -1552,7 +1552,6 @@ class Warning
 
 /**
  * Class XSession
- * @link https://www.php.net/manual/en/class.mysql-xdevapi-xsession.php
  * @package mysql_xdevapi
  */
 class XSession {}

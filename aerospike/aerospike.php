@@ -500,7 +500,7 @@ class Aerospike
      * @link https://www.aerospike.com/docs/architecture/data-model.html Aerospike Data Model
      * @link https://www.aerospike.com/docs/guide/kvs.html Key-Value Store
      * @link https://github.com/aerospike/aerospike-client-php/blob/master/doc/README.md#handling-unsupported-types Handling Unsupported Types
-     * @link https://www.aerospike.com/docs/client/c/usage/kvs/write.html#change-record-time-to-live-ttl Time-to-live
+     * @link https://aerospike.com/docs/server/operations/configure/namespace/retention Time-to-live
      * @link https://www.aerospike.com/docs/guide/glossary.html Glossary
      * @param array $key The key identifying the record. An array with keys `['ns','set','key']` or `['ns','set','digest']`
      * @param array $bins The array of bin names and values to write. **Bin names cannot be longer than 14 characters.** Binary data containing the null byte (**\0**) may get truncated. See 'Handling Unsupported Types' for more details and a workaround
@@ -749,9 +749,8 @@ class Aerospike
      * ```
      * A user with key 1234 does not exist in the database.
      * ```
-     * @link https://www.aerospike.com/docs/client/c/usage/kvs/write.html#change-record-time-to-live-ttl Time-to-live
+     * @link https://aerospike.com/docs/server/operations/configure/namespace/retention Time-to-live
      * @link https://www.aerospike.com/docs/guide/FAQ.html FAQ
-     * @link https://discuss.aerospike.com/t/records-ttl-and-evictions/737 Record TTL and Evictions
      * @param array $key The key identifying the record. An array with keys `['ns','set','key']` or `['ns','set','digest']`
      * @param int $ttl The record's time-to-live in seconds
      * @param array $options an optional array of write policy options, whose keys include
@@ -1086,7 +1085,7 @@ class Aerospike
      * ```
      * @link https://www.aerospike.com/docs/guide/kvs.html Key-Value Store
      * @link https://github.com/aerospike/aerospike-client-php/blob/master/doc/README.md#handling-unsupported-types Handling Unsupported Types
-     * @link https://www.aerospike.com/docs/client/c/usage/kvs/write.html#change-record-time-to-live-ttl Time-to-live
+     * @link https://aerospike.com/docs/server/operations/configure/namespace/retention Time-to-live
      * @link https://www.aerospike.com/docs/guide/glossary.html Glossary
      * @param array $key The key identifying the record. An array with keys `['ns','set','key']` or `['ns','set','digest']`
      * @param array $operations The array of of one or more per-bin operations conforming to the following structure:
@@ -1465,7 +1464,7 @@ class Aerospike
      *
      * @link https://www.aerospike.com/docs/guide/kvs.html Key-Value Store
      * @link https://github.com/aerospike/aerospike-client-php/blob/master/doc/README.md#handling-unsupported-types Handling Unsupported Types
-     * @link https://www.aerospike.com/docs/client/c/usage/kvs/write.html#change-record-time-to-live-ttl Time-to-live
+     * @link https://aerospike.com/docs/server/operations/configure/namespace/retention Time-to-live
      * @link https://www.aerospike.com/docs/guide/glossary.html Glossary
      * @param array $key The key identifying the record. An array with keys `['ns','set','key']` or `['ns','set','digest']`
      * @param array $operations The array of of one or more per-bin operations conforming to the following structure:

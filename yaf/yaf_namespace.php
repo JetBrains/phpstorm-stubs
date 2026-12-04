@@ -234,23 +234,14 @@ final class Application
     public function clearLastError() {}
 
     /**
-     * @link https://secure.php.net/manual/en/yaf-application.destruct.php
+     * @link https://php-legacy-docs.zend.com/manual/php5/en/yaf-application.destruct
      */
     public function __destruct() {}
 
-    /**
-     * @link https://secure.php.net/manual/en/yaf-application.clone.php
-     */
     private function __clone() {}
 
-    /**
-     * @link https://secure.php.net/manual/en/yaf-application.sleep.php
-     */
     private function __sleep() {}
 
-    /**
-     * @link https://secure.php.net/manual/en/yaf-application.wakeup.php
-     */
     private function __wakeup() {}
 }/**
  * <p><b>\Yaf\Dispatcher</b> purpose is to initialize the request environment, route the incoming request, and then dispatch any discovered actions; it aggregates any responses and returns them when the process is complete.</p><br/>
@@ -320,19 +311,10 @@ final class Dispatcher
      */
     private function __construct() {}
 
-    /**
-     * @link https://secure.php.net/manual/en/yaf-dispatcher.clone.php
-     */
     private function __clone() {}
 
-    /**
-     * @link https://secure.php.net/manual/en/yaf-dispatcher.sleep.php
-     */
     private function __sleep() {}
 
-    /**
-     * @link https://secure.php.net/manual/en/yaf-dispatcher.wakeup.php
-     */
     private function __wakeup() {}
 
     /**
@@ -583,19 +565,10 @@ class Loader
      */
     private function __construct() {}
 
-    /**
-     * @link https://secure.php.net/manual/en/yaf-loader.clone.php
-     */
     private function __clone() {}
 
-    /**
-     * @link https://secure.php.net/manual/en/yaf-loader.sleep.php
-     */
     private function __sleep() {}
 
-    /**
-     * @link https://secure.php.net/manual/en/yaf-loader.wakeup.php
-     */
     private function __wakeup() {}
 
     /**
@@ -703,9 +676,6 @@ final class Registry
      */
     private function __construct() {}
 
-    /**
-     * @link https://secure.php.net/manual/en/yaf-registry.clone.php
-     */
     private function __clone() {}
 
     /**
@@ -774,19 +744,10 @@ final class Session implements \Iterator, \Traversable, \ArrayAccess, \Countable
      */
     private function __construct() {}
 
-    /**
-     * @link https://secure.php.net/manual/en/yaf-session.clone.php
-     */
     private function __clone() {}
 
-    /**
-     * @link https://secure.php.net/manual/en/yaf-session.sleep.php
-     */
     private function __sleep() {}
 
-    /**
-     * @link https://secure.php.net/manual/en/yaf-session.wakeup.php
-     */
     private function __wakeup() {}
 
     /**
@@ -1213,9 +1174,6 @@ abstract class Controller_Abstract
      */
     final public function __construct(Request_Abstract $request, Response_Abstract $response, View_Interface $view, ?array $invokeArgs = null) {}
 
-    /**
-     * @link https://secure.php.net/manual/en/yaf-controller-abstract.clone.php
-     */
     final private function __clone() {}
 }/**
  * <p>A action can be defined in a separate file in Yaf(see \Yaf\Controller_Abstract). that is a action method can also be a <b>\Yaf\Action_Abstract</b> class.</P>
@@ -1708,13 +1666,10 @@ abstract class Response_Abstract
     public function __construct() {}
 
     /**
-     * @link https://secure.php.net/manual/en/yaf-response-abstract.destruct.php
+     * @link https://php-legacy-docs.zend.com/manual/php5/en/yaf-response-abstract.destruct
      */
     public function __destruct() {}
 
-    /**
-     * @link https://secure.php.net/manual/en/yaf-response-abstract.clone.php
-     */
     private function __clone() {}
 
     /**
@@ -2017,7 +1972,7 @@ class Http extends \Yaf\Request_Abstract
     /**
      * Retrieve $_GET variable
      *
-     * @link https://secure.php.net/manual/en/yaf-request-http.getquery.php
+     * @link https://php-legacy-docs.zend.com/manual/php5/en/yaf-request-http.getquery
      *
      * @param string $name the variable name, if not provided returns all
      * @param mixed $default if this parameter is provide, this will be returned if the variable can not be found
@@ -2029,7 +1984,7 @@ class Http extends \Yaf\Request_Abstract
     /**
      * Retrieve $_REQUEST variable
      *
-     * @link https://secure.php.net/manual/en/yaf-request-http.getrequest.php
+     * @link https://php-legacy-docs.zend.com/manual/php5/en/yaf-request-http.getrequest
      *
      * @param string $name the variable name, if not provided returns all
      * @param mixed $default if this parameter is provide, this will be returned if the variable can not be found
@@ -2041,7 +1996,7 @@ class Http extends \Yaf\Request_Abstract
     /**
      * Retrieve $_POST variable
      *
-     * @link https://secure.php.net/manual/en/yaf-request-http.getpost.php
+     * @link https://php-legacy-docs.zend.com/manual/php5/en/yaf-request-http.getpost
      *
      * @param string $name the variable name, if not provided returns all
      * @param mixed $default if this parameter is provide, this will be returned if the variable can not be found
@@ -2053,7 +2008,7 @@ class Http extends \Yaf\Request_Abstract
     /**
      * Retrieve $_COOKIE variable
      *
-     * @link https://secure.php.net/manual/en/yaf-request-http.getcookie.php
+     * @link https://php-legacy-docs.zend.com/manual/php5/en/yaf-request-http.getcookie
      *
      * @param string $name the variable name, if not provided returns all
      * @param mixed $default if this parameter is provide, this will be returned if the variable can not be found
@@ -2065,7 +2020,7 @@ class Http extends \Yaf\Request_Abstract
     /**
      * Retrieve $_FILES variable
      *
-     * @link https://secure.php.net/manual/en/yaf-request-http.getfiles.php
+     * @link https://php-legacy-docs.zend.com/manual/php5/en/yaf-request-http.getfiles
      *
      * @param string $name the variable name, if not provided returns all
      * @param mixed $default if this parameter is provide, this will be returned if the variable can not be found
@@ -2077,7 +2032,7 @@ class Http extends \Yaf\Request_Abstract
     /**
      * Retrieve variable from client, this method will search the name in $_REQUEST params, if the name is not found, then will search in $_POST, $_GET, $_COOKIE, $_SERVER
      *
-     * @link https://secure.php.net/manual/en/yaf-request-http.get.php
+     * @link https://php-legacy-docs.zend.com/manual/php5/en/yaf-request-http.get
      *
      * @param string $name the variable name
      * @param string $default if this parameter is provide, this will be returned if the variable can not be found
@@ -2094,7 +2049,7 @@ class Http extends \Yaf\Request_Abstract
      * <p>
      * This method depends on the request header: HTTP_X_REQUESTED_WITH, some Javascript library doesn't set this header while doing Ajax request
      * </p>
-     * @link https://secure.php.net/manual/en/yaf-request-http.isxmlhttprequest.php
+     * @link https://php-legacy-docs.zend.com/manual/php5/en/yaf-request-http.isxmlhttprequest
      *
      * @return bool
      */
@@ -2108,9 +2063,6 @@ class Http extends \Yaf\Request_Abstract
      */
     public function __construct($request_uri, $base_uri) {}
 
-    /**
-     * @link https://secure.php.net/manual/en/yaf-request-http.clone.php
-     */
     private function __clone() {}
 }/**
  * <b>\Yaf\Request\Simple</b> is particularly used for test purpose. ie. simulate a spacial request under CLI mode.
@@ -2121,7 +2073,7 @@ class Simple extends \Yaf\Request_Abstract
     /**
      * Retrieve $_GET variable
      *
-     * @link https://secure.php.net/manual/en/yaf-request-simple.getquery.php
+     * @link https://php-legacy-docs.zend.com/manual/php5/en/yaf-request-simple.getquery
      *
      * @param string $name the variable name, if not provided returns all
      * @param string $default if this parameter is provide, this will be returned if the variable can not be found
@@ -2133,7 +2085,7 @@ class Simple extends \Yaf\Request_Abstract
     /**
      * Retrieve $_REQUEST variable
      *
-     * @link https://secure.php.net/manual/en/yaf-request-simple.getrequest.php
+     * @link https://php-legacy-docs.zend.com/manual/php5/en/yaf-request-simple.getrequest
      *
      * @param string $name the variable name, if not provided returns all
      * @param string $default if this parameter is provide, this will be returned if the variable can not be found
@@ -2145,7 +2097,7 @@ class Simple extends \Yaf\Request_Abstract
     /**
      * Retrieve $_POST variable
      *
-     * @link https://secure.php.net/manual/en/yaf-request-simple.getpost.php
+     * @link https://php-legacy-docs.zend.com/manual/php5/en/yaf-request-simple.getpost
      *
      * @param string $name the variable name, if not provided returns all
      * @param string $default if this parameter is provide, this will be returned if the variable can not be found
@@ -2157,7 +2109,7 @@ class Simple extends \Yaf\Request_Abstract
     /**
      * Retrieve $_Cookie variable
      *
-     * @link https://secure.php.net/manual/en/yaf-request-simple.getcookie.php
+     * @link https://php-legacy-docs.zend.com/manual/php5/en/yaf-request-simple.getcookie
      *
      * @param string $name the variable name, if not provided returns all
      * @param string $default if this parameter is provide, this will be returned if the variable can not be found
@@ -2177,7 +2129,7 @@ class Simple extends \Yaf\Request_Abstract
     /**
      * Retrieve variable from client, this method will search the name in $_REQUEST params, if the name is not found, then will search in $_POST, $_GET, $_COOKIE, $_SERVER
      *
-     * @link https://secure.php.net/manual/en/yaf-request-simple.get.php
+     * @link https://php-legacy-docs.zend.com/manual/php5/en/yaf-request-simple.get
      *
      * @param string $name the variable name
      * @param string $default if this parameter is provide, this will be returned if the variable can not be found
@@ -2194,7 +2146,7 @@ class Simple extends \Yaf\Request_Abstract
      * <p>
      * This method depends on the request header: HTTP_X_REQUESTED_WITH, some Javascript library doesn't set this header while doing Ajax request
      * </p>
-     * @link https://secure.php.net/manual/en/yaf-request-simple.isxmlhttprequest.php
+     * @link https://php-legacy-docs.zend.com/manual/php5/en/yaf-request-simple.isxmlhttprequest
      *
      * @return bool
      */
@@ -2212,9 +2164,6 @@ class Simple extends \Yaf\Request_Abstract
      */
     public function __construct($method, $controller, $action, $params = null) {}
 
-    /**
-     * @link https://secure.php.net/manual/en/yaf-request-simple.clone.php
-     */
     private function __clone() {}
 }}
 

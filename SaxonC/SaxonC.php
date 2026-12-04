@@ -3,7 +3,7 @@
 namespace Saxon;
 
 /**
- * @link https://www.saxonica.com/saxon-c/documentation/index.html#!api/saxon_c_php_api
+ * @link https://www.saxonica.com/saxon-c/documentation1.2/index.html#!api/saxon_c_php_api
  */
 class SaxonProcessor
 {
@@ -117,7 +117,7 @@ class SaxonProcessor
 }
 
 /**
- * @link https://www.saxonica.com/saxon-c/documentation/index.html#!api/saxon_c_php_api/saxon_c_php_xsltprocessor
+ * @link https://www.saxonica.com/saxon-c/documentation1.2/index.html#!api/saxon_c_php_api/saxon_c_php_xsltprocessor
  */
 class XsltProcessor
 {
@@ -279,7 +279,7 @@ class XsltProcessor
 }
 
 /**
- * @link https://www.saxonica.com/saxon-c/documentation/index.html#!api/saxon_c_php_api/saxon_c_php_xslt30processor
+ * @link https://www.saxonica.com/saxon-c/documentation1.2/index.html#!api/saxon_c_php_api/saxon_c_php_xslt30processor
  */
 class Xslt30Processor
 {
@@ -610,7 +610,7 @@ class Xslt30Processor
 }
 
 /**
- * @link https://www.saxonica.com/saxon-c/documentation/index.html#!api/saxon_c_php_api/saxon_c_php_xqueryprocessor
+ * @link https://www.saxonica.com/saxon-c/documentation1.2/index.html#!api/saxon_c_php_api/saxon_c_php_xqueryprocessor
  */
 class XQueryProcessor
 {
@@ -756,7 +756,7 @@ class XQueryProcessor
 }
 
 /**
- * @link https://www.saxonica.com/saxon-c/documentation/index.html#!api/saxon_c_php_api/saxon_c_php_xpathprocessor
+ * @link https://www.saxonica.com/saxon-c/documentation1.2/index.html#!api/saxon_c_php_api/saxon_c_php_xpathprocessor
  */
 class XPathProcessor
 {
@@ -881,7 +881,7 @@ class XPathProcessor
 }
 
 /**
- * @link https://www.saxonica.com/saxon-c/documentation/index.html#!api/saxon_c_php_api/saxon_c_php_schemavalidator
+ * @link https://www.saxonica.com/saxon-c/documentation1.2/index.html#!api/saxon_c_php_api/saxon_c_php_schemavalidator
  */
 class SchemaValidator
 {
@@ -1004,7 +1004,7 @@ class SchemaValidator
 }
 
 /**
- * @link https://www.saxonica.com/saxon-c/documentation/index.html#!api/saxon_c_php_api/saxon_c_php_xdmvalue
+ * @link https://www.saxonica.com/saxon-c/documentation1.2/index.html#!api/saxon_c_php_api/saxon_c_php_xdmvalue
  */
 class XdmValue
 {
@@ -1039,7 +1039,7 @@ class XdmValue
 }
 
 /**
- * @link https://www.saxonica.com/saxon-c/documentation/index.html#!api/saxon_c_php_api/saxon_c_php_xdmitem
+ * @link https://www.saxonica.com/saxon-c/documentation1.2/index.html#!api/saxon_c_php_api/saxon_c_php_xdmitem
  */
 class XdmItem extends XdmValue
 {
@@ -1080,7 +1080,7 @@ class XdmItem extends XdmValue
 }
 
 /**
- * @link https://www.saxonica.com/saxon-c/documentation/index.html#!api/saxon_c_php_api/saxon_c_php_xdmnode
+ * @link https://www.saxonica.com/saxon-c/documentation1.2/index.html#!api/saxon_c_php_api/saxon_c_php_xdmnode
  */
 class XdmNode extends XdmItem
 {
@@ -1159,7 +1159,7 @@ class XdmNode extends XdmItem
 }
 
 /**
- * @link https://www.saxonica.com/saxon-c/documentation/index.html#!api/saxon_c_php_api/saxon_c_php_xdmatomicvalue
+ * @link https://www.saxonica.com/saxon-c/documentation1.2/index.html#!api/saxon_c_php_api/saxon_c_php_xdmatomicvalue
  */
 class XdmAtomicValue extends XdmItem
 {
