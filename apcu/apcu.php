@@ -462,7 +462,7 @@ function apcu_delete($key) {}
  * overwrite the existing data, and will instead return FALSE. (This is the only difference
  * between apcu_add() and apcu_store().)
  * Array: Names in key, variables in value.
- * @param mixed $var The variable to store
+ * @param mixed $var [optional] The variable to store
  * @param int $ttl Time To Live; store var in the cache for ttl seconds. After the ttl has passed,
  * the stored variable will be expunged from the cache (on the next request). If no ttl is supplied
  * (or if the ttl is 0), the value will persist until it is removed from the cache manually,
