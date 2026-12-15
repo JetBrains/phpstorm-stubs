@@ -39,7 +39,8 @@ class Cluster
     public const DISTRIBUTE_RANDOM = 1;
 
     /**
-     * Distribute readonly commands randomly among replicas only, never the primary.
+     * Distribute readonly commands randomly among replicas. The primary is only used as
+     * a fallback, for example when the slot has no replicas or a transaction is active.
      * Stops trying replicas after the first failed attempt.
      *
      * @see self::OPT_DISTRIBUTE
@@ -48,7 +49,8 @@ class Cluster
     public const DISTRIBUTE_RANDOM_REPLICA = 2;
 
     /**
-     * Distribute readonly commands randomly among replicas only, never the primary.
+     * Distribute readonly commands randomly among replicas. The primary is only used as
+     * a fallback, for example when the slot has no replicas or a transaction is active.
      * Tries to iterate through all replicas until it finds a working one.
      *
      * @see self::OPT_DISTRIBUTE
@@ -175,7 +177,7 @@ class Cluster
     public const FAILOVER_ERROR = 1;
 
     /**
-     * Always distribute readonly commands between master and slaves, at random.
+     * Distribute readonly commands between master and slaves, at random.
      *
      * @see self::OPT_SLAVE_FAILOVER
      * @var int
@@ -183,7 +185,8 @@ class Cluster
     public const FAILOVER_DISTRIBUTE = 2;
 
     /**
-     * Always distribute readonly commands to the slaves, at random.
+     * Distribute readonly commands to the slaves, at random. The master is only used as
+     * a fallback, for example when the slot has no slaves or a transaction is active.
      *
      * @see self::OPT_SLAVE_FAILOVER
      * @var int
@@ -248,6 +251,12 @@ class Cluster
 
     /**
      * Create a cluster object.
+     *
+     * When `$persistent` is omitted, the `relay.default_pconnect` INI setting (enabled by
+     * default) decides whether the connection is persistent. A `persistent` context entry
+     * overrides both.
+     *
+     * The `database`, `capa-redirect` and `backoff` context entries are ignored.
      *
      * @see Relay::__construct() for context options.
      *
@@ -323,13 +332,13 @@ class Cluster
     public function _digest(mixed $value): string {}
 
     /**
-     * Returns the value with the prefix.
+     * Returns the key with the configured prefix applied.
      *
-     * @param  mixed  $value
+     * @param  string  $value
      * @return string
      */
     #[Attributes\Local]
-    public function _prefix(mixed $value): string {}
+    public function _prefix(string $value): string {}
 
     /**
      * Returns the serialized value.
@@ -370,12 +379,13 @@ class Cluster
     /**
      * Interact with ACLs.
      *
+     * @param  array|string  $key_or_address
      * @param  string  $operation
-     * @param  string  ...$args
+     * @param  string|int  ...$args
      * @return mixed
      */
     #[Attributes\RedisCommand, Attributes\ValkeyCommand]
-    public function acl(array|string $key_or_address, string $operation, string ...$args): mixed {}
+    public function acl(array|string $key_or_address, string $operation, mixed ...$args): mixed {}
 
     /**
      * Adds allow pattern(s). Only matching keys will be cached in memory.
@@ -435,7 +445,8 @@ class Cluster
      * @param  array|string  $key_or_address
      * @param  int  $numlocal
      * @param  int  $numremote
-     * @return Cluster|array
+     * @param  int  $timeout
+     * @return Cluster|array|false
      */
     #[Attributes\RedisCommand, Attributes\ValkeyCommand]
     public function waitaof(array|string $key_or_address, int $numlocal, int $numremote, int $timeout): Cluster|array|false {}
@@ -456,11 +467,11 @@ class Cluster
      * @param  mixed  $key
      * @param  int  $start
      * @param  int  $end
-     * @param  bool  $by_bit
+     * @param  bool  $bybit
      * @return Cluster|int|false
      */
     #[Attributes\RedisCommand, Attributes\ValkeyCommand, Attributes\Cached]
-    public function bitcount(mixed $key, int $start = 0, int $end = -1, bool $by_bit = false): Cluster|int|false {}
+    public function bitcount(mixed $key, int $start = 0, int $end = -1, bool $bybit = false): Cluster|int|false {}
 
     /**
      * Perform a bitwise operation on one or more keys, storing the result in a new key.
@@ -479,13 +490,13 @@ class Cluster
      *
      * @param  mixed  $key
      * @param  bool  $bit
-     * @param  int|null  $start
-     * @param  int|null  $end
-     * @param  bool  $by_bit
+     * @param  int  $start
+     * @param  int  $end
+     * @param  bool  $bybit
      * @return Cluster|int|false
      */
     #[Attributes\RedisCommand, Attributes\ValkeyCommand]
-    public function bitpos(mixed $key, bool $bit, ?int $start = null, ?int $end = null, bool $by_bit = false): Cluster|int|false {}
+    public function bitpos(mixed $key, bool $bit, int $start = 0, int $end = -1, bool $bybit = false): Cluster|int|false {}
 
     /**
      * Return absolute bit offsets in an inclusive range, using BYTE units by default.
@@ -578,7 +589,7 @@ class Cluster
      *
      * @param  string|array  $key
      * @param  string|float  $timeout_or_key
-     * @param  array  ...$extra_args
+     * @param  string|float  ...$extra_args
      * @return Cluster|array|null|false
      */
     #[Attributes\RedisCommand, Attributes\ValkeyCommand]
@@ -590,7 +601,7 @@ class Cluster
      *
      * @param  string|array  $key
      * @param  string|float  $timeout_or_key
-     * @param  array  ...$extra_args
+     * @param  string|float  ...$extra_args
      * @return Cluster|array|null|false
      */
     #[Attributes\RedisCommand, Attributes\ValkeyCommand]
@@ -641,7 +652,7 @@ class Cluster
      *
      * @param  string|array  $key
      * @param  string|float  $timeout_or_key
-     * @param  array  ...$extra_args
+     * @param  string|float  ...$extra_args
      * @return Cluster|array|null|false
      */
     #[Attributes\RedisCommand, Attributes\ValkeyCommand]
@@ -652,7 +663,7 @@ class Cluster
      *
      * @param  string|array  $key
      * @param  string|float  $timeout_or_key
-     * @param  array  ...$extra_args
+     * @param  string|float  ...$extra_args
      * @return Cluster|array|null|false
      */
     #[Attributes\RedisCommand, Attributes\ValkeyCommand]
@@ -721,14 +732,14 @@ class Cluster
      * Topology-aware keyspace scanning for matching keys.
      *
      * @param  mixed  $iterator
-     * @param  mixed  $match
+     * @param  string|null  $match
      * @param  int  $count
      * @param  string|null  $type
      * @param  int|null  $slot
      * @return array|false
      */
     #[Attributes\ValkeyCommand]
-    public function clusterscan(mixed &$iterator, mixed $match = null, int $count = 0, string|null $type = null, int|null $slot = null): array|false {}
+    public function clusterscan(mixed &$iterator, string|null $match = null, int $count = 0, string|null $type = null, int|null $slot = null): array|false {}
 
     /**
      * This is a container command for runtime configuration commands.
@@ -742,9 +753,10 @@ class Cluster
     public function config(array|string $key_or_address, string $operation, mixed ...$args): mixed {}
 
     /**
-     * Return an array with details about every Redis command.
+     * Return an array with details about every Redis command, or run the `COMMAND`
+     * subcommand passed as the first argument (such as `COUNT`, `DOCS` or `INFO`).
      *
-     * @param  array  ...$args
+     * @param  mixed  ...$args
      * @return Cluster|array|int|false
      */
     #[Attributes\RedisCommand, Attributes\ValkeyCommand]
@@ -764,6 +776,7 @@ class Cluster
     /**
      * Returns the number of keys in the currently-selected database.
      *
+     * @param  array|string  $key_or_address
      * @return Cluster|int|false
      */
     #[Attributes\RedisCommand, Attributes\ValkeyCommand]
@@ -974,8 +987,8 @@ class Cluster
     public function expiretime(mixed $key): Cluster|int|false {}
 
     /**
-     * Invokes a Redis function. At least one key is required, and all keys
-     * must hash to the same cluster slot.
+     * Invokes a Redis function. All keys must hash to the same cluster slot.
+     * Calls without keys are routed to a random slot.
      *
      * @param  string  $name
      * @param  array  $keys
@@ -987,8 +1000,8 @@ class Cluster
     public function fcall(string $name, array $keys = [], array $argv = [], ?callable $handler = null): mixed {}
 
     /**
-     * Invokes a read-only Redis function. At least one key is required, and
-     * all keys must hash to the same cluster slot.
+     * Invokes a read-only Redis function. All keys must hash to the same cluster slot.
+     * Calls without keys are routed to a random slot.
      *
      * @param  string  $name
      * @param  array  $keys
@@ -1013,21 +1026,21 @@ class Cluster
      * Deletes all the keys of all the existing databases, not just the currently selected one.
      *
      * @param  array|string  $key_or_address
-     * @param  bool|null  $sync
+     * @param  bool  $async
      * @return Cluster|bool
      */
     #[Attributes\RedisCommand, Attributes\ValkeyCommand]
-    public function flushall(array|string $key_or_address, bool|null $sync = null): Cluster|bool {}
+    public function flushall(array|string $key_or_address, bool $async = false): Cluster|bool {}
 
     /**
      * Deletes all the keys of the currently selected database.
      *
      * @param  array|string  $key_or_address
-     * @param  bool|null  $sync
+     * @param  bool  $async
      * @return Cluster|bool
      */
     #[Attributes\RedisCommand, Attributes\ValkeyCommand]
-    public function flushdb(array|string $key_or_address, bool|null $sync = null): Cluster|bool {}
+    public function flushdb(array|string $key_or_address, bool $async = false): Cluster|bool {}
 
     /**
      * Flush the persistent slot cache, if one exists.
@@ -1258,7 +1271,8 @@ class Cluster
 
     /**
      * Get the mode Relay is currently in.
-     * `Relay::ATOMIC` or `Relay::MULTI`.
+     * `Relay::ATOMIC`, `Relay::PIPELINE` or `Relay::MULTI`.
+     * Pass `$masked` to get the raw mode bitmask instead.
      *
      * @param  bool  $masked
      * @return int
@@ -1558,12 +1572,12 @@ class Cluster
      *
      * @param  mixed  $key
      * @param  mixed  $iterator
-     * @param  mixed  $match
+     * @param  string|null  $match
      * @param  int  $count
      * @return array|false
      */
     #[Attributes\RedisCommand, Attributes\ValkeyCommand]
-    public function hscan(mixed $key, mixed &$iterator, mixed $match = null, int $count = 0): array|false {}
+    public function hscan(mixed $key, mixed &$iterator, string|null $match = null, int $count = 0): array|false {}
 
     /**
      * Sets field in the hash stored at key to value.
@@ -1703,7 +1717,9 @@ class Cluster
     public function keys(mixed $pattern): Cluster|array|false {}
 
     /**
-     * @see Relay::flushMemory()
+     * Retrieve the timestamp of the last *user initiated* flush of the in-memory cache.
+     *
+     * @see Relay::lastMemoryFlush()
      *
      * @param  string|null  $endpointId
      * @param  int|null  $db
@@ -1715,6 +1731,7 @@ class Cluster
     /**
      * Returns the UNIX time stamp of the last successful save to disk.
      *
+     * @param  array|string  $key_or_address
      * @return Cluster|int|false
      */
     #[Attributes\RedisCommand, Attributes\ValkeyCommand]
@@ -2056,8 +2073,9 @@ class Cluster
 
     /**
      * Return the approximated cardinality of the set(s) observed by the HyperLogLog at key(s).
+     * All keys must hash to the same slot.
      *
-     * @param  string  $key
+     * @param  string|array  $key
      * @return Cluster|int|false
      */
     #[Attributes\RedisCommand, Attributes\ValkeyCommand]
@@ -2089,8 +2107,9 @@ class Cluster
      * Key routing uses primaries regardless of replica distribution settings;
      * an explicit node argument is honored. The normal read timeout applies.
      * Execution is ordered per node, with no ordering or atomicity across nodes.
-     * Redirects are returned as errors and are not retried. Transport failures
-     * can leave commands partially executed; retrying may duplicate writes.
+     * MOVED and ASK redirects are followed once every node has replied, except
+     * inside MULTI. Transport failures can leave commands partially executed;
+     * retrying may duplicate writes.
      *
      * @return Cluster|bool
      */
@@ -2399,24 +2418,24 @@ class Cluster
      *
      * @param  mixed  $iterator
      * @param  array|string  $key_or_address
-     * @param  mixed  $match
+     * @param  string|null  $match
      * @param  int  $count
      * @param  string|null  $type
      * @return array|false
      */
     #[Attributes\RedisCommand, Attributes\ValkeyCommand]
-    public function scan(mixed &$iterator, array|string $key_or_address, mixed $match = null, int $count = 0, string|null $type = null): array|false {}
+    public function scan(mixed &$iterator, array|string $key_or_address, string|null $match = null, int $count = 0, string|null $type = null): array|false {}
 
     /**
      * Scan the keyspace for matching keys on each master node.
      *
-     * @param  mixed  $match
+     * @param  string|null  $match
      * @param  int  $count
      * @param  string|null  $type
      *
-     * @return \Generator<int, list<string>, void, void>
+     * @return \Generator<int, list<string>, void, void>|false
      */
-    public function fullscan(mixed $match = null, int $count = 0, string|null $type = null): \Generator|false {}
+    public function fullscan(string|null $match = null, int $count = 0, string|null $type = null): \Generator|false {}
 
     /**
      * Returns the set cardinality (number of elements) of the set stored at `$key`.
@@ -2485,10 +2504,10 @@ class Cluster
      * @param  mixed  $key
      * @param  mixed  $value
      * @param  mixed  $options
-     * @return Cluster|string|bool
+     * @return Cluster|string|bool|null
      */
     #[Attributes\RedisCommand, Attributes\ValkeyCommand]
-    public function set(mixed $key, mixed $value, mixed $options = null): Cluster|string|bool {}
+    public function set(mixed $key, mixed $value, mixed $options = null): Cluster|string|bool|null {}
 
     /**
      * Sets a client option.
@@ -2502,13 +2521,24 @@ class Cluster
      * - `OPT_PHPREDIS_COMPATIBILITY`
      * - `OPT_NODE_READ_TIMEOUT`
      * - `OPT_MULTIKEY_REORDERING`
+     * - `OPT_DISTRIBUTE`
+     * - `OPT_FAILOVER`
+     * - `OPT_AVAILABILITY_ZONE`
+     * - `OPT_USE_CACHE`
+     * - `OPT_CLIENT_TRACKING` (requires `OPT_USE_CACHE`)
+     * - `OPT_CAPA_REDIRECT` (can only be enabled before connecting)
+     * - `OPT_RESTORE_PUBSUB`
+     * - `OPT_ADAPTIVE_CACHE`
      *
      * Supported PhpRedis options:
      *
+     * - `OPT_SERIALIZER`
      * - `OPT_PREFIX`
      * - `OPT_READ_TIMEOUT`
+     * - `OPT_TCP_KEEPALIVE`
      * - `OPT_COMPRESSION`
      * - `OPT_COMPRESSION_LEVEL`
+     * - `OPT_PACK_IGNORE_NUMBERS`
      * - `OPT_MAX_RETRIES`
      * - `OPT_BACKOFF_ALGORITHM`
      * - `OPT_BACKOFF_BASE`
@@ -2516,7 +2546,7 @@ class Cluster
      * - `OPT_SCAN`
      * - `OPT_REPLY_LITERAL`
      * - `OPT_NULL_MULTIBULK_AS_NULL`
-     * - `OPT_SLAVE_FAILOVER`
+     * - `OPT_SLAVE_FAILOVER` (also `OPT_REPLICA_FAILOVER`)
      *
      * @param  int  $option
      * @param  mixed  $value
@@ -2615,9 +2645,11 @@ class Cluster
     /**
      * Interact with the Redis slowlog.
      *
+     * The only extra argument is the optional entry count of the `GET` operation.
+     *
      * @param  array|string  $key_or_address
      * @param  string  $operation
-     * @param  mixed  ...$args
+     * @param  int  ...$args
      * @return Cluster|array|int|bool
      */
     #[Attributes\RedisCommand, Attributes\ValkeyCommand]
@@ -2709,12 +2741,12 @@ class Cluster
      *
      * @param  mixed  $key
      * @param  mixed  $iterator
-     * @param  mixed  $match
+     * @param  string|null  $match
      * @param  int  $count
      * @return array|false
      */
     #[Attributes\RedisCommand, Attributes\ValkeyCommand]
-    public function sscan(mixed $key, mixed &$iterator, mixed $match = null, int $count = 0): array|false {}
+    public function sscan(mixed $key, mixed &$iterator, string|null $match = null, int $count = 0): array|false {}
 
     /**
      * Subscribes to the specified shard channels.
@@ -2898,10 +2930,10 @@ class Cluster
      * @param  mixed  $key
      * @param  mixed  $element
      * @param  bool  $raw
-     * @return Cluster|array|false
+     * @return Cluster|array|null|false
      */
     #[Attributes\RedisCommand]
-    public function vemb(mixed $key, mixed $element, bool $raw = false): Cluster|array|false {}
+    public function vemb(mixed $key, mixed $element, bool $raw = false): Cluster|array|null|false {}
 
     /**
      * Get any attributes for a given vector set member.
@@ -2909,19 +2941,19 @@ class Cluster
      * @param  mixed  $key
      * @param  mixed  $element
      * @param  bool  $raw
-     * @return Cluster|array|string|false
+     * @return Cluster|array|string|null|false
      */
     #[Attributes\RedisCommand]
-    public function vgetattr(mixed $key, mixed $element, bool $raw = false): Cluster|array|string|false {}
+    public function vgetattr(mixed $key, mixed $element, bool $raw = false): Cluster|array|string|null|false {}
 
     /**
      * Return metadata about a vector set.
      *
      * @param  mixed  $key
-     * @return Cluster|array|false
+     * @return Cluster|array|null|false
      */
     #[Attributes\RedisCommand]
-    public function vinfo(mixed $key): Cluster|array|false {}
+    public function vinfo(mixed $key): Cluster|array|null|false {}
 
     /**
      * Returns whether or not the element is a member of a vector set.
@@ -2939,20 +2971,20 @@ class Cluster
      * @param  mixed  $key
      * @param  mixed  $element
      * @param  bool  $withscores
-     * @return Cluster|array|false
+     * @return Cluster|array|null|false
      */
     #[Attributes\RedisCommand]
-    public function vlinks(mixed $key, mixed $element, bool $withscores = false): Cluster|array|false {}
+    public function vlinks(mixed $key, mixed $element, bool $withscores = false): Cluster|array|null|false {}
 
     /**
      * Get one or more random members from a vector set.
      *
      * @param  mixed  $key
      * @param  int  $count
-     * @return Cluster|array|string|false
+     * @return Cluster|array|string|null|false
      */
     #[Attributes\RedisCommand]
-    public function vrandmember(mixed $key, int $count = 0): Cluster|array|string|false {}
+    public function vrandmember(mixed $key, int $count = 0): Cluster|array|string|null|false {}
 
     /**
      * Get a lexicographical range of elements from a vector set.
@@ -3049,13 +3081,14 @@ class Cluster
      *
      * @param  string  $key
      * @param  string  $id
+     * @param  array  $values
      * @param  int  $maxlen
      * @param  bool  $approx
      * @param  bool  $nomkstream
-     * @return Cluster|string|false
+     * @return Cluster|string|null|false
      */
     #[Attributes\RedisCommand, Attributes\ValkeyCommand]
-    public function xadd(mixed $key, string $id, array $values, int $maxlen = 0, bool $approx = false, bool $nomkstream = false): Cluster|string|false {}
+    public function xadd(mixed $key, string $id, array $values, int $maxlen = 0, bool $approx = false, bool $nomkstream = false): Cluster|string|null|false {}
 
     /**
      * Automatically take ownership of stream message(s) by metrics.
@@ -3455,8 +3488,8 @@ class Cluster
     public function zrangebyscore(mixed $key, mixed $start, mixed $end, mixed $options = null): Cluster|array|false {}
 
     /**
-     * Returns all the elements in the sorted set at key with a score between
-     * max and min (including elements with score equal to max or min).
+     * Stores a range of elements from the sorted set at `$srckey` in the sorted set
+     * at `$dstkey`, and returns the number of elements in the resulting sorted set.
      *
      * @param  mixed  $dstkey
      * @param  mixed  $srckey
@@ -3476,10 +3509,10 @@ class Cluster
      * @param  mixed  $key
      * @param  mixed  $rank
      * @param  bool  $withscore
-     * @return Cluster|array|int|false
+     * @return Cluster|array|int|null|false
      */
     #[Attributes\RedisCommand, Attributes\ValkeyCommand]
-    public function zrank(mixed $key, mixed $rank, bool $withscore = false): Cluster|array|int|false {}
+    public function zrank(mixed $key, mixed $rank, bool $withscore = false): Cluster|array|int|null|false {}
 
     /**
      * Removes the specified members from the sorted set stored at key.
@@ -3579,32 +3612,32 @@ class Cluster
      * @param  mixed  $key
      * @param  mixed  $rank
      * @param  bool  $withscore
-     * @return Cluster|array|int|false
+     * @return Cluster|array|int|null|false
      */
     #[Attributes\RedisCommand, Attributes\ValkeyCommand]
-    public function zrevrank(mixed $key, mixed $rank, bool $withscore = false): Cluster|array|int|false {}
+    public function zrevrank(mixed $key, mixed $rank, bool $withscore = false): Cluster|array|int|null|false {}
 
     /**
      * Iterates elements of Sorted Set types and their associated scores.
      *
      * @param  mixed  $key
      * @param  mixed  $iterator
-     * @param  mixed  $match
+     * @param  string|null  $match
      * @param  int  $count
      * @return array|false
      */
     #[Attributes\RedisCommand, Attributes\ValkeyCommand]
-    public function zscan(mixed $key, mixed &$iterator, mixed $match = null, int $count = 0): array|false {}
+    public function zscan(mixed $key, mixed &$iterator, string|null $match = null, int $count = 0): array|false {}
 
     /**
      * Returns the score of member in the sorted set at key.
      *
      * @param  mixed  $key
      * @param  mixed  $member
-     * @return Cluster|float|false
+     * @return Cluster|float|null|false
      */
     #[Attributes\RedisCommand, Attributes\ValkeyCommand]
-    public function zscore(mixed $key, mixed $member): Cluster|float|false {}
+    public function zscore(mixed $key, mixed $member): Cluster|float|null|false {}
 
     /**
      * This command is similar to ZUNIONSTORE, but instead of storing

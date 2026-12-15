@@ -4,7 +4,7 @@ namespace Relay;
 
 /**
  * Lazily iterates the keys of `BLESS SCAN`, fetching one page at a time. Rewinding
- * restarts the scan once a key has been consumed.
+ * restarts the scan once a key has been consumed or the scan has finished.
  *
  * @implements \Iterator<int, string>
  */
@@ -32,7 +32,7 @@ final class BlessScanIterator implements \Iterator
     public function next(): void {}
 
     /**
-     * Restarts the scan if any keys have been consumed.
+     * Restarts the scan if any keys have been consumed or the scan has finished.
      *
      * @return void
      */
