@@ -17,8 +17,9 @@ class Sentinel
     public const OPT_THROW_ON_ERR = 1;
 
     /**
-     * Whether \Relay\Sentinel should automatically discover other sentinels in the
-     * cluster, so it may use them if we fail to communicate with the first one.
+     * Reserved for automatically discovering other sentinels in the cluster, so they may
+     * be used if we fail to communicate with the first one. This is not implemented yet:
+     * `setOption()` and `getOption()` always return `false` for it.
      *
      * @var int
      */
