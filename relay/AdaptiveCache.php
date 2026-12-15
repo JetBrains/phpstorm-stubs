@@ -44,7 +44,10 @@ class AdaptiveCache
     public int $depth = 0;
 
     /**
-     * Minimum number of events before a key is cached.
+     * Number of events (reads + writes) a key needs before `minRatio` is applied.
+     *
+     * While a key has fewer than `abs($minEvents)` events it is cached when this is
+     * positive and never cached when it is negative.
      *
      * @readonly
      * @var int
@@ -73,9 +76,14 @@ class AdaptiveCache
     protected function __construct() {}
 
     /**
-     * Returns the estimated load factor.
+     * Returns the estimated load factor of the count-min sketch as a percentage (0-100),
+     * or `0.0` when the adaptive cache is inactive.
      *
-     * @return float|false
+     * Only the first `$depth` rows of the sketch are considered; a value below 1 or above
+     * the sketch's depth considers all of them.
+     *
+     * @param  int  $depth
+     * @return float
      */
     #[Attributes\Local]
     public function loadFactor(int $depth = 1): float|false {}
@@ -90,10 +98,11 @@ class AdaptiveCache
     public function flush(bool $async = true): bool {}
 
     /**
-     * Returns stats for given key name.
+     * Returns the estimated read and write counts for the given key, or `false` when the
+     * adaptive cache is inactive.
      *
      * @param  string  $key
-     * @return array|false
+     * @return array{reads: int, writes: int}|false
      */
     #[Attributes\Local]
     public function stats(string $key): array|false {}
@@ -107,7 +116,7 @@ class AdaptiveCache
      * @return bool
      */
     #[Attributes\Local]
-    public function incrBy(string $key, bool $write, int $count): bool {}
+    public function incrBy(string $key, bool $write, int $count = 1): bool {}
 
     /**
      * Get the last time the adaptive cache was flushed.

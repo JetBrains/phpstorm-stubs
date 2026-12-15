@@ -19,11 +19,11 @@ class Table
     /**
      * Get the value and metadata of key.
      *
-     * @param  mixed  $key
+     * @param  string  $key
      * @param  string|null  $namespace
      * @return array{0: mixed, 1: array{cached: bool, length: int}}|false
      */
-    public static function getWithMeta(mixed $key, ?string $namespace = null): array|false {}
+    public static function getWithMeta(string $key, ?string $namespace = null): array|false {}
 
     /**
      * Sets a key and its value.
@@ -68,6 +68,9 @@ class Table
      * Fields that never held a value have no type, and buckets in which a field
      * held no value are returned as `null`.
      *
+     * Each row is `[bucket timestamp in milliseconds, number of recordMetrics() calls in
+     * the bucket, ...values]`, with one value per entry in `fields`, in order.
+     *
      * @param  string  $key
      * @param  int|null  $from
      * @param  int|null  $to
@@ -105,8 +108,8 @@ class Table
     public static function delete(string $key, ?string $namespace = null): bool {}
 
     /**
-     * Returns the remaining time to live of a key that has a timeout,
-     * or `false` if the key doesn't exist or has no timeout.
+     * Returns the remaining time to live of a key in seconds, `-1` if the key has no
+     * timeout, or `false` if the key doesn't exist.
      *
      * @param  string  $key
      * @param  string|null  $namespace
@@ -148,9 +151,11 @@ class Table
     public static function memory(?string $namespace = null): int|false {}
 
     /**
-     * Returns all table namespaces.
+     * Returns all table namespaces, mapped to the number of keys stored in each. The default
+     * namespace is listed as `''`, and the counts include expired keys that have not been
+     * removed yet, so they can be higher than `count()`.
      *
-     * @return array|false
+     * @return array<int|string, int>|false
      */
     public static function namespaces(): array|false {}
 
@@ -164,16 +169,16 @@ class Table
     /**
      * Scan the keyspace for matching keys on each namespace.
      *
-     * @param  mixed  $match
+     * @param  string|null  $match
      * @param  int  $count
      * @return \Generator<int, list<string>>|false
      */
-    public static function fullscan(mixed $match = null, int $count = 0): \Generator|false {}
+    public static function fullscan(?string $match = null, int $count = 0): \Generator|false {}
 
     /**
      * Returns statistics about Table.
      *
-     * @return array<string, mixed>|false
+     * @return array{total_keys: int, total_memory: int}
      */
     public static function stats(): array|false {}
 }
