@@ -20,5 +20,5 @@ class RuntimeException extends \RuntimeException implements Exception
      *
      * @since 1.6.0
      */
-    final public function hasErrorLabel(string $label): bool {}
+    final public function hasErrorLabel(string $errorLabel): bool {}
 }

@@ -16,7 +16,7 @@ final class Javascript implements Type, JavascriptInterface, JsonSerializable, S
      * Construct a new Javascript
      * @link https://php.net/manual/en/mongodb-bson-javascript.construct.php
      */
-    final public function __construct(string $javascript, array|object|null $scope = null) {}
+    final public function __construct(string $code, array|object|null $scope = null) {}
 
     public static function __set_state(array $properties): self {}
 

@@ -16,7 +16,7 @@ final class Timestamp implements TimestampInterface, JsonSerializable, Type, Str
      * Construct a new Timestamp
      * @link https://php.net/manual/en/mongodb-bson-timestamp.construct.php
      */
-    final public function __construct(int $increment, int $timestamp) {}
+    final public function __construct(int|string $increment, int|string $timestamp) {}
 
     /**
      * Returns the string representation of this Timestamp
