@@ -157,7 +157,7 @@ final class Server
      * @link https://php.net/manual/en/mongodb-driver-server.executequery.php
      * @param string $namespace A fully qualified namespace (e.g. "databaseName.collectionName").
      * @param Query $query The MongoDB\Driver\Query to execute.
-     * @param array|ReadPreference|null $options options Option Type Description readPreference
+     * @param array|null $options options Option Type Description readPreference
      * MongoDB\Driver\ReadPreference A read preference to use for selecting a server for the
      * operation. session MongoDB\Driver\Session A session to associate with the operation.
      * @throws InvalidArgumentException on argument parsing errors.
@@ -166,7 +166,7 @@ final class Server
      * @throws RuntimeException on other errors (e.g. invalid command, issuing a write command to a secondary).
      * @return Cursor Returns MongoDB\Driver\Cursor on success.
      */
-    final public function executeQuery(string $namespace, Query $query, array|ReadPreference|null $options = null): CursorInterface {}
+    final public function executeQuery(string $namespace, Query $query, array|null $options = null): CursorInterface {}
 
     /**
      * Returns the hostname of this server
@@ -187,7 +187,7 @@ final class Server
      * @link https://php.net/manual/en/mongodb-driver-server.getlatency.php
      * @throws InvalidArgumentException on argument parsing errors.
      */
-    final public function getLatency(): int {}
+    final public function getLatency(): ?int {}
 
     /**
      * Returns the port on which this server is listening

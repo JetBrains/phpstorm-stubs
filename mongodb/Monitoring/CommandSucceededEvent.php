@@ -76,6 +76,15 @@ class CommandSucceededEvent
     final public function getCommandName(): string {}
 
     /**
+     * Returns the database on which the command was executed.
+     * @link https://secure.php.net/manual/en/mongodb-driver-monitoring-commandsucceededevent.getdatabasename.php
+     * @return string the database on which the command was executed.
+     * @throws \InvalidArgumentException on argument parsing errors.
+     * @since 1.19.0
+     */
+    final public function getDatabaseName(): string {}
+
+    /**
      * Returns the command's duration in microseconds
      * The command's duration is a calculated value that includes the time to send the message and receive the reply from the server.
      * @link   https://secure.php.net/manual/en/mongodb-driver-monitoring-commandsucceededevent.getdurationmicros.php

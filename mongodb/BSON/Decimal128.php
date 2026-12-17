@@ -17,7 +17,7 @@ final class Decimal128 implements Type, Decimal128Interface, JsonSerializable, S
      * @link https://php.net/manual/en/mongodb-bson-decimal128.construct.php
      * @param string $value A decimal string.
      */
-    final public function __construct(string $value = '') {}
+    final public function __construct(string $value) {}
 
     /**
      * Returns the string representation of this Decimal128

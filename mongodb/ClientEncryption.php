@@ -32,6 +32,11 @@ final class ClientEncryption
     public const ALGORITHM_RANGE = 'Range';
 
     /**
+     * @since 2.6.0
+     */
+    public const ALGORITHM_STRING = 'String';
+
+    /**
      * @since 1.14.0
      */
     public const QUERY_TYPE_EQUALITY = 'equality';
@@ -40,6 +45,21 @@ final class ClientEncryption
      * @since 1.20.0
      */
     public const QUERY_TYPE_RANGE = 'range';
+
+    /**
+     * @since 2.6.0
+     */
+    public const QUERY_TYPE_PREFIX = 'prefix';
+
+    /**
+     * @since 2.6.0
+     */
+    public const QUERY_TYPE_SUFFIX = 'suffix';
+
+    /**
+     * @since 2.6.0
+     */
+    public const QUERY_TYPE_SUBSTRING = 'substring';
 
     /**
      * @since 1.14.0
@@ -73,12 +93,12 @@ final class ClientEncryption
     /**
      * Decrypts an encrypted value (BSON binary of subtype 6).
      * @link https://www.php.net/manual/en/mongodb-driver-clientencryption.decrypt.php
-     * @param \MongoDB\BSON\BinaryInterface $keyVaultClient A MongoDB\BSON\Binary instance with subtype 6 containing the encrypted value.
+     * @param Binary $value A MongoDB\BSON\Binary instance with subtype 6 containing the encrypted value.
      * @return mixed Returns the decrypted value
      * @throws InvalidArgumentException On argument parsing errors.
      * @throws EncryptionException If an error occurs while decrypting the value.
      */
-    final public function decrypt(Binary $keyVaultClient) {}
+    final public function decrypt(Binary $value): mixed {}
 
     /**
      * Deletes a key document
@@ -99,7 +119,7 @@ final class ClientEncryption
      * @throws InvalidArgumentException On argument parsing errors.
      * @throws EncryptionException If an error occurs while encrypting the value.
      */
-    final public function encrypt($value, ?array $options = null): Binary {}
+    final public function encrypt(mixed $value, ?array $options = null): Binary {}
 
     /**
      * Encrypts a Match Expression or Aggregate Expression to query a range index
