@@ -75,7 +75,7 @@ final class BulkWrite implements \Countable
      * @return mixed If the document did not have an _id, a MongoDB\BSON\ObjectId will be generated and returned; otherwise, no value is returned.
      * @throws InvalidArgumentException on argument parsing errors.
      */
-    final public function insert(array|object $document) {}
+    final public function insert(array|object $document): mixed {}
 
     /**
      * Add an update operation to the bulk
@@ -110,5 +110,5 @@ final class BulkWrite implements \Countable
      * document. false
      * @throws InvalidArgumentException on argument parsing errors.
      */
-    final public function update(array|object $filter, array|object $newObj, ?array $updateOptions = null) {}
+    final public function update(array|object $filter, array|object $newObj, ?array $updateOptions = null): void {}
 }

@@ -63,7 +63,7 @@ final class Manager
      * @throws \MongoDB\Driver\Exception\InvalidArgumentException On argument parsing errors.
      * @throws \MongoDB\Driver\Exception\RuntimeException If the extension was compiled without libmongocrypt support.
      */
-    final public function createClientEncryption(array $options) {}
+    final public function createClientEncryption(array $options): ClientEncryption {}
 
     /**
      * Execute one or more write operations
@@ -241,7 +241,7 @@ final class Manager
      * @throws RuntimeException if a server matching the read preference could not be found.
      * @return Server Returns a MongoDB\Driver\Server matching the read preference.
      */
-    final public function selectServer(?ReadPreference $readPreference = null) {}
+    final public function selectServer(?ReadPreference $readPreference = null): Server {}
 
     /**
      * Start a new client session for use with this client
@@ -273,7 +273,7 @@ final class Manager
      * @link https://secure.php.net/manual/en/mongodb-driver-manager.startsession.php
      * @since 1.4.0
      */
-    final public function startSession(?array $options = null) {}
+    final public function startSession(?array $options = null): Session {}
 
     /**
      * Registers a monitoring event subscriber with this Manager

@@ -140,5 +140,5 @@ final class ReadPreference implements Serializable
      */
     final public function bsonSerialize(): stdClass {}
 
-    final public function getMaxStalenessSeconds() {}
+    final public function getMaxStalenessSeconds(): int {}
 }
