@@ -427,14 +427,14 @@ function apcu_sma_info($limited = false) {}
  * @param string|string[] $key String: Store the variable using this name. Keys are cache-unique,
  * so storing a second value with the same key will overwrite the original value.
  * Array: Names in key, variables in value.
- * @param mixed $var [optional] The variable to store
+ * @param mixed $value [optional] The variable to store
  * @param int $ttl [optional]  Time To Live; store var in the cache for ttl seconds. After the ttl has passed,
  * the stored variable will be expunged from the cache (on the next request). If no ttl is supplied
  * (or if the ttl is 0), the value will persist until it is removed from the cache manually,
  * or otherwise fails to exist in the cache (clear, restart, etc.).
  * @return bool|array Returns TRUE on success or FALSE on failure | array with error keys.
  */
-function apcu_store($key, $var, $ttl = 0) {}
+function apcu_store($key, $value, $ttl = 0) {}
 
 /**
  * Fetch a stored variable from the cache
@@ -462,7 +462,7 @@ function apcu_delete($key) {}
  * overwrite the existing data, and will instead return FALSE. (This is the only difference
  * between apcu_add() and apcu_store().)
  * Array: Names in key, variables in value.
- * @param mixed $var [optional] The variable to store
+ * @param mixed $value [optional] The variable to store
  * @param int $ttl Time To Live; store var in the cache for ttl seconds. After the ttl has passed,
  * the stored variable will be expunged from the cache (on the next request). If no ttl is supplied
  * (or if the ttl is 0), the value will persist until it is removed from the cache manually,
@@ -470,17 +470,17 @@ function apcu_delete($key) {}
  * @return bool|array Returns TRUE if something has effectively been added into the cache, FALSE otherwise.
  * Second syntax returns array with error keys.
  */
-function apcu_add($key, $var, $ttl = 0) {}
+function apcu_add($key, $value, $ttl = 0) {}
 
 /**
  * Checks if APCu key exists
  * @link https://php.net/manual/en/function.apcu-exists.php
- * @param string|string[] $keys A string, or an array of strings, that contain keys.
+ * @param string|string[] $key A string, or an array of strings, that contain keys.
  * @return bool|string[] Returns TRUE if the key exists, otherwise FALSE
  * Or if an array was passed to keys, then an array is returned that
  * contains all existing keys, or an empty array if none exist.
  */
-function apcu_exists($keys) {}
+function apcu_exists($key) {}
 
 /**
  * Increase a stored number
@@ -542,7 +542,7 @@ function apcu_cas($key, $old, $new) {}
  * @link https://php.net/manual/en/function.apcu-entry.php
  *
  * @param string $key Identity of cache entry
- * @param callable $generator A callable that accepts key as the only argument and returns the value to cache.
+ * @param callable $callback A callable that accepts key as the only argument and returns the value to cache.
  * <p>Warning
  * The only APCu function that can be called safely by generator is apcu_entry().</p>
  * @param int $ttl [optional] Time To Live; store var in the cache for ttl seconds.
@@ -552,7 +552,7 @@ function apcu_cas($key, $old, $new) {}
  * @return mixed Returns the cached value
  * @since APCu 5.1.0
  */
-function apcu_entry($key, callable $generator, $ttl = 0) {}
+function apcu_entry($key, callable $callback, $ttl = 0) {}
 
 /**
  * Retrieves cached information from APCu's data store
