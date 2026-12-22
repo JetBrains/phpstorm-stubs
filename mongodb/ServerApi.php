@@ -14,4 +14,8 @@ final class ServerApi implements Serializable
     final public static function __set_state(array $properties): ServerApi {}
 
     final public function bsonSerialize(): stdClass {}
+
+    final public function __unserialize(array $data): void {}
+
+    final public function __serialize(): array {}
 }

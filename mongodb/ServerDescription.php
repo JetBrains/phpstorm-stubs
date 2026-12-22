@@ -55,6 +55,4 @@ final class ServerDescription
      * @link https://www.php.net/manual/en/mongodb-driver-serverdescription.gettype.php
      */
     final public function getType(): string {}
-
-    final public function __wakeup(): void {}
 }

@@ -11,7 +11,7 @@ use MongoDB\Driver\Exception\InvalidArgumentException;
  */
 final class MinKey implements Type, MinKeyInterface, JsonSerializable
 {
-    public static function __set_state(array $properties): self {}
+    final public static function __set_state(array $properties): self {}
 
     /**
      * Returns a representation that can be converted to JSON
@@ -21,4 +21,8 @@ final class MinKey implements Type, MinKeyInterface, JsonSerializable
      * @throws InvalidArgumentException on argument parsing errors
      */
     final public function jsonSerialize(): mixed {}
+
+    final public function __unserialize(array $data): void {}
+
+    final public function __serialize(): array {}
 }

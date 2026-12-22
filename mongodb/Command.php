@@ -21,6 +21,4 @@ final class Command
      * @since 1.0.0
      */
     final public function __construct(array|object $document, ?array $commandOptions = null) {}
-
-    final public function __wakeup() {}
 }

@@ -47,8 +47,6 @@ final class Session
      */
     final private function __construct() {}
 
-    final public function __wakeup() {}
-
     /**
      * Aborts a transaction
      * @link https://secure.php.net/manual/en/mongodb-driver-session.aborttransaction.php

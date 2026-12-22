@@ -26,7 +26,7 @@ final class ObjectId implements Type, ObjectIdInterface, JsonSerializable, Strin
      */
     final public function __toString(): string {}
 
-    public static function __set_state(array $properties): self {}
+    final public static function __set_state(array $properties): self {}
 
     /**
      * Returns the timestamp component of this ObjectId
@@ -43,4 +43,8 @@ final class ObjectId implements Type, ObjectIdInterface, JsonSerializable, Strin
      * @return mixed data which can be serialized by json_encode()
      */
     final public function jsonSerialize(): mixed {}
+
+    final public function __unserialize(array $data): void {}
+
+    final public function __serialize(): array {}
 }

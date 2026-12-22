@@ -36,8 +36,6 @@ final class Server
      */
     final private function __construct() {}
 
-    final public function __wakeup() {}
-
     /**
      * Execute one or more write operations on this server
      * @link https://php.net/manual/en/mongodb-driver-server.executebulkwrite.php

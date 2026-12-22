@@ -40,7 +40,7 @@ final class ReadConcern implements Serializable
      */
     final public function __construct(?string $level = null) {}
 
-    public static function __set_state(array $properties) {}
+    final public static function __set_state(array $properties): ReadConcern {}
 
     /**
      * Returns the ReadConcern's "level" option
@@ -64,4 +64,6 @@ final class ReadConcern implements Serializable
      * @throws \MongoDB\Driver\Exception\InvalidArgumentException On argument parsing errors.
      */
     final public function isDefault(): bool {}
+
+    final public function __unserialize(array $data): void {}
 }

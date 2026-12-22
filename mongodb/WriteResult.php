@@ -65,8 +65,6 @@ final class WriteResult
 
     final private function __construct() {}
 
-    final public function __wakeup() {}
-
     /**
      * Returns the number of documents deleted. Throws an exception if the write was unacknowledged
      * @link https://php.net/manual/en/mongodb-driver-writeresult.getdeletedcount.php

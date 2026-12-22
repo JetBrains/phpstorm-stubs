@@ -18,8 +18,6 @@ final class Cursor implements CursorInterface
      */
     final private function __construct() {}
 
-    final public function __wakeup() {}
-
     /**
      * Returns the current element.
      * @link https://www.php.net/manual/en/mongodb-driver-cursor.current.php

@@ -17,7 +17,7 @@ final class Int64 implements Type, JsonSerializable, Stringable
     /** @since 1.16.0 */
     final public function __construct(string|int $value) {}
 
-    public static function __set_state(array $properties): self {}
+    final public static function __set_state(array $properties): self {}
 
     /**
      * Returns a representation that can be converted to JSON
@@ -32,4 +32,8 @@ final class Int64 implements Type, JsonSerializable, Stringable
      * @return string Returns the string representation of this Symbol.
      */
     final public function __toString(): string {}
+
+    final public function __unserialize(array $data): void {}
+
+    final public function __serialize(): array {}
 }

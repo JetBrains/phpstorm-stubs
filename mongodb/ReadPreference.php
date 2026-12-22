@@ -107,7 +107,7 @@ final class ReadPreference implements Serializable
      */
     final public function __construct(string $mode, ?array $tagSets = null, ?array $options = null) {}
 
-    public static function __set_state(array $properties) {}
+    final public static function __set_state(array $properties): ReadPreference {}
 
     /**
      * Returns the ReadPreference's "hedge" option
@@ -141,4 +141,6 @@ final class ReadPreference implements Serializable
     final public function bsonSerialize(): stdClass {}
 
     final public function getMaxStalenessSeconds(): int {}
+
+    final public function __unserialize(array $data): void {}
 }

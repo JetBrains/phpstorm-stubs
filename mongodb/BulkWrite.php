@@ -36,8 +36,6 @@ final class BulkWrite implements \Countable
      */
     final public function __construct(?array $options = null) {}
 
-    final public function __wakeup() {}
-
     /**
      * Count expected roundtrips for executing the bulk
      * Returns the expected number of client-to-server roundtrips required to execute all write operations in the BulkWrite.
