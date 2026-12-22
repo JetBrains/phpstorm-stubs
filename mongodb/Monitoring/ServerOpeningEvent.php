@@ -43,6 +43,4 @@ final class ServerOpeningEvent
      * @link https://www.php.net/manual/en/mongodb-driver-monitoring-serveropeningevent.gettopologyid.php
      */
     final public function getTopologyId(): ObjectId {}
-
-    final public function __wakeup(): void {}
 }

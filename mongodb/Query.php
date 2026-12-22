@@ -85,6 +85,4 @@ final class Query
      * @throws InvalidArgumentException on argument parsing errors.
      */
     final public function __construct(array|object $filter, ?array $queryOptions = null) {}
-
-    final public function __wakeup() {}
 }

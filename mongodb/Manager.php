@@ -31,8 +31,6 @@ final class Manager
      */
     final public function __construct(?string $uri = null, ?array $uriOptions = null, ?array $driverOptions = null) {}
 
-    final public function __wakeup() {}
-
     /**
      * Return a ClientEncryption instance.
      * @link https://php.net/manual/en/mongodb-driver-manager.createclientencryption.php

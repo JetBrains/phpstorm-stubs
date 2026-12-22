@@ -10,7 +10,7 @@ use MongoDB\Driver\Server;
  * @link https://secure.php.net/manual/en/class.mongodb-driver-monitoring-commandfailedevent.php
  * @since 1.3.0
  */
-class CommandFailedEvent
+final class CommandFailedEvent
 {
     /**
      * @since 2.3.0
@@ -68,8 +68,6 @@ class CommandFailedEvent
     public readonly ?int $serverConnectionId;
 
     final private function __construct() {}
-
-    final public function __wakeup() {}
 
     /**
      * Returns the command name.

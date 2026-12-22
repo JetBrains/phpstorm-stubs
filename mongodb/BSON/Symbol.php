@@ -32,4 +32,13 @@ final class Symbol implements JsonSerializable, Type, Stringable
      * @return string Returns the string representation of this Symbol.
      */
     final public function __toString(): string {}
+
+    /**
+     * @since 1.16.0
+     */
+    final public static function __set_state(array $properties): self {}
+
+    final public function __unserialize(array $data): void {}
+
+    final public function __serialize(): array {}
 }

@@ -52,7 +52,7 @@ final class WriteConcern implements Serializable
      */
     final public function __construct(string|int $w, ?int $wtimeout = null, ?bool $journal = null) {}
 
-    public static function __set_state(array $properties) {}
+    final public static function __set_state(array $properties): WriteConcern {}
 
     /**
      * Returns the WriteConcern's "journal" option
@@ -82,4 +82,6 @@ final class WriteConcern implements Serializable
     final public function bsonSerialize(): stdClass {}
 
     final public function isDefault(): bool {}
+
+    final public function __unserialize(array $data): void {}
 }

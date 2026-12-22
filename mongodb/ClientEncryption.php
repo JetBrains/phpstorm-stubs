@@ -66,8 +66,6 @@ final class ClientEncryption
      */
     final public function __construct(array $options) {}
 
-    final public function __wakeup() {}
-
     /**
      * Adds an alternate name to a key document
      * @link https://www.php.net/manual/en/mongodb-driver-clientencryption.addkeyaltname.php

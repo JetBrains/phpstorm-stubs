@@ -25,8 +25,6 @@ final class WriteConcernError
 
     final private function __construct() {}
 
-    final public function __wakeup() {}
-
     /**
      * Returns the WriteConcernError's error code
      * @link https://php.net/manual/en/mongodb-driver-writeconcernerror.getcode.php

@@ -21,6 +21,4 @@ final class TopologyClosedEvent
      * @link https://www.php.net/manual/en/mongodb-driver-monitoring-topologyclosedevent.gettopologyid.php
      */
     final public function getTopologyId(): ObjectId {}
-
-    final public function __wakeup(): void {}
 }

@@ -18,7 +18,7 @@ final class Javascript implements Type, JavascriptInterface, JsonSerializable, S
      */
     final public function __construct(string $code, array|object|null $scope = null) {}
 
-    public static function __set_state(array $properties): self {}
+    final public static function __set_state(array $properties): self {}
 
     /**
      * Returns the Javascript's code
@@ -46,4 +46,8 @@ final class Javascript implements Type, JavascriptInterface, JsonSerializable, S
      * @throws InvalidArgumentException on argument parsing errors
      */
     final public function jsonSerialize(): mixed {}
+
+    final public function __unserialize(array $data): void {}
+
+    final public function __serialize(): array {}
 }

@@ -5,7 +5,7 @@ namespace MongoDB\Driver;
 /**
  * @since 1.13.0
  */
-class TopologyDescription
+final class TopologyDescription
 {
     public const TYPE_UNKNOWN = 'Unknown';
     public const TYPE_SINGLE = 'Single';
@@ -41,6 +41,4 @@ class TopologyDescription
      * @link https://www.php.net/manual/en/mongodb-driver-topologydescription.haswritableserver.php
      */
     final public function hasWritableServer(): bool {}
-
-    final public function __wakeup(): void {}
 }

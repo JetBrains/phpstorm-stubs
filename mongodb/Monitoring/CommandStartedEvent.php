@@ -10,7 +10,7 @@ use MongoDB\Driver\Server;
  * @link https://secure.php.net/manual/en/class.mongodb-driver-monitoring-commandstartedevent.php
  * @since 1.3.0
  */
-class CommandStartedEvent
+final class CommandStartedEvent
 {
     /**
      * @since 2.3.0
@@ -58,8 +58,6 @@ class CommandStartedEvent
     public readonly ?int $serverConnectionId;
 
     final private function __construct() {}
-
-    final public function __wakeup() {}
 
     /**
      * Returns the command document

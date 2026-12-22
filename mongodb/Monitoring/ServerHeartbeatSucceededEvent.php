@@ -63,6 +63,4 @@ final class ServerHeartbeatSucceededEvent
      * @link https://www.php.net/manual/en/mongodb-driver-monitoring-serverheartbeatsucceededevent.isawaited.php
      */
     final public function isAwaited(): bool {}
-
-    final public function __wakeup(): void {}
 }

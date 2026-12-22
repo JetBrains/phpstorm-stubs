@@ -24,7 +24,7 @@ final class Timestamp implements TimestampInterface, JsonSerializable, Type, Str
      */
     final public function __toString(): string {}
 
-    public static function __set_state(array $properties): self {}
+    final public static function __set_state(array $properties): self {}
 
     /**
      * Returns the increment component of this TimestampInterface
@@ -48,4 +48,8 @@ final class Timestamp implements TimestampInterface, JsonSerializable, Type, Str
      * @throws InvalidArgumentException on argument parsing errors
      */
     final public function jsonSerialize(): mixed {}
+
+    final public function __unserialize(array $data): void {}
+
+    final public function __serialize(): array {}
 }

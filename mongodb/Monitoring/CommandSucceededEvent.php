@@ -10,7 +10,7 @@ use MongoDB\Driver\Server;
  * @link https://secure.php.net/manual/en/class.mongodb-driver-monitoring-commandsucceededevent.php
  * @since 1.3.0
  */
-class CommandSucceededEvent
+final class CommandSucceededEvent
 {
     /**
      * @since 2.3.0
@@ -63,8 +63,6 @@ class CommandSucceededEvent
     public readonly ?int $serverConnectionId;
 
     final private function __construct() {}
-
-    final public function __wakeup() {}
 
     /**
      * Returns the command name.
