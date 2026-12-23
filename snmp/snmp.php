@@ -178,49 +178,49 @@ class SNMP
     /**
      * Configures security-related SNMPv3 session parameters
      * @link https://php.net/manual/en/snmp.setsecurity.php
-     * @param string $sec_level the security level (noAuthNoPriv|authNoPriv|authPriv)
-     * @param string $auth_protocol [optional] the authentication protocol (MD5 or SHA)
-     * @param string $auth_passphrase [optional] the authentication pass phrase
-     * @param string $priv_protocol [optional] the privacy protocol (DES or AES)
-     * @param string $priv_passphrase [optional] the privacy pass phrase
+     * @param string $securityLevel the security level (noAuthNoPriv|authNoPriv|authPriv)
+     * @param string $authProtocol [optional] the authentication protocol (MD5 or SHA)
+     * @param string $authPassphrase [optional] the authentication pass phrase
+     * @param string $privacyProtocol [optional] the privacy protocol (DES or AES)
+     * @param string $privacyPassphrase [optional] the privacy pass phrase
      * @param string $contextName [optional] the context name
-     * @param string $contextEngineID [optional] the context EngineID
+     * @param string $contextEngineId [optional] the context EngineID
      * @return bool <b>TRUE</b> on success or <b>FALSE</b> on failure.
      * @since 5.4
      */
-    public function setSecurity($sec_level, $auth_protocol = "", $auth_passphrase = "", $priv_protocol = "", $priv_passphrase = "", $contextName = "", $contextEngineID = "") {}
+    public function setSecurity($securityLevel, $authProtocol = "", $authPassphrase = "", $privacyProtocol = "", $privacyPassphrase = "", $contextName = "", $contextEngineId = "") {}
 
     /**
      * Fetch an SNMP object
      * @link https://php.net/manual/en/snmp.get.php
-     * @param mixed $object_id The SNMP object (OID) or objects
-     * @param bool $preserve_keys [optional] When object_id is a array and preserve_keys set to <b>TRUE</b> keys in results will be taken exactly as in object_id, otherwise SNMP::oid_output_format property is used to determinate the form of keys.
+     * @param mixed $objectId The SNMP object (OID) or objects
+     * @param bool $preserveKeys [optional] When object_id is a array and preserve_keys set to <b>TRUE</b> keys in results will be taken exactly as in object_id, otherwise SNMP::oid_output_format property is used to determinate the form of keys.
      * @return mixed SNMP objects requested as string or array
      * depending on <i>object_id</i> type or <b>FALSE</b> on error.
      * @since 5.4
      */
-    public function get($object_id, $preserve_keys = false) {}
+    public function get($objectId, $preserveKeys = false) {}
 
     /**
      * Fetch an SNMP object which
      * follows the given object id
      * @link https://php.net/manual/en/snmp.getnext.php
-     * @param mixed $object_id <p>
+     * @param mixed $objectId <p>
      * The <acronym title="Simple Network Management Protocol">SNMP</acronym> object (OID) or objects
      * </p>
      * @return mixed SNMP objects requested as string or array
      * depending on <i>object_id</i> type or <b>FALSE</b> on error.
      * @since 5.4
      */
-    public function getnext($object_id) {}
+    public function getnext($objectId) {}
 
     /**
      * Fetch SNMP object subtree
      * @link https://php.net/manual/en/snmp.walk.php
-     * @param string $object_id <p>Root of subtree to be fetched</p>
-     * @param bool $suffix_as_keys [optional] <p>By default full OID notation is used for keys in output array. If set to <b>TRUE</b> subtree prefix will be removed from keys leaving only suffix of object_id.</p>
-     * @param int $max_repetitions [optional] <p>This specifies the maximum number of iterations over the repeating variables. The default is to use this value from SNMP object.</p>
-     * @param int $non_repeaters [optional] <p>This specifies the number of supplied variables that should not be iterated over. The default is to use this value from SNMP object.</p>
+     * @param string $objectId <p>Root of subtree to be fetched</p>
+     * @param bool $suffixAsKey [optional] <p>By default full OID notation is used for keys in output array. If set to <b>TRUE</b> subtree prefix will be removed from keys leaving only suffix of object_id.</p>
+     * @param int $maxRepetitions [optional] <p>This specifies the maximum number of iterations over the repeating variables. The default is to use this value from SNMP object.</p>
+     * @param int $nonRepeaters [optional] <p>This specifies the number of supplied variables that should not be iterated over. The default is to use this value from SNMP object.</p>
      * @return array|false associative array of the SNMP object ids and their values on success or <b>FALSE</b> on error.
      * When a SNMP error occures <b>SNMP::getErrno</b> and
      * <b>SNMP::getError</b> can be used for retrieving error
@@ -228,12 +228,12 @@ class SNMP
      * respectively.
      * @since 5.4
      */
-    public function walk($object_id, $suffix_as_keys = false, $max_repetitions, $non_repeaters) {}
+    public function walk($objectId, $suffixAsKey = false, $maxRepetitions, $nonRepeaters) {}
 
     /**
      * Set the value of an SNMP object
      * @link https://php.net/manual/en/snmp.set.php
-     * @param string $object_id <p>The SNMP object id</p>
+     * @param string $objectId <p>The SNMP object id</p>
      * @since 5.4
      *
      * <p>When count of OIDs in object_id array is greater than
@@ -301,7 +301,7 @@ class SNMP
      * The new value.</p>
      * @return bool <b>TRUE</b> on success or <b>FALSE</b> on failure.
      */
-    public function set($object_id, $type, $value) {}
+    public function set($objectId, $type, $value) {}
 
     /**
      * Set the OID output format for this SNMP session
