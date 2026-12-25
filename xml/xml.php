@@ -78,7 +78,7 @@ function xml_set_object(
  * @param XMLParser|resource $parser <p>
  * A reference to the XML parser to set up start and end element handler functions.
  * </p>
- * @param callable|string|null $start_handler <p>
+ * @param callable(XMLParser, string, array):void|string|null $start_handler <p>
  * The function named by <i>start_element_handler</i>
  * must accept three parameters:
  * <b>start_element_handler</b>
@@ -88,7 +88,7 @@ function xml_set_object(
  * <i>parser</i>
  * The first parameter, parser, is a
  * reference to the XML parser calling the handler.</p>
- * @param callable|string|null $end_handler <p>
+ * @param callable(XMLParser, string): void|string|null $end_handler <p>
  * The function named by <i>end_element_handler</i>
  * must accept two parameters:
  * <b>end_element_handler</b>
@@ -112,7 +112,7 @@ function xml_set_element_handler(
  * @param XMLParser|resource $parser <p>
  * A reference to the XML parser to set up character data handler function.
  * </p>
- * @param callable|string|null $handler <p>
+ * @param callable(XMLParser, string):void|string|null $handler <p>
  * <i>handler</i> is a string containing the name of a
  * function that must exist when <b>xml_parse</b> is called
  * for <i>parser</i>.
@@ -140,7 +140,7 @@ function xml_set_character_data_handler(
  * @param XMLParser|resource $parser <p>
  * A reference to the XML parser to set up processing instruction (PI) handler function.
  * </p>
- * @param callable|string|null $handler <p>
+ * @param callable(XMLParser, string, string|false): void|string|null $handler <p>
  * <i>handler</i> is a string containing the name of a
  * function that must exist when <b>xml_parse</b> is called
  * for <i>parser</i>.
@@ -169,7 +169,7 @@ function xml_set_processing_instruction_handler(
  * @param XMLParser|resource $parser <p>
  * A reference to the XML parser to set up default handler function.
  * </p>
- * @param callable|string|null $handler <p>
+ * @param callable(XMLParser, string):void|string|null $handler <p>
  * <i>handler</i> is a string containing the name of a
  * function that must exist when <b>xml_parse</b> is called
  * for <i>parser</i>.
@@ -197,7 +197,7 @@ function xml_set_default_handler(
  * @param XMLParser|resource $parser <p>
  * A reference to the XML parser to set up unparsed entity declaration handler function.
  * </p>
- * @param callable|string|null $handler <p>
+ * @param callable(XMLParser, string, string|false, string|false, string|false, string|false):void|string|null $handler <p>
  * <i>handler</i> is a string containing the name of a
  * function that must exist when <b>xml_parse</b> is called
  * for <i>parser</i>.
@@ -230,7 +230,7 @@ function xml_set_unparsed_entity_decl_handler(
  * @param XMLParser|resource $parser <p>
  * A reference to the XML parser to set up notation declaration handler function.
  * </p>
- * @param callable|string|null $handler <p>
+ * @param callable(XMLParser, string, string|false, string, string|false):void|string|null $handler <p>
  * <i>handler</i> is a string containing the name of a
  * function that must exist when <b>xml_parse</b> is called
  * for <i>parser</i>.
@@ -261,7 +261,7 @@ function xml_set_notation_decl_handler(
  * @param XMLParser|resource $parser <p>
  * A reference to the XML parser to set up external entity reference handler function.
  * </p>
- * @param callable|string|null $handler <p>
+ * @param callable(XMLParser, string, string|false, string, string|false):bool|string|null $handler <p>
  * <i>handler</i> is a string containing the name of a
  * function that must exist when <b>xml_parse</b> is called
  * for <i>parser</i>.
@@ -296,7 +296,7 @@ function xml_set_external_entity_ref_handler(
  * @param XMLParser|resource $parser <p>
  * A reference to the XML parser.
  * </p>
- * @param callable|string|null $handler <p>
+ * @param callable(XMLParser, string|false, string):void|string|null $handler <p>
  * <i>handler</i> is a string containing the name of a
  * function that must exist when <b>xml_parse</b> is called
  * for <i>parser</i>.
@@ -329,7 +329,7 @@ function xml_set_start_namespace_decl_handler(
  * @param XMLParser|resource $parser <p>
  * A reference to the XML parser.
  * </p>
- * @param callable|string|null $handler <p>
+ * @param callable(XMLParser, string|false):void|string|null $handler <p>
  * <i>handler</i> is a string containing the name of a
  * function that must exist when <b>xml_parse</b> is called
  * for <i>parser</i>.
