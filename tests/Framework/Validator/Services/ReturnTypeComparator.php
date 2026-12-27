@@ -39,42 +39,51 @@ final class ReturnTypeComparator
     /**
      * A stub may declare the covariant `static` where reflection names a concrete class.
      *
-     * Each `static` component in the stub must correspond to a class-name (non-primitive)
-     * component in reflection; the remaining union parts must then match exactly. This covers
-     * both direct declarations (stub `static` vs reflection `DateTime`) and inherited methods
-     * (stub `static|null` from SimpleXMLElement vs reflection `SimpleXMLElement|null` reported
-     * for SimpleXMLIterator).
+     * Each `static` component in the stub must correspond to either a `static` component or a
+     * class-name (non-primitive) component in reflection; the remaining union parts must then
+     * match exactly. This covers direct declarations (stub `static` vs reflection `DateTime`),
+     * inherited methods (stub `static|null` from SimpleXMLElement vs reflection
+     * `SimpleXMLElement|null` reported for SimpleXMLIterator), and reflection `static` itself.
+     *
+     * A reflection `static` is consumed like any other component, never short-circuited: the
+     * rest of the union must still match, so stub `static|null` vs reflection `static` (a
+     * dropped or added `?`) is a mismatch.
      *
      * Note this is meaningless for global functions — there is no late static binding without a
      * class — but it is harmless there, and keeping one implementation is the point.
      */
     private static function stubStaticMatchesReflectionClassName(?string $normalizedRefl, ?string $normalizedStub): bool
     {
-        if ($normalizedStub === null || !str_contains($normalizedStub, 'static')) {
+        if ($normalizedStub === null || $normalizedRefl === null) {
             return false;
         }
 
-        // If reflection also says 'static', the two are directly equivalent.
-        if ($normalizedRefl !== null && str_contains($normalizedRefl, 'static')) {
-            return true;
+        $stubParts = explode('|', $normalizedStub);
+        if (!in_array('static', $stubParts, true)) {
+            return false;
         }
 
         $primitives = TypeResolver::PRIMITIVES;
-        $stubParts = explode('|', $normalizedStub);
-        $reflParts = explode('|', (string)$normalizedRefl);
+        $reflParts = explode('|', $normalizedRefl);
 
         foreach ($stubParts as $stubKey => $part) {
             if ($part !== 'static') {
                 continue;
             }
-            // Consume a class-name component from the reflection side.
-            foreach ($reflParts as $reflKey => $reflPart) {
-                if (!in_array($reflPart, $primitives, true)) {
-                    unset($reflParts[$reflKey]);
-                    break;
+            // Prefer an exact `static` on the reflection side; otherwise consume a class name.
+            $reflKey = array_search('static', $reflParts, true);
+            if ($reflKey === false) {
+                foreach ($reflParts as $candidateKey => $reflPart) {
+                    if (!in_array($reflPart, $primitives, true)) {
+                        $reflKey = $candidateKey;
+                        break;
+                    }
                 }
             }
-            unset($stubParts[$stubKey]);
+            if ($reflKey === false) {
+                return false;
+            }
+            unset($reflParts[$reflKey], $stubParts[$stubKey]);
         }
 
         sort($stubParts);

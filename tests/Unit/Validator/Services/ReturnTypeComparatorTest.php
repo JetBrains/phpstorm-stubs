@@ -55,6 +55,12 @@ class ReturnTypeComparatorTest extends TestCase
             // static must still leave the remaining union matching
             'static with mismatched extra part' => ['DateTime|false', 'static|null', 'null vs false differ'],
             'static but reflection is primitive only' => ['int', 'static', 'no class-name component to consume'],
+            // reflection `static` must not short-circuit the rest of the union
+            'stub adds null to reflection static' => ['static', 'null|static', 'a `?` added to ?static'],
+            'stub drops null from reflection ?static' => ['null|static', 'static', 'a `?` dropped from ?static'],
+            'extra parts beside reflection static' => ['int|static', 'SplFileInfo|static|string', 'remaining union parts differ'],
+            'reflection static but stub has no static' => ['static', 'self', 'self is not static'],
+            'static vs nothing' => [null, 'static', 'absent on reflection side'],
         ];
     }
 
