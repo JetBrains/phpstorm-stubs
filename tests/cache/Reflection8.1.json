@@ -79934,7 +79934,7 @@
             },
             {
                 "name": "LIBZIP_VERSION",
-                "value": "1.11.4",
+                "value": "1.12.1",
                 "visibility": "public",
                 "isFinal": false
             }
@@ -167974,14 +167974,14 @@
         "_type": "PHPConstant",
         "name": "PGSQL_LIBPQ_VERSION",
         "id": "\\PGSQL_LIBPQ_VERSION",
-        "value": "17.11",
+        "value": "17.12",
         "namespace": "\\"
     },
     {
         "_type": "PHPConstant",
         "name": "PGSQL_LIBPQ_VERSION_STR",
         "id": "\\PGSQL_LIBPQ_VERSION_STR",
-        "value": "17.11",
+        "value": "17.12",
         "namespace": "\\"
     },
     {
