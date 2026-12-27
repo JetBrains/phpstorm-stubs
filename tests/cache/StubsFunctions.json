@@ -22336,9 +22336,9 @@
                 "deprecatedSinceVersion": null
             },
             {
-                "name": "var",
+                "name": "value",
                 "position": 1,
-                "isOptional": false,
+                "isOptional": true,
                 "isVariadic": false,
                 "isPassedByReference": false,
                 "isDeprecated": false,
@@ -22678,7 +22678,7 @@
                 "deprecatedSinceVersion": null
             },
             {
-                "name": "generator",
+                "name": "callback",
                 "position": 1,
                 "isOptional": false,
                 "isVariadic": false,
@@ -22732,7 +22732,7 @@
         "defaultType": null,
         "parameters": [
             {
-                "name": "keys",
+                "name": "key",
                 "position": 0,
                 "isOptional": false,
                 "isVariadic": false,
@@ -23002,7 +23002,7 @@
                 "deprecatedSinceVersion": null
             },
             {
-                "name": "var",
+                "name": "value",
                 "position": 1,
                 "isOptional": true,
                 "isVariadic": false,

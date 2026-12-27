@@ -190865,7 +190865,7 @@
         "_type": "PHPConstant",
         "name": "PHP_VERSION",
         "id": "\\PHP_VERSION",
-        "value": "8.4.28",
+        "value": "8.4.29",
         "namespace": "\\"
     },
     {
@@ -190886,7 +190886,7 @@
         "_type": "PHPConstant",
         "name": "PHP_RELEASE_VERSION",
         "id": "\\PHP_RELEASE_VERSION",
-        "value": 28,
+        "value": 29,
         "namespace": "\\"
     },
     {
@@ -190900,7 +190900,7 @@
         "_type": "PHPConstant",
         "name": "PHP_VERSION_ID",
         "id": "\\PHP_VERSION_ID",
-        "value": 80428,
+        "value": 80429,
         "namespace": "\\"
     },
     {
@@ -191631,14 +191631,14 @@
         "_type": "PHPConstant",
         "name": "OPENSSL_VERSION_TEXT",
         "id": "\\OPENSSL_VERSION_TEXT",
-        "value": "OpenSSL 3.5.9 29 Sep 2026",
+        "value": "OpenSSL 3.5.10 1 Dec 2026",
         "namespace": "\\"
     },
     {
         "_type": "PHPConstant",
         "name": "OPENSSL_VERSION_NUMBER",
         "id": "\\OPENSSL_VERSION_NUMBER",
-        "value": 810549392,
+        "value": 810549408,
         "namespace": "\\"
     },
     {
@@ -203909,14 +203909,14 @@
         "_type": "PHPConstant",
         "name": "INTL_ICU_VERSION",
         "id": "\\INTL_ICU_VERSION",
-        "value": "78.1",
+        "value": "78.3",
         "namespace": "\\"
     },
     {
         "_type": "PHPConstant",
         "name": "INTL_ICU_DATA_VERSION",
         "id": "\\INTL_ICU_DATA_VERSION",
-        "value": "78.1",
+        "value": "78.3",
         "namespace": "\\"
     },
     {
@@ -207827,14 +207827,14 @@
         "_type": "PHPConstant",
         "name": "PGSQL_LIBPQ_VERSION",
         "id": "\\PGSQL_LIBPQ_VERSION",
-        "value": "18.7",
+        "value": "19.0",
         "namespace": "\\"
     },
     {
         "_type": "PHPConstant",
         "name": "PGSQL_LIBPQ_VERSION_STR",
         "id": "\\PGSQL_LIBPQ_VERSION_STR",
-        "value": "18.7",
+        "value": "19.0",
         "namespace": "\\",
         "isDeprecated": true
     },
