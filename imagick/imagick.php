@@ -1,6 +1,6 @@
 <?php
 
-// Start of imagick v.3.4.3
+// Start of imagick v.3.8.1
 
 use JetBrains\PhpStorm\ArrayShape;
 use JetBrains\PhpStorm\Deprecated;
@@ -17,12 +17,11 @@ class ImagickPixelException extends Exception {}
 class ImagickKernelException extends Exception {}
 
 /**
- * @method Imagick clone() (PECL imagick 2.0.0)<br/>Makes an exact copy of the Imagick object
  * @link https://php.net/manual/en/class.imagick.php
  */
 class Imagick implements Iterator, Countable
 {
-    // Constants available in Imagick 7.1
+    // Constants available with ImageMagick 7.1
     // https://im7.phpimagick.com/Imagick/constants
 
     public const ALIGN_CENTER = 2;
@@ -30,81 +29,159 @@ class Imagick implements Iterator, Countable
     public const ALIGN_RIGHT = 3;
     public const ALIGN_UNDEFINED = 0;
     public const ALPHACHANNEL_ACTIVATE = 1;
+
+    /** @since 3.4.0 */
     public const ALPHACHANNEL_ASSOCIATE = 2;
+
+    /** @since 3.3.0 */
     public const ALPHACHANNEL_BACKGROUND = 3;
     public const ALPHACHANNEL_COPY = 4;
     public const ALPHACHANNEL_DEACTIVATE = 5;
+
+    /** @since 3.4.3 */
     public const ALPHACHANNEL_DISCRETE = 6;
+
+    /** @since 3.4.0 */
     public const ALPHACHANNEL_DISSOCIATE = 7;
     public const ALPHACHANNEL_EXTRACT = 8;
+
+    /** @since 3.4.3 */
     public const ALPHACHANNEL_OFF = 9;
+
+    /** @since 3.4.3 */
     public const ALPHACHANNEL_ON = 10;
     public const ALPHACHANNEL_OPAQUE = 11;
+
+    /** @since 3.3.0 */
     public const ALPHACHANNEL_REMOVE = 12;
     public const ALPHACHANNEL_SET = 13;
     public const ALPHACHANNEL_SHAPE = 14;
     public const ALPHACHANNEL_TRANSPARENT = 15;
     public const ALPHACHANNEL_UNDEFINED = 0;
+
+    /** @since 3.6.0 */
     public const AUTO_THRESHOLD_KAPUR = 1;
+
+    /** @since 3.6.0 */
     public const AUTO_THRESHOLD_OTSU = 2;
+
+    /** @since 3.6.0 */
     public const AUTO_THRESHOLD_TRIANGLE = 3;
     public const CHANNEL_ALL = 134217727;
     public const CHANNEL_ALPHA = 16;
     public const CHANNEL_BLACK = 8;
     public const CHANNEL_BLUE = 4;
+
+    /** @since 3.3.0 */
     public const CHANNEL_COMPOSITES = 31;
+
+    /** @since 3.4.4 */
     public const CHANNEL_COMPOSITE_MASK = 512;
     public const CHANNEL_CYAN = 1;
     public const CHANNEL_DEFAULT = 134217727;
     public const CHANNEL_GRAY = 1;
+
+    /** @since 3.4.0 */
     public const CHANNEL_GRAY_CHANNELS = 1024;
     public const CHANNEL_GREEN = 2;
     public const CHANNEL_INDEX = 32;
     public const CHANNEL_MAGENTA = 2;
+
+    /** @since 3.4.0 */
     public const CHANNEL_META = 256;
     public const CHANNEL_OPACITY = 16;
+
+    /** @since 3.4.0 */
     public const CHANNEL_READ_MASK = 64;
     public const CHANNEL_RED = 1;
+
+    /** @since 3.3.0 */
     public const CHANNEL_RGBA = 23;
+
+    /** @since 3.3.0 */
     public const CHANNEL_RGBS = 512;
+
+    /** @since 3.3.0 */
     public const CHANNEL_SYNC = 131072;
+
+    /** @since 3.3.0 */
     public const CHANNEL_TRUEALPHA = 256;
     public const CHANNEL_UNDEFINED = 0;
+
+    /** @since 3.4.0 */
     public const CHANNEL_WRITE_MASK = 128;
     public const CHANNEL_YELLOW = 4;
+
+    /** @since 3.5.0 */
     public const COLORSPACE_ADOBE98 = 36;
     public const COLORSPACE_CMY = 1;
     public const COLORSPACE_CMYK = 2;
+
+    /** @since 3.5.0 */
     public const COLORSPACE_DISPLAYP3 = 35;
     public const COLORSPACE_GRAY = 3;
+
+    /** @since 3.3.0 */
     public const COLORSPACE_HCL = 4;
+
+    /** @since 3.3.0 */
     public const COLORSPACE_HCLP = 5;
     public const COLORSPACE_HSB = 6;
+
+    /** @since 3.3.0 */
     public const COLORSPACE_HSI = 7;
     public const COLORSPACE_HSL = 8;
+
+    /** @since 3.3.0 */
     public const COLORSPACE_HSV = 9;
     public const COLORSPACE_HWB = 10;
+
+    /** @since 3.5.0 */
     public const COLORSPACE_JZAZBZ = 34;
+
+    /** @since 3.3.0 */
     public const COLORSPACE_LCH = 12;
+
+    /** @since 3.3.0 */
     public const COLORSPACE_LCHAB = 13;
+
+    /** @since 3.3.0 */
     public const COLORSPACE_LCHUV = 14;
+
+    /** @since 3.4.4 */
     public const COLORSPACE_LINEARGRAY = 33;
+
+    /** @since 3.3.0 */
     public const COLORSPACE_LMS = 16;
     public const COLORSPACE_LOG = 15;
+
+    /** @since 3.3.0 */
     public const COLORSPACE_LUV = 17;
     public const COLORSPACE_OHTA = 18;
+
+    /** @since 3.5.0 */
     public const COLORSPACE_PROPHOTO = 37;
+
+    /** @since 3.4.0 */
     public const COLORSPACE_REC601YCBCR = 19;
+
+    /** @since 3.4.0 */
     public const COLORSPACE_REC709YCBCR = 20;
     public const COLORSPACE_RGB = 21;
+
+    /** @since 3.3.0 */
     public const COLORSPACE_SCRGB = 22;
     public const COLORSPACE_SRGB = 23;
     public const COLORSPACE_TRANSPARENT = 24;
     public const COLORSPACE_UNDEFINED = 0;
+
+    /** @since 3.4.0 */
     public const COLORSPACE_XYY = 25;
     public const COLORSPACE_XYZ = 26;
     public const COLORSPACE_YCBCR = 27;
     public const COLORSPACE_YCC = 28;
+
+    /** @since 3.3.0 */
     public const COLORSPACE_YDBDR = 29;
     public const COLORSPACE_YIQ = 30;
     public const COLORSPACE_YPBPR = 31;
@@ -118,23 +195,43 @@ class Imagick implements Iterator, Countable
     public const COLOR_MAGENTA = 17;
     public const COLOR_RED = 15;
     public const COLOR_YELLOW = 16;
+
+    /** @since 3.6.0 */
     public const COMPLEX_OPERATOR_ADD = 1;
+
+    /** @since 3.6.0 */
     public const COMPLEX_OPERATOR_CONJUGATE = 2;
+
+    /** @since 3.6.0 */
     public const COMPLEX_OPERATOR_DIVIDE = 3;
+
+    /** @since 3.6.0 */
     public const COMPLEX_OPERATOR_MAGNITUDEPHASE = 4;
+
+    /** @since 3.6.0 */
     public const COMPLEX_OPERATOR_MULTIPLY = 5;
+
+    /** @since 3.6.0 */
     public const COMPLEX_OPERATOR_REALIMAGINARY = 6;
+
+    /** @since 3.6.0 */
     public const COMPLEX_OPERATOR_SUBTRACT = 7;
     public const COMPOSITE_ATOP = 2;
     public const COMPOSITE_BLEND = 3;
+
+    /** @since 3.3.0 */
     public const COMPOSITE_BLUR = 4;
     public const COMPOSITE_BUMPMAP = 5;
+
+    /** @since 3.3.0 */
     public const COMPOSITE_CHANGEMASK = 6;
     public const COMPOSITE_CLEAR = 7;
     public const COMPOSITE_COLORBURN = 8;
     public const COMPOSITE_COLORDODGE = 9;
     public const COMPOSITE_COLORIZE = 10;
     public const COMPOSITE_COPY = 13;
+
+    /** @since 3.4.0 */
     public const COMPOSITE_COPYALPHA = 17;
     public const COMPOSITE_COPYBLACK = 11;
     public const COMPOSITE_COPYBLUE = 12;
@@ -145,13 +242,21 @@ class Imagick implements Iterator, Countable
     public const COMPOSITE_COPYRED = 18;
     public const COMPOSITE_COPYYELLOW = 19;
     public const COMPOSITE_DARKEN = 20;
+
+    /** @since 3.3.0 */
     public const COMPOSITE_DARKENINTENSITY = 21;
     public const COMPOSITE_DEFAULT = 54;
     public const COMPOSITE_DIFFERENCE = 22;
     public const COMPOSITE_DISPLACE = 23;
     public const COMPOSITE_DISSOLVE = 24;
+
+    /** @since 3.3.0 */
     public const COMPOSITE_DISTORT = 25;
+
+    /** @since 3.3.0 */
     public const COMPOSITE_DIVIDEDST = 26;
+
+    /** @since 3.3.0 */
     public const COMPOSITE_DIVIDESRC = 27;
     public const COMPOSITE_DST = 29;
     public const COMPOSITE_DSTATOP = 28;
@@ -159,41 +264,83 @@ class Imagick implements Iterator, Countable
     public const COMPOSITE_DSTOUT = 31;
     public const COMPOSITE_DSTOVER = 32;
     public const COMPOSITE_EXCLUSION = 33;
+
+    /** @since 3.5.0 */
     public const COMPOSITE_FREEZE = 72;
     public const COMPOSITE_HARDLIGHT = 34;
+
+    /** @since 3.4.0 */
     public const COMPOSITE_HARDMIX = 35;
     public const COMPOSITE_HUE = 36;
     public const COMPOSITE_IN = 37;
+
+    /** @since 3.5.0 */
     public const COMPOSITE_INTERPOLATE = 73;
     public const COMPOSITE_LIGHTEN = 39;
+
+    /** @since 3.3.0 */
     public const COMPOSITE_LIGHTENINTENSITY = 40;
+
+    /** @since 3.3.0 */
     public const COMPOSITE_LINEARBURN = 41;
+
+    /** @since 3.3.0 */
     public const COMPOSITE_LINEARDODGE = 42;
+
+    /** @since 3.3.0 */
     public const COMPOSITE_LINEARLIGHT = 43;
     public const COMPOSITE_LUMINIZE = 44;
+
+    /** @since 3.3.0 */
     public const COMPOSITE_MATHEMATICS = 45;
+
+    /** @since 3.3.0 */
     public const COMPOSITE_MINUSDST = 46;
+
+    /** @since 3.3.0 */
     public const COMPOSITE_MINUSSRC = 47;
     public const COMPOSITE_MODULATE = 48;
+
+    /** @since 3.3.0 */
     public const COMPOSITE_MODULUSADD = 49;
+
+    /** @since 3.3.0 */
     public const COMPOSITE_MODULUSSUBTRACT = 50;
     public const COMPOSITE_MULTIPLY = 51;
+
+    /** @since 3.5.0 */
     public const COMPOSITE_NEGATE = 74;
     public const COMPOSITE_NO = 52;
     public const COMPOSITE_OUT = 53;
     public const COMPOSITE_OVER = 54;
     public const COMPOSITE_OVERLAY = 55;
+
+    /** @since 3.3.0 */
     public const COMPOSITE_PEGTOPLIGHT = 56;
+
+    /** @since 3.3.0 */
     public const COMPOSITE_PINLIGHT = 57;
     public const COMPOSITE_PLUS = 58;
+
+    /** @since 3.5.0 */
     public const COMPOSITE_REFLECT = 75;
     public const COMPOSITE_REPLACE = 59;
+
+    /** @since 3.5.0 */
     public const COMPOSITE_RMSE = 79;
+
+    /** @since 3.7.0 */
     public const COMPOSITE_SALIENCY_BLEND = 80;
+
+    /** @since 3.7.0 */
     public const COMPOSITE_SEAMLESS_BLEND = 81;
     public const COMPOSITE_SATURATE = 60;
     public const COMPOSITE_SCREEN = 61;
+
+    /** @since 3.5.0 */
     public const COMPOSITE_SOFTBURN = 76;
+
+    /** @since 3.5.0 */
     public const COMPOSITE_SOFTDODGE = 77;
     public const COMPOSITE_SOFTLIGHT = 62;
     public const COMPOSITE_SRC = 64;
@@ -201,44 +348,80 @@ class Imagick implements Iterator, Countable
     public const COMPOSITE_SRCIN = 65;
     public const COMPOSITE_SRCOUT = 66;
     public const COMPOSITE_SRCOVER = 67;
+
+    /** @since 3.5.0 */
     public const COMPOSITE_STAMP = 78;
+
+    /** @since 3.4.4 */
     public const COMPOSITE_STEREO = 71;
     public const COMPOSITE_THRESHOLD = 68;
     public const COMPOSITE_UNDEFINED = 0;
+
+    /** @since 3.3.0 */
     public const COMPOSITE_VIVIDLIGHT = 69;
     public const COMPOSITE_XOR = 70;
+
+    /** @since 3.3.0 */
     public const COMPRESSION_B44 = 2;
+
+    /** @since 3.3.0 */
     public const COMPRESSION_B44A = 1;
     public const COMPRESSION_BZIP = 3;
+
+    /** @since 3.5.0 */
     public const COMPRESSION_DWAA = 24;
+
+    /** @since 3.5.0 */
     public const COMPRESSION_DWAB = 25;
     public const COMPRESSION_DXT1 = 4;
     public const COMPRESSION_DXT3 = 5;
     public const COMPRESSION_DXT5 = 6;
     public const COMPRESSION_FAX = 7;
     public const COMPRESSION_GROUP4 = 8;
+
+    /** @since 3.3.0 */
     public const COMPRESSION_JBIG1 = 9;
+
+    /** @since 3.3.0 */
     public const COMPRESSION_JBIG2 = 10;
     public const COMPRESSION_JPEG = 12;
     public const COMPRESSION_JPEG2000 = 11;
     public const COMPRESSION_LOSSLESSJPEG = 13;
+
+    /** @since 3.3.0 */
     public const COMPRESSION_LZMA = 14;
     public const COMPRESSION_LZW = 15;
     public const COMPRESSION_NO = 16;
+
+    /** @since 3.3.0 */
     public const COMPRESSION_PIZ = 17;
+
+    /** @since 3.3.0 */
     public const COMPRESSION_PXR24 = 18;
     public const COMPRESSION_RLE = 19;
     public const COMPRESSION_UNDEFINED = 0;
+
+    /** @since 3.4.4 */
     public const COMPRESSION_WEBP = 23;
     public const COMPRESSION_ZIP = 20;
+
+    /** @since 3.3.0 */
     public const COMPRESSION_ZIPS = 21;
+
+    /** @since 3.4.4 */
     public const COMPRESSION_ZSTD = 22;
+
+    /** @since 3.3.0 */
     public const DECORATION_LINETHROUGH = 4;
     public const DECORATION_LINETROUGH = 4;
     public const DECORATION_NO = 1;
     public const DECORATION_OVERLINE = 3;
     public const DECORATION_UNDERLINE = 2;
+
+    /** @since 3.4.1 */
     public const DIRECTION_LEFT_TO_RIGHT = 2;
+
+    /** @since 3.4.1 */
     public const DIRECTION_RIGHT_TO_LEFT = 1;
     public const DISPOSE_BACKGROUND = 2;
     public const DISPOSE_NONE = 1;
@@ -251,16 +434,28 @@ class Imagick implements Iterator, Countable
     public const DISTORTION_BARREL = 14;
     public const DISTORTION_BARRELINVERSE = 15;
     public const DISTORTION_BILINEAR = 6;
+
+    /** @since 3.3.0 */
     public const DISTORTION_BILINEARFORWARD = 6;
+
+    /** @since 3.3.0 */
     public const DISTORTION_BILINEARREVERSE = 7;
+
+    /** @since 3.3.0 */
     public const DISTORTION_CYLINDER2PLANE = 12;
     public const DISTORTION_DEPOLAR = 11;
     public const DISTORTION_PERSPECTIVE = 4;
     public const DISTORTION_PERSPECTIVEPROJECTION = 5;
+
+    /** @since 3.3.0 */
     public const DISTORTION_PLANE2CYLINDER = 13;
     public const DISTORTION_POLAR = 10;
     public const DISTORTION_POLYNOMIAL = 8;
+
+    /** @since 3.3.0 */
     public const DISTORTION_RESIZE = 17;
+
+    /** @since 3.5.0 */
     public const DISTORTION_RIGID_AFFINE = 19;
     public const DISTORTION_SCALEROTATETRANSLATE = 3;
     public const DISTORTION_SENTINEL = 18;
@@ -270,21 +465,31 @@ class Imagick implements Iterator, Countable
     public const DITHERMETHOD_NO = 1;
     public const DITHERMETHOD_RIEMERSMA = 2;
     public const DITHERMETHOD_UNDEFINED = 0;
+
+    /** @since 3.3.0 */
     public const EVALUATE_ABS = 1;
     public const EVALUATE_ADD = 2;
     public const EVALUATE_ADDMODULUS = 3;
     public const EVALUATE_AND = 4;
     public const EVALUATE_COSINE = 5;
     public const EVALUATE_DIVIDE = 6;
+
+    /** @since 3.3.0 */
     public const EVALUATE_EXPONENTIAL = 7;
     public const EVALUATE_GAUSSIANNOISE = 8;
     public const EVALUATE_IMPULSENOISE = 9;
+
+    /** @since 3.5.0 */
     public const EVALUATE_INVERSE_LOG = 33;
     public const EVALUATE_LAPLACIANNOISE = 10;
     public const EVALUATE_LEFTSHIFT = 11;
     public const EVALUATE_LOG = 12;
     public const EVALUATE_MAX = 13;
+
+    /** @since 3.3.0 */
     public const EVALUATE_MEAN = 14;
+
+    /** @since 3.3.0 */
     public const EVALUATE_MEDIAN = 15;
     public const EVALUATE_MIN = 16;
     public const EVALUATE_MULTIPLICATIVENOISE = 17;
@@ -293,10 +498,14 @@ class Imagick implements Iterator, Countable
     public const EVALUATE_POISSONNOISE = 20;
     public const EVALUATE_POW = 21;
     public const EVALUATE_RIGHTSHIFT = 22;
+
+    /** @since 3.4.0 */
     public const EVALUATE_ROOT_MEAN_SQUARE = 23;
     public const EVALUATE_SET = 24;
     public const EVALUATE_SINE = 25;
     public const EVALUATE_SUBTRACT = 26;
+
+    /** @since 3.3.0 */
     public const EVALUATE_SUM = 27;
     public const EVALUATE_THRESHOLD = 29;
     public const EVALUATE_THRESHOLDBLACK = 28;
@@ -307,49 +516,95 @@ class Imagick implements Iterator, Countable
     public const FILLRULE_EVENODD = 1;
     public const FILLRULE_NONZERO = 2;
     public const FILLRULE_UNDEFINED = 0;
+
+    /** @since 3.3.0 */
     public const FILTER_BARTLETT = 20;
     public const FILTER_BESSEL = 13;
     public const FILTER_BLACKMAN = 7;
+
+    /** @since 3.3.0 */
     public const FILTER_BOHMAN = 19;
     public const FILTER_BOX = 2;
     public const FILTER_CATROM = 11;
+
+    /** @since 3.3.0 */
     public const FILTER_COSINE = 28;
     public const FILTER_CUBIC = 10;
+
+    /** @since 3.4.4 */
     public const FILTER_CUBIC_SPLINE = 31;
     public const FILTER_GAUSSIAN = 8;
     public const FILTER_HAMMING = 6;
+
+    /** @since 3.4.3 */
     public const FILTER_HANN = 5;
     public const FILTER_HANNING = 5;
     public const FILTER_HERMITE = 4;
+
+    /** @since 3.3.0 */
     public const FILTER_JINC = 13;
+
+    /** @since 3.3.0 */
     public const FILTER_KAISER = 16;
+
+    /** @since 3.3.0 */
     public const FILTER_LAGRANGE = 21;
     public const FILTER_LANCZOS = 22;
+
+    /** @since 3.3.0 */
     public const FILTER_LANCZOS2 = 24;
+
+    /** @since 3.3.0 */
     public const FILTER_LANCZOS2SHARP = 25;
+
+    /** @since 3.3.0 */
     public const FILTER_LANCZOSRADIUS = 30;
+
+    /** @since 3.3.0 */
     public const FILTER_LANCZOSSHARP = 23;
     public const FILTER_MITCHELL = 12;
+
+    /** @since 3.3.0 */
     public const FILTER_PARZEN = 18;
     public const FILTER_POINT = 1;
     public const FILTER_QUADRATIC = 9;
+
+    /** @since 3.3.0 */
     public const FILTER_ROBIDOUX = 26;
+
+    /** @since 3.3.0 */
     public const FILTER_ROBIDOUXSHARP = 27;
+
+    /** @since 3.3.0 */
     public const FILTER_SENTINEL = 34;
     public const FILTER_SINC = 14;
+
+    /** @since 3.3.0 */
     public const FILTER_SINCFAST = 15;
+
+    /** @since 3.3.0 */
     public const FILTER_SPLINE = 29;
     public const FILTER_TRIANGLE = 3;
     public const FILTER_UNDEFINED = 0;
+
+    /** @since 3.4.3 */
     public const FILTER_WELCH = 17;
+
+    /** @since 3.3.0 */
     public const FILTER_WELSH = 17;
+
+    /** @since 3.3.0 */
     public const FUNCTION_ARCSIN = 1;
+
+    /** @since 3.3.0 */
     public const FUNCTION_ARCTAN = 2;
     public const FUNCTION_POLYNOMIAL = 3;
     public const FUNCTION_SINUSOID = 4;
     public const FUNCTION_UNDEFINED = 0;
     public const GRAVITY_CENTER = 5;
     public const GRAVITY_EAST = 6;
+
+    /** @since 3.4.0 */
     public const GRAVITY_FORGET = 0;
     public const GRAVITY_NORTH = 2;
     public const GRAVITY_NORTHEAST = 3;
@@ -358,33 +613,67 @@ class Imagick implements Iterator, Countable
     public const GRAVITY_SOUTHEAST = 9;
     public const GRAVITY_SOUTHWEST = 7;
     public const GRAVITY_WEST = 4;
+
+    /** @since 3.6.0 */
     public const IMAGE_TYPE_BILEVEL = 1;
+
+    /** @since 3.6.0 */
     public const IMAGE_TYPE_COLOR_SEPARATION = 8;
+
+    /** @since 3.6.0 */
     public const IMAGE_TYPE_COLOR_SEPARATION_ALPHA = 9;
+
+    /** @since 3.6.0 */
     public const IMAGE_TYPE_GRAYSCALE = 2;
+
+    /** @since 3.6.0 */
     public const IMAGE_TYPE_GRAYSCALE_ALPHA = 3;
+
+    /** @since 3.6.0 */
     public const IMAGE_TYPE_OPTIMIZE = 10;
+
+    /** @since 3.6.0 */
     public const IMAGE_TYPE_PALETTE = 4;
+
+    /** @since 3.6.0 */
     public const IMAGE_TYPE_PALETTE_ALPHA = 5;
+
+    /** @since 3.6.0 */
     public const IMAGE_TYPE_PALETTE_BILEVEL_ALPHA = 11;
+
+    /** @since 3.6.0 */
     public const IMAGE_TYPE_TRUE_COLOR = 6;
+
+    /** @since 3.6.0 */
     public const IMAGE_TYPE_TRUE_COLOR_ALPHA = 7;
-    public const IMAGICK_EXTNUM = 30800;
-    public const IMAGICK_EXTVER = "3.8.0";
+    public const IMAGICK_EXTNUM = 30801;
+    public const IMAGICK_EXTVER = "3.8.1";
     public const IMGTYPE_BILEVEL = 1;
     public const IMGTYPE_COLORSEPARATION = 8;
+
+    /** @since 3.4.3 */
     public const IMGTYPE_COLORSEPARATIONALPHA = 9;
     public const IMGTYPE_COLORSEPARATIONMATTE = 9;
     public const IMGTYPE_GRAYSCALE = 2;
+
+    /** @since 3.4.3 */
     public const IMGTYPE_GRAYSCALEALPHA = 3;
     public const IMGTYPE_GRAYSCALEMATTE = 3;
     public const IMGTYPE_OPTIMIZE = 10;
     public const IMGTYPE_PALETTE = 4;
+
+    /** @since 3.4.3 */
     public const IMGTYPE_PALETTEALPHA = 5;
+
+    /** @since 3.4.3 */
     public const IMGTYPE_PALETTEBILEVELALPHA = 11;
+
+    /** @since 3.3.0 */
     public const IMGTYPE_PALETTEBILEVELMATTE = 11;
     public const IMGTYPE_PALETTEMATTE = 5;
     public const IMGTYPE_TRUECOLOR = 6;
+
+    /** @since 3.4.3 */
     public const IMGTYPE_TRUECOLORALPHA = 7;
     public const IMGTYPE_TRUECOLORMATTE = 7;
     public const IMGTYPE_UNDEFINED = 0;
@@ -397,53 +686,139 @@ class Imagick implements Iterator, Countable
     public const INTERLACE_PNG = 7;
     public const INTERLACE_UNDEFINED = 0;
     public const INTERPOLATE_AVERAGE = 1;
+
+    /** @since 3.4.0 */
     public const INTERPOLATE_AVERAGE_16 = 3;
+
+    /** @since 3.4.0 */
     public const INTERPOLATE_AVERAGE_9 = 2;
+
+    /** @since 3.4.0 */
     public const INTERPOLATE_BACKGROUND_COLOR = 4;
     public const INTERPOLATE_BILINEAR = 5;
+
+    /** @since 3.4.0 */
     public const INTERPOLATE_BLEND = 6;
+
+    /** @since 3.4.0 */
     public const INTERPOLATE_CATROM = 7;
     public const INTERPOLATE_INTEGER = 8;
     public const INTERPOLATE_MESH = 9;
+
+    /** @since 3.4.3 */
     public const INTERPOLATE_NEAREST_PIXEL = 10;
     public const INTERPOLATE_SPLINE = 11;
     public const INTERPOLATE_UNDEFINED = 0;
+
+    /** @since 3.3.0 */
     public const KERNEL_BINOMIAL = 7;
+
+    /** @since 3.3.0 */
     public const KERNEL_BLUR = 5;
+
+    /** @since 3.3.0 */
     public const KERNEL_CHEBYSHEV = 33;
+
+    /** @since 3.3.0 */
     public const KERNEL_COMET = 6;
+
+    /** @since 3.3.0 */
     public const KERNEL_COMPASS = 13;
+
+    /** @since 3.3.0 */
     public const KERNEL_CONVEX_HULL = 30;
+
+    /** @since 3.3.0 */
     public const KERNEL_CORNERS = 25;
+
+    /** @since 3.3.0 */
     public const KERNEL_CROSS = 21;
+
+    /** @since 3.3.0 */
     public const KERNEL_DIAGONALS = 26;
+
+    /** @since 3.3.0 */
     public const KERNEL_DIAMOND = 15;
+
+    /** @since 3.3.0 */
     public const KERNEL_DIFFERENCE_OF_GAUSSIANS = 3;
+
+    /** @since 3.3.0 */
     public const KERNEL_DISK = 19;
+
+    /** @since 3.3.0 */
     public const KERNEL_EDGES = 24;
+
+    /** @since 3.3.0 */
     public const KERNEL_EUCLIDEAN = 36;
+
+    /** @since 3.3.0 */
     public const KERNEL_FREI_CHEN = 10;
+
+    /** @since 3.3.0 */
     public const KERNEL_GAUSSIAN = 2;
+
+    /** @since 3.3.0 */
     public const KERNEL_KIRSCH = 14;
+
+    /** @since 3.3.0 */
     public const KERNEL_LAPLACIAN = 8;
+
+    /** @since 3.3.0 */
     public const KERNEL_LAPLACIAN_OF_GAUSSIANS = 4;
+
+    /** @since 3.3.0 */
     public const KERNEL_LINE_ENDS = 27;
+
+    /** @since 3.3.0 */
     public const KERNEL_LINE_JUNCTIONS = 28;
+
+    /** @since 3.3.0 */
     public const KERNEL_MANHATTAN = 34;
+
+    /** @since 3.3.0 */
     public const KERNEL_OCTAGON = 18;
+
+    /** @since 3.3.0 */
     public const KERNEL_OCTAGONAL = 35;
+
+    /** @since 3.3.0 */
     public const KERNEL_PEAKS = 23;
+
+    /** @since 3.3.0 */
     public const KERNEL_PLUS = 20;
+
+    /** @since 3.3.0 */
     public const KERNEL_PREWITT = 12;
+
+    /** @since 3.3.0 */
     public const KERNEL_RECTANGLE = 17;
+
+    /** @since 3.3.0 */
     public const KERNEL_RIDGES = 29;
+
+    /** @since 3.3.0 */
     public const KERNEL_RING = 22;
+
+    /** @since 3.3.0 */
     public const KERNEL_ROBERTS = 11;
+
+    /** @since 3.3.0 */
     public const KERNEL_SKELETON = 32;
+
+    /** @since 3.3.0 */
     public const KERNEL_SOBEL = 9;
+
+    /** @since 3.3.0 */
     public const KERNEL_SQUARE = 16;
+
+    /** @since 3.3.0 */
     public const KERNEL_THIN_SE = 31;
+
+    /** @since 3.3.0 */
     public const KERNEL_UNITY = 1;
+
+    /** @since 3.3.0 */
     public const KERNEL_USER_DEFINED = 37;
     public const LAYERMETHOD_COALESCE = 1;
     public const LAYERMETHOD_COMPAREANY = 2;
@@ -460,6 +835,8 @@ class Imagick implements Iterator, Countable
     public const LAYERMETHOD_OPTIMIZETRANS = 9;
     public const LAYERMETHOD_REMOVEDUPS = 10;
     public const LAYERMETHOD_REMOVEZERO = 11;
+
+    /** @since 3.3.0 */
     public const LAYERMETHOD_TRIMBOUNDS = 16;
     public const LAYERMETHOD_UNDEFINED = 0;
     public const LINECAP_BUTT = 1;
@@ -470,42 +847,100 @@ class Imagick implements Iterator, Countable
     public const LINEJOIN_MITER = 1;
     public const LINEJOIN_ROUND = 2;
     public const LINEJOIN_UNDEFINED = 0;
+
+    /** @since 3.4.0 */
     public const METRIC_ABSOLUTEERRORMETRIC = 1;
+
+    /** @since 3.4.0 */
     public const METRIC_FUZZERROR = 2;
     public const METRIC_MEANABSOLUTEERROR = 3;
+
+    /** @since 3.4.0 */
     public const METRIC_MEANERRORPERPIXELMETRIC = 4;
     public const METRIC_MEANSQUAREERROR = 5;
+
+    /** @since 3.4.0 */
     public const METRIC_NORMALIZEDCROSSCORRELATIONERRORMETRIC = 6;
     public const METRIC_PEAKABSOLUTEERROR = 7;
     public const METRIC_PEAKSIGNALTONOISERATIO = 8;
+
+    /** @since 3.4.0 */
     public const METRIC_PERCEPTUALHASH_ERROR = 9;
     public const METRIC_ROOTMEANSQUAREDERROR = 10;
+
+    /** @since 3.4.4 */
     public const METRIC_STRUCTURAL_DISSIMILARITY_ERROR = 12;
+
+    /** @since 3.4.4 */
     public const METRIC_STRUCTURAL_SIMILARITY_ERROR = 11;
     public const MONTAGEMODE_CONCATENATE = 3;
     public const MONTAGEMODE_FRAME = 1;
     public const MONTAGEMODE_UNFRAME = 2;
+
+    /** @since 3.3.0 */
     public const MORPHOLOGY_BOTTOM_HAT = 17;
+
+    /** @since 3.3.0 */
     public const MORPHOLOGY_CLOSE = 9;
+
+    /** @since 3.3.0 */
     public const MORPHOLOGY_CLOSE_INTENSITY = 11;
+
+    /** @since 3.3.0 */
     public const MORPHOLOGY_CONVOLVE = 1;
+
+    /** @since 3.3.0 */
     public const MORPHOLOGY_CORRELATE = 2;
+
+    /** @since 3.3.0 */
     public const MORPHOLOGY_DILATE = 4;
+
+    /** @since 3.3.0 */
     public const MORPHOLOGY_DILATE_INTENSITY = 6;
+
+    /** @since 3.3.0 */
     public const MORPHOLOGY_DISTANCE = 21;
+
+    /** @since 3.3.0 */
     public const MORPHOLOGY_EDGE = 15;
+
+    /** @since 3.3.0 */
     public const MORPHOLOGY_EDGE_IN = 13;
+
+    /** @since 3.3.0 */
     public const MORPHOLOGY_EDGE_OUT = 14;
+
+    /** @since 3.3.0 */
     public const MORPHOLOGY_ERODE = 3;
+
+    /** @since 3.3.0 */
     public const MORPHOLOGY_ERODE_INTENSITY = 5;
+
+    /** @since 3.3.0 */
     public const MORPHOLOGY_HIT_AND_MISS = 18;
+
+    /** @since 3.3.0 */
     public const MORPHOLOGY_ITERATIVE = 7;
+
+    /** @since 3.3.0 */
     public const MORPHOLOGY_OPEN = 8;
+
+    /** @since 3.3.0 */
     public const MORPHOLOGY_OPEN_INTENSITY = 10;
+
+    /** @since 3.3.0 */
     public const MORPHOLOGY_SMOOTH = 12;
+
+    /** @since 3.3.0 */
     public const MORPHOLOGY_THICKEN = 20;
+
+    /** @since 3.3.0 */
     public const MORPHOLOGY_THINNING = 19;
+
+    /** @since 3.3.0 */
     public const MORPHOLOGY_TOP_HAT = 16;
+
+    /** @since 3.3.0 */
     public const MORPHOLOGY_VORONOI = 22;
     public const NOISE_GAUSSIAN = 2;
     public const NOISE_IMPULSE = 4;
@@ -514,9 +949,17 @@ class Imagick implements Iterator, Countable
     public const NOISE_POISSON = 6;
     public const NOISE_RANDOM = 7;
     public const NOISE_UNIFORM = 1;
+
+    /** @since 3.3.0 */
     public const NORMALIZE_KERNEL_CORRELATE = 65536;
+
+    /** @since 3.3.0 */
     public const NORMALIZE_KERNEL_NONE = 0;
+
+    /** @since 3.3.0 */
     public const NORMALIZE_KERNEL_PERCENT = 4096;
+
+    /** @since 3.3.0 */
     public const NORMALIZE_KERNEL_VALUE = 8192;
     public const ORIENTATION_BOTTOMLEFT = 4;
     public const ORIENTATION_BOTTOMRIGHT = 3;
@@ -536,14 +979,32 @@ class Imagick implements Iterator, Countable
     public const PATHUNITS_UNDEFINED = 0;
     public const PATHUNITS_USERSPACE = 1;
     public const PATHUNITS_USERSPACEONUSE = 2;
+
+    /** @since 3.5.0 */
     public const PIXELMASK_COMPOSITE = 4;
+
+    /** @since 3.5.0 */
     public const PIXELMASK_READ = 1;
+
+    /** @since 3.5.0 */
     public const PIXELMASK_WRITE = 2;
+
+    /** @since 3.5.0 */
     public const PIXELSTORAGE_CHAR = 1;
+
+    /** @since 3.5.0 */
     public const PIXELSTORAGE_DOUBLE = 2;
+
+    /** @since 3.5.0 */
     public const PIXELSTORAGE_FLOAT = 3;
+
+    /** @since 3.5.0 */
     public const PIXELSTORAGE_LONG = 4;
+
+    /** @since 3.5.0 */
     public const PIXELSTORAGE_QUANTUM = 6;
+
+    /** @since 3.5.0 */
     public const PIXELSTORAGE_SHORT = 7;
     public const PIXEL_CHAR = 1;
     public const PIXEL_DOUBLE = 2;
@@ -581,6 +1042,8 @@ class Imagick implements Iterator, Countable
     public const PREVIEW_THRESHOLD = 17;
     public const PREVIEW_UNDEFINED = 0;
     public const PREVIEW_WAVE = 26;
+
+    /** @since 3.3.0 */
     public const QUANTUM_RANGE = 65535;
     public const RENDERINGINTENT_ABSOLUTE = 3;
     public const RENDERINGINTENT_PERCEPTUAL = 2;
@@ -593,36 +1056,74 @@ class Imagick implements Iterator, Countable
     public const RESOURCETYPE_AREA = 1;
     public const RESOURCETYPE_DISK = 2;
     public const RESOURCETYPE_FILE = 3;
+
+    /** @since 3.4.0 */
     public const RESOURCETYPE_HEIGHT = 4;
+
+    /** @since 3.4.4 */
     public const RESOURCETYPE_LISTLENGTH = 11;
     public const RESOURCETYPE_MAP = 5;
     public const RESOURCETYPE_MEMORY = 6;
+
+    /** @since 3.3.0 */
     public const RESOURCETYPE_THREAD = 7;
+
+    /** @since 3.3.0 */
     public const RESOURCETYPE_THROTTLE = 8;
+
+    /** @since 3.3.0 */
     public const RESOURCETYPE_TIME = 9;
     public const RESOURCETYPE_UNDEFINED = 0;
+
+    /** @since 3.4.0 */
     public const RESOURCETYPE_WIDTH = 10;
     public const SPARSECOLORMETHOD_BARYCENTRIC = 1;
     public const SPARSECOLORMETHOD_BILINEAR = 7;
+
+    /** @since 3.4.0 */
     public const SPARSECOLORMETHOD_INVERSE = 19;
+
+    /** @since 3.4.1 */
     public const SPARSECOLORMETHOD_MANHATTAN = 20;
     public const SPARSECOLORMETHOD_POLYNOMIAL = 8;
     public const SPARSECOLORMETHOD_SPEPARDS = 16;
     public const SPARSECOLORMETHOD_UNDEFINED = 0;
     public const SPARSECOLORMETHOD_VORONOI = 18;
+
+    /** @since 3.5.0 */
     public const STATISTIC_CONTRAST = 10;
+
+    /** @since 3.3.0 */
     public const STATISTIC_GRADIENT = 1;
+
+    /** @since 3.3.0 */
     public const STATISTIC_MAXIMUM = 2;
+
+    /** @since 3.3.0 */
     public const STATISTIC_MEAN = 3;
+
+    /** @since 3.3.0 */
     public const STATISTIC_MEDIAN = 4;
+
+    /** @since 3.3.0 */
     public const STATISTIC_MINIMUM = 5;
+
+    /** @since 3.3.0 */
     public const STATISTIC_MODE = 6;
+
+    /** @since 3.3.0 */
     public const STATISTIC_NONPEAK = 7;
+
+    /** @since 3.4.0 */
     public const STATISTIC_ROOT_MEAN_SQUARE = 8;
+
+    /** @since 3.3.0 */
     public const STATISTIC_STANDARD_DEVIATION = 9;
     public const STRETCH_ANY = 10;
     public const STRETCH_CONDENSED = 4;
     public const STRETCH_EXPANDED = 7;
+
+    /** @since 3.4.0 */
     public const STRETCH_EXTRACONDENSED = 3;
     public const STRETCH_EXTRAEXPANDED = 8;
     public const STRETCH_NORMAL = 1;
@@ -631,34 +1132,77 @@ class Imagick implements Iterator, Countable
     public const STRETCH_ULTRACONDENSED = 2;
     public const STRETCH_ULTRAEXPANDED = 9;
     public const STYLE_ANY = 4;
+
+    /** @since 3.4.4 */
     public const STYLE_BOLD = 5;
     public const STYLE_ITALIC = 2;
     public const STYLE_NORMAL = 1;
     public const STYLE_OBLIQUE = 3;
+
+    /** @since 3.3.0 */
     public const USE_ZEND_MM = 0;
     public const VIRTUALPIXELMETHOD_BACKGROUND = 1;
     public const VIRTUALPIXELMETHOD_BLACK = 9;
+
+    /** @since 3.3.0 */
     public const VIRTUALPIXELMETHOD_CHECKERTILE = 16;
+
+    /** @since 3.5.0 */
     public const VIRTUALPIXELMETHOD_DITHER = 2;
     public const VIRTUALPIXELMETHOD_EDGE = 3;
     public const VIRTUALPIXELMETHOD_GRAY = 10;
     public const VIRTUALPIXELMETHOD_HORIZONTALTILE = 12;
+
+    /** @since 3.3.0 */
     public const VIRTUALPIXELMETHOD_HORIZONTALTILEEDGE = 14;
     public const VIRTUALPIXELMETHOD_MASK = 8;
     public const VIRTUALPIXELMETHOD_MIRROR = 4;
+
+    /** @since 3.5.0 */
     public const VIRTUALPIXELMETHOD_RANDOM = 5;
     public const VIRTUALPIXELMETHOD_TILE = 6;
     public const VIRTUALPIXELMETHOD_TRANSPARENT = 7;
     public const VIRTUALPIXELMETHOD_UNDEFINED = 0;
     public const VIRTUALPIXELMETHOD_VERTICALTILE = 13;
+
+    /** @since 3.3.0 */
     public const VIRTUALPIXELMETHOD_VERTICALTILEEDGE = 15;
     public const VIRTUALPIXELMETHOD_WHITE = 11;
+
+    // Constants available only with ImageMagick 6
+
+    /** @since 3.3.0 */
+    public const ALPHACHANNEL_FLATTEN = 11;
+    public const ALPHACHANNEL_RESET = 7;
+    public const CHANNEL_MATTE = 8;
+    public const COLORSPACE_LAB = 5;
+    public const COLORSPACE_REC601LUMA = 17;
+    public const COLORSPACE_REC709LUMA = 19;
+    public const COLOR_OPACITY = 18;
+    public const COMPOSITE_ADD = 2;
+
+    /** @since 3.3.0 */
+    public const COMPOSITE_DIVIDE = 55;
+    public const COMPOSITE_MINUS = 36;
+    public const COMPOSITE_SUBTRACT = 52;
+
+    /** @since 3.4.0 */
+    public const GRAVITY_STATIC = 10;
+    public const INTERPOLATE_BICUBIC = 2;
+    public const INTERPOLATE_FILTER = 4;
+    public const INTERPOLATE_NEARESTNEIGHBOR = 7;
+    public const METRIC_UNDEFINED = 0;
+
+    /** @since 3.5.0 */
+    public const PIXELSTORAGE_INTEGER = 4;
+    public const PIXEL_INTEGER = 4;
+    public const VIRTUALPIXELMETHOD_CONSTANT = 2;
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Removes repeated portions of images to optimize
      * @link https://php.net/manual/en/imagick.optimizeimagelayers.php
-     * @return bool <b>TRUE</b> on success.
+     * @return Imagick The resulting image.
      * @throws ImagickException on error.
      */
     public function optimizeImageLayers() {}
@@ -667,13 +1211,13 @@ class Imagick implements Iterator, Countable
      * (PECL imagick 2.0.0)<br/>
      * Returns the maximum bounding region between images
      * @link https://php.net/manual/en/imagick.compareimagelayers.php
-     * @param int $method <p>
+     * @param int $metric <p>
      * One of the layer method constants.
      * </p>
-     * @return Imagick <b>TRUE</b> on success.
+     * @return Imagick The resulting image.
      * @throws ImagickException on error.
      */
-    public function compareImageLayers($method) {}
+    public function compareImageLayers($metric) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -694,13 +1238,13 @@ class Imagick implements Iterator, Countable
      * @param resource $filehandle <p>
      * An open filehandle to the image.
      * </p>
-     * @param string $fileName [optional] <p>
+     * @param string|null $filename [optional] <p>
      * Optional filename for this image.
      * </p>
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function pingImageFile($filehandle, $fileName = null) {}
+    public function pingImageFile($filehandle, $filename = null) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -752,13 +1296,25 @@ class Imagick implements Iterator, Countable
     public function waveImage($amplitude, $length) {}
 
     /**
+     * Applies a wave filter to the image, choosing how the pixels are interpolated.
+     * <p>Requires ImageMagick 7.0.0 or newer.</p>
+     * @param float $amplitude The amplitude of the wave.
+     * @param float $length The length of the wave.
+     * @param int $interpolate_method One of the Imagick::INTERPOLATE_* constants.
+     * @return bool <b>TRUE</b> on success.
+     * @throws ImagickException on error.
+     * @since 3.7.0
+     */
+    public function waveImageWithMethod($amplitude, $length, $interpolate_method) {}
+
+    /**
      * (PECL imagick 2.0.0)<br/>
      * Adds vignette filter to the image
      * @link https://php.net/manual/en/imagick.vignetteimage.php
-     * @param float $blackPoint <p>
+     * @param float $black_point <p>
      * The black point.
      * </p>
-     * @param float $whitePoint <p>
+     * @param float $white_point <p>
      * The white point
      * </p>
      * @param int $x <p>
@@ -770,7 +1326,7 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function vignetteImage($blackPoint, $whitePoint, $x, $y) {}
+    public function vignetteImage($black_point, $white_point, $x, $y) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -784,11 +1340,12 @@ class Imagick implements Iterator, Countable
     /**
      * (PECL imagick 2.0.0)<br/>
      * Return if the image has a matte channel
+     * <p>Not available with ImageMagick 7 or newer.</p>
      * @link https://php.net/manual/en/imagick.getimagematte.php
      * @return bool <b>TRUE</b> on success or <b>FALSE</b> on failure.
      * @throws ImagickException on error.
      */
-    #[Deprecated]
+    #[Deprecated("Deprecated since imagick 3.3.0")]
     #[Pure]
     public function getImageMatte() {}
 
@@ -926,7 +1483,7 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function contrastStretchImage($black_point, $white_point, $channel = Imagick::CHANNEL_ALL) {}
+    public function contrastStretchImage($black_point, $white_point, $channel = Imagick::CHANNEL_DEFAULT) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -965,17 +1522,19 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function randomThresholdImage($low, $high, $channel = Imagick::CHANNEL_ALL) {}
+    public function randomThresholdImage($low, $high, $channel = Imagick::CHANNEL_DEFAULT) {}
 
     /**
-     * @param $xRounding
-     * @param $yRounding
-     * @param $strokeWidth [optional]
-     * @param $displace [optional]
-     * @param $sizeCorrection [optional]
+     * Rounds the corners of the image.
+     * @param float $x_rounding
+     * @param float $y_rounding
+     * @param float $stroke_width [optional]
+     * @param float $displace [optional]
+     * @param float $size_correction [optional]
+     * @return bool
      * @throws ImagickException on error.
      */
-    public function roundCornersImage($xRounding, $yRounding, $strokeWidth, $displace, $sizeCorrection) {}
+    public function roundCornersImage($x_rounding, $y_rounding, $stroke_width = 10, $displace = 5, $size_correction = -6) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -1000,8 +1559,7 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    #[Deprecated(replacement: "%class%->roundCornersImage(%parametersList%)")]
-    public function roundCorners($x_rounding, $y_rounding, $stroke_width = 10.0, $displace = 5.0, $size_correction = -6.0) {}
+    public function roundCorners($x_rounding, $y_rounding, $stroke_width = 10, $displace = 5, $size_correction = -6) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -1027,6 +1585,7 @@ class Imagick implements Iterator, Countable
     /**
      * (PECL imagick 2.0.0)<br/>
      * Convenience method for setting crop size and the image geometry
+     * <p>Not available with ImageMagick 7 or newer.</p>
      * @link https://php.net/manual/en/imagick.transformimage.php
      * @param string $crop <p>
      * A crop geometry string. This geometry defines a subregion of the image to crop.
@@ -1034,14 +1593,16 @@ class Imagick implements Iterator, Countable
      * @param string $geometry <p>
      * An image geometry string. This geometry defines the final size of the image.
      * </p>
-     * @return Imagick <b>TRUE</b> on success.
+     * @return Imagick The resulting image.
      * @throws ImagickException on error.
      */
+    #[Deprecated("Deprecated since imagick 3.4.4")]
     public function transformImage($crop, $geometry) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Sets the image opacity level
+     * <p>Requires ImageMagick 6.3.1 or newer, and is not available with ImageMagick 7 or newer.</p>
      * @link https://php.net/manual/en/imagick.setimageopacity.php
      * @param float $opacity <p>
      * The level of transparency: 1.0 is fully opaque and 0.0 is fully
@@ -1050,11 +1611,13 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
+    #[Deprecated("Deprecated since imagick 3.4.4")]
     public function setImageOpacity($opacity) {}
 
     /**
      * (PECL imagick 2.2.2)<br/>
      * Performs an ordered dither
+     * <p>Not available with ImageMagick 7 or newer.</p>
      * @link https://php.net/manual/en/imagick.orderedposterizeimage.php
      * @param string $threshold_map <p>
      * A string containing the name of the threshold dither map to use
@@ -1068,13 +1631,27 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function orderedPosterizeImage($threshold_map, $channel = Imagick::CHANNEL_ALL) {}
+    #[Deprecated("Deprecated since imagick 3.4.4")]
+    public function orderedPosterizeImage($threshold_map, $channel = Imagick::CHANNEL_DEFAULT) {}
+
+    /**
+     * Simulates a Polaroid picture with a caption, choosing how the pixels are interpolated.
+     * <p>Requires ImageMagick 7.0.0 or newer.</p>
+     * @param ImagickDraw $settings The settings used to draw the caption.
+     * @param float $angle The angle of the rotation of the picture, in degrees.
+     * @param string $caption The text of the caption.
+     * @param int $method One of the Imagick::INTERPOLATE_* constants.
+     * @return bool <b>TRUE</b> on success.
+     * @throws ImagickException on error.
+     * @since 3.7.0
+     */
+    public function polaroidWithTextAndMethod(ImagickDraw $settings, $angle, $caption, $method) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Simulates a Polaroid picture
      * @link https://php.net/manual/en/imagick.polaroidimage.php
-     * @param ImagickDraw $properties <p>
+     * @param ImagickDraw $settings <p>
      * The polaroid properties
      * </p>
      * @param float $angle <p>
@@ -1083,7 +1660,7 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function polaroidImage(ImagickDraw $properties, $angle) {}
+    public function polaroidImage(ImagickDraw $settings, $angle) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -1113,6 +1690,7 @@ class Imagick implements Iterator, Countable
     /**
      * (PECL imagick 2.0.0)<br/>
      * Sets the image interpolate pixel method
+     * <p>Requires ImageMagick 6.3.1 or newer, and is not available with ImageMagick 7.0.0 and 7.0.1.</p>
      * @link https://php.net/manual/en/imagick.setimageinterpolatemethod.php
      * @param int $method <p>
      * The method is one of the <b>Imagick::INTERPOLATE_*</b> constants
@@ -1136,16 +1714,16 @@ class Imagick implements Iterator, Countable
      * (PECL imagick 2.0.0)<br/>
      * Stretches with saturation the image intensity
      * @link https://php.net/manual/en/imagick.linearstretchimage.php
-     * @param float $blackPoint <p>
+     * @param float $black_point <p>
      * The image black point
      * </p>
-     * @param float $whitePoint <p>
+     * @param float $white_point <p>
      * The image white point
      * </p>
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function linearStretchImage($blackPoint, $whitePoint) {}
+    public function linearStretchImage($black_point, $white_point) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -1181,6 +1759,7 @@ class Imagick implements Iterator, Countable
     /**
      * (PECL imagick 2.0.0)<br/>
      * Gets the image orientation
+     * <p>Requires ImageMagick 6.3.4 or newer.</p>
      * @link https://php.net/manual/en/imagick.getimageorientation.php
      * @return int an int on success.
      * @throws ImagickException on error.
@@ -1191,6 +1770,7 @@ class Imagick implements Iterator, Countable
     /**
      * (PECL imagick 2.0.0)<br/>
      * Sets the image orientation
+     * <p>Requires ImageMagick 6.3.4 or newer.</p>
      * @link https://php.net/manual/en/imagick.setimageorientation.php
      * @param int $orientation <p>
      * One of the orientation constants
@@ -1203,8 +1783,9 @@ class Imagick implements Iterator, Countable
     /**
      * (PECL imagick 2.1.0)<br/>
      * Changes the color value of any pixel that matches target
+     * <p>Requires ImageMagick 6.3.5 or newer, and is not available with ImageMagick 7 or newer.</p>
      * @link https://php.net/manual/en/imagick.paintfloodfillimage.php
-     * @param mixed $fill <p>
+     * @param ImagickPixel|string $fill_color <p>
      * ImagickPixel object or a string containing the fill color
      * </p>
      * @param float $fuzz <p>
@@ -1212,7 +1793,7 @@ class Imagick implements Iterator, Countable
      * intensities of 100 and 102 respectively are now interpreted as the
      * same color for the purposes of the floodfill.
      * </p>
-     * @param mixed $bordercolor <p>
+     * @param ImagickPixel|string $border_color <p>
      * ImagickPixel object or a string containing the border color
      * </p>
      * @param int $x <p>
@@ -1227,8 +1808,8 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    #[Deprecated]
-    public function paintFloodfillImage($fill, $fuzz, $bordercolor, $x, $y, $channel = Imagick::CHANNEL_ALL) {}
+    #[Deprecated("Deprecated since imagick 3.3.0")]
+    public function paintFloodfillImage($fill_color, $fuzz, $border_color, $x, $y, $channel = Imagick::CHANNEL_DEFAULT) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -1248,20 +1829,31 @@ class Imagick implements Iterator, Countable
     public function clutImage(Imagick $lookup_table, $channel = Imagick::CHANNEL_DEFAULT) {}
 
     /**
+     * Replaces the colors of the image using a color lookup table, choosing how the pixels are interpolated.
+     * <p>Requires ImageMagick 7.0.0 or newer.</p>
+     * @param Imagick $lookup_table The image that contains the color lookup table.
+     * @param int $pixel_interpolate_method One of the Imagick::INTERPOLATE_* constants.
+     * @return bool <b>TRUE</b> on success.
+     * @throws ImagickException on error.
+     * @since 3.8.0
+     */
+    public function clutImageWithInterpolate(Imagick $lookup_table, $pixel_interpolate_method) {}
+
+    /**
      * (PECL imagick 2.0.0)<br/>
      * Returns the image properties
      * @link https://php.net/manual/en/imagick.getimageproperties.php
      * @param string $pattern [optional] <p>
      * The pattern for property names.
      * </p>
-     * @param bool $only_names [optional] <p>
+     * @param bool $include_values [optional] <p>
      * Whether to return only property names. If <b>FALSE</b> then also the values are returned
      * </p>
-     * @return array an array containing the image properties or property names.
+     * @return string[] an array containing the image properties or property names.
      * @throws ImagickException on error.
      */
     #[Pure]
-    public function getImageProperties($pattern = "*", $only_names = true) {}
+    public function getImageProperties($pattern = '*', $include_values = true) {}
 
     /**
      * (PECL imagick 2.2.0)<br/>
@@ -1273,17 +1865,17 @@ class Imagick implements Iterator, Countable
      * @param bool $include_values [optional] <p>
      * Whether to return only profile names. If <b>FALSE</b> then only profile names will be returned.
      * </p>
-     * @return array an array containing the image profiles or profile names.
+     * @return string[] an array containing the image profiles or profile names.
      * @throws ImagickException on error.
      */
     #[Pure]
-    public function getImageProfiles($pattern = "*", $include_values = true) {}
+    public function getImageProfiles($pattern = '*', $include_values = true) {}
 
     /**
      * (PECL imagick 2.0.1)<br/>
      * Distorts an image using various distortion methods
      * @link https://php.net/manual/en/imagick.distortimage.php
-     * @param int $method <p>
+     * @param int $distortion <p>
      * The method of image distortion. See distortion constants
      * </p>
      * @param array $arguments <p>
@@ -1295,7 +1887,7 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function distortImage($method, array $arguments, $bestfit) {}
+    public function distortImage($distortion, array $arguments, $bestfit) {}
 
     /**
      * (No version information available, might only be in SVN)<br/>
@@ -1310,7 +1902,7 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function writeImageFile($filehandle, ?string $format = null) {}
+    public function writeImageFile($filehandle, $format = null) {}
 
     /**
      * (No version information available, might only be in SVN)<br/>
@@ -1325,7 +1917,7 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function writeImagesFile($filehandle, ?string $format = null) {}
+    public function writeImagesFile($filehandle, $format = null) {}
 
     /**
      * (No version information available, might only be in SVN)<br/>
@@ -1342,22 +1934,26 @@ class Imagick implements Iterator, Countable
     /**
      * (No version information available, might only be in SVN)<br/>
      * Sets image clip mask
+     * <p>Not available with ImageMagick 7 or newer.</p>
      * @link https://php.net/manual/en/imagick.setimageclipmask.php
      * @param Imagick $clip_mask <p>
      * The Imagick object containing the clip mask
      * </p>
      * @return bool <b>TRUE</b> on success.
      */
+    #[Deprecated("Deprecated since imagick 3.4.4")]
     public function setImageClipMask(Imagick $clip_mask) {}
 
     /**
      * (No version information available, might only be in SVN)<br/>
      * Gets image clip mask
+     * <p>Not available with ImageMagick 7 or newer.</p>
      * @link https://php.net/manual/en/imagick.getimageclipmask.php
      * @return Imagick an Imagick object containing the clip mask.
      * @throws ImagickException on error.
      */
     #[Pure]
+    #[Deprecated("Deprecated since imagick 3.4.4")]
     public function getImageClipMask() {}
 
     /**
@@ -1375,6 +1971,7 @@ class Imagick implements Iterator, Countable
     /**
      * (No version information available, might only be in SVN)<br/>
      * Recolors image
+     * <p>Not available with ImageMagick 7 or newer.</p>
      * @link https://php.net/manual/en/imagick.recolorimage.php
      * @param array $matrix <p>
      * The matrix containing the color values
@@ -1382,12 +1979,13 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    #[Deprecated]
+    #[Deprecated("Deprecated since imagick 3.3.0")]
     public function recolorImage(array $matrix) {}
 
     /**
      * (PECL imagick 2.1.0)<br/>
      * Sets font
+     * <p>Requires ImageMagick 6.3.7 or newer.</p>
      * @link https://php.net/manual/en/imagick.setfont.php
      * @param string $font <p>
      * Font name or a filename
@@ -1400,6 +1998,7 @@ class Imagick implements Iterator, Countable
     /**
      * (PECL imagick 2.1.0)<br/>
      * Gets font
+     * <p>Requires ImageMagick 6.3.7 or newer.</p>
      * @link https://php.net/manual/en/imagick.getfont.php
      * @return string|false the string containing the font name or <b>FALSE</b> if not font is set.
      */
@@ -1409,6 +2008,7 @@ class Imagick implements Iterator, Countable
     /**
      * (PECL imagick 2.1.0)<br/>
      * Sets point size
+     * <p>Requires ImageMagick 6.3.7 or newer.</p>
      * @link https://php.net/manual/en/imagick.setpointsize.php
      * @param float $point_size <p>
      * Point size
@@ -1421,6 +2021,7 @@ class Imagick implements Iterator, Countable
     /**
      * (No version information available, might only be in SVN)<br/>
      * Gets point size
+     * <p>Requires ImageMagick 6.3.7 or newer.</p>
      * @link https://php.net/manual/en/imagick.getpointsize.php
      * @return float a float containing the point size.
      */
@@ -1430,38 +2031,41 @@ class Imagick implements Iterator, Countable
     /**
      * (PECL imagick 2.1.0)<br/>
      * Merges image layers
+     * <p>Requires ImageMagick 6.3.7 or newer.</p>
      * @link https://php.net/manual/en/imagick.mergeimagelayers.php
-     * @param int $layer_method <p>
+     * @param int $layermethod <p>
      * One of the <b>Imagick::LAYERMETHOD_*</b> constants
      * </p>
      * @return Imagick Returns an Imagick object containing the merged image.
      * @throws ImagickException
      */
-    public function mergeImageLayers($layer_method) {}
+    public function mergeImageLayers($layermethod) {}
 
     /**
      * (No version information available, might only be in SVN)<br/>
      * Sets image alpha channel
+     * <p>Requires ImageMagick 6.3.8 or newer.</p>
      * @link https://php.net/manual/en/imagick.setimagealphachannel.php
-     * @param int $mode <p>
+     * @param int $alphachannel <p>
      * One of the <b>Imagick::ALPHACHANNEL_*</b> constants
      * </p>
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function setImageAlphaChannel($mode) {}
+    public function setImageAlphaChannel($alphachannel) {}
 
     /**
      * (No version information available, might only be in SVN)<br/>
      * Changes the color value of any pixel that matches target
+     * <p>Requires ImageMagick 6.3.8 or newer.</p>
      * @link https://php.net/manual/en/imagick.floodfillpaintimage.php
-     * @param mixed $fill <p>
+     * @param ImagickPixel|string $fill_color <p>
      * ImagickPixel object or a string containing the fill color
      * </p>
      * @param float $fuzz <p>
      * The amount of fuzz. For example, set fuzz to 10 and the color red at intensities of 100 and 102 respectively are now interpreted as the same color.
      * </p>
-     * @param mixed $target <p>
+     * @param ImagickPixel|string $border_color <p>
      * ImagickPixel object or a string containing the target color to paint
      * </p>
      * @param int $x <p>
@@ -1473,22 +2077,23 @@ class Imagick implements Iterator, Countable
      * @param bool $invert <p>
      * If <b>TRUE</b> paints any pixel that does not match the target color.
      * </p>
-     * @param int $channel [optional] <p>
+     * @param int|null $channel [optional] <p>
      * Provide any channel constant that is valid for your channel mode. To apply to more than one channel, combine channel constants using bitwise operators. Defaults to <b>Imagick::CHANNEL_DEFAULT</b>. Refer to this list of channel constants
      * </p>
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function floodFillPaintImage($fill, $fuzz, $target, $x, $y, $invert, $channel = Imagick::CHANNEL_DEFAULT) {}
+    public function floodfillPaintImage($fill_color, $fuzz, $border_color, $x, $y, $invert, $channel = Imagick::CHANNEL_DEFAULT) {}
 
     /**
      * (No version information available, might only be in SVN)<br/>
      * Changes the color value of any pixel that matches target
+     * <p>Requires ImageMagick 6.3.8 or newer.</p>
      * @link https://php.net/manual/en/imagick.opaquepaintimage.php
-     * @param mixed $target <p>
+     * @param ImagickPixel|string $target_color <p>
      * ImagickPixel object or a string containing the color to change
      * </p>
-     * @param mixed $fill <p>
+     * @param ImagickPixel|string $fill_color <p>
      * The replacement color
      * </p>
      * @param float $fuzz <p>
@@ -1503,13 +2108,14 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function opaquePaintImage($target, $fill, $fuzz, $invert, $channel = Imagick::CHANNEL_DEFAULT) {}
+    public function opaquePaintImage($target_color, $fill_color, $fuzz, $invert, $channel = Imagick::CHANNEL_DEFAULT) {}
 
     /**
      * (No version information available, might only be in SVN)<br/>
      * Paints pixels transparent
+     * <p>Requires ImageMagick 6.3.8 or newer.</p>
      * @link https://php.net/manual/en/imagick.transparentpaintimage.php
-     * @param mixed $target <p>
+     * @param ImagickPixel|string $target_color <p>
      * The target color to paint
      * </p>
      * @param float $alpha <p>
@@ -1524,11 +2130,12 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function transparentPaintImage($target, $alpha, $fuzz, $invert) {}
+    public function transparentPaintImage($target_color, $alpha, $fuzz, $invert) {}
 
     /**
      * (No version information available, might only be in SVN)<br/>
      * Animates an image or images
+     * <p>Requires ImageMagick 6.3.9 or newer.</p>
      * @link https://php.net/manual/en/imagick.liquidrescaleimage.php
      * @param int $width <p>
      * The width of the target size
@@ -1552,6 +2159,7 @@ class Imagick implements Iterator, Countable
     /**
      * (No version information available, might only be in SVN)<br/>
      * Enciphers an image
+     * <p>Requires ImageMagick 6.3.9 or newer.</p>
      * @link https://php.net/manual/en/imagick.encipherimage.php
      * @param string $passphrase <p>
      * The passphrase
@@ -1564,6 +2172,7 @@ class Imagick implements Iterator, Countable
     /**
      * (No version information available, might only be in SVN)<br/>
      * Deciphers an image
+     * <p>Requires ImageMagick 6.3.9 or newer.</p>
      * @link https://php.net/manual/en/imagick.decipherimage.php
      * @param string $passphrase <p>
      * The passphrase
@@ -1576,6 +2185,7 @@ class Imagick implements Iterator, Countable
     /**
      * (No version information available, might only be in SVN)<br/>
      * Sets the gravity
+     * <p>Requires ImageMagick 6.3.10 or newer.</p>
      * @link https://php.net/manual/en/imagick.setgravity.php
      * @param int $gravity <p>
      * The gravity property. Refer to the list of
@@ -1589,6 +2199,7 @@ class Imagick implements Iterator, Countable
     /**
      * (No version information available, might only be in SVN)<br/>
      * Gets the gravity
+     * <p>Requires ImageMagick 6.3.10 or newer.</p>
      * @link https://php.net/manual/en/imagick.getgravity.php
      * @return int the gravity property. Refer to the list of
      * gravity constants.
@@ -1599,6 +2210,7 @@ class Imagick implements Iterator, Countable
     /**
      * (PECL imagick 2.2.1)<br/>
      * Gets channel range
+     * <p>Requires ImageMagick 6.3.10 or newer.</p>
      * @link https://php.net/manual/en/imagick.getimagechannelrange.php
      * @param int $channel <p>
      * Provide any channel constant that is valid for your channel mode. To apply to more than one channel, combine channel constants using bitwise operators. Defaults to <b>Imagick::CHANNEL_DEFAULT</b>. Refer to this list of channel constants
@@ -1613,6 +2225,7 @@ class Imagick implements Iterator, Countable
     /**
      * (No version information available, might only be in SVN)<br/>
      * Gets the image alpha channel
+     * <p>Requires ImageMagick 6.3.10 or newer.</p>
      * @link https://php.net/manual/en/imagick.getimagealphachannel.php
      * @return bool a constant defining the current alpha channel value. Refer to this
      * list of alpha channel constants.
@@ -1624,8 +2237,9 @@ class Imagick implements Iterator, Countable
     /**
      * (No version information available, might only be in SVN)<br/>
      * Gets channel distortions
+     * <p>Requires ImageMagick 6.4.3 or newer.</p>
      * @link https://php.net/manual/en/imagick.getimagechanneldistortions.php
-     * @param Imagick $reference <p>
+     * @param Imagick $reference_image <p>
      * Imagick object containing the reference image
      * </p>
      * @param int $metric <p>
@@ -1638,11 +2252,12 @@ class Imagick implements Iterator, Countable
      * @throws ImagickException on error.
      */
     #[Pure]
-    public function getImageChannelDistortions(Imagick $reference, $metric, $channel = Imagick::CHANNEL_DEFAULT) {}
+    public function getImageChannelDistortions(Imagick $reference_image, $metric, $channel = Imagick::CHANNEL_DEFAULT) {}
 
     /**
      * (No version information available, might only be in SVN)<br/>
      * Sets the image gravity
+     * <p>Requires ImageMagick 6.4.4 or newer.</p>
      * @link https://php.net/manual/en/imagick.setimagegravity.php
      * @param int $gravity <p>
      * The gravity property. Refer to the list of
@@ -1656,6 +2271,7 @@ class Imagick implements Iterator, Countable
     /**
      * (No version information available, might only be in SVN)<br/>
      * Gets the image gravity
+     * <p>Requires ImageMagick 6.4.4 or newer.</p>
      * @link https://php.net/manual/en/imagick.getimagegravity.php
      * @return int the images gravity property. Refer to the list of
      * gravity constants.
@@ -1667,6 +2283,7 @@ class Imagick implements Iterator, Countable
     /**
      * (No version information available, might only be in SVN)<br/>
      * Imports image pixels
+     * <p>Requires ImageMagick 6.4.6 or newer.</p>
      * @link https://php.net/manual/en/imagick.importimagepixels.php
      * @param int $x <p>
      * The image x position
@@ -1685,7 +2302,7 @@ class Imagick implements Iterator, Countable
      * The value can be any combination or order of R = red, G = green, B = blue, A = alpha (0 is transparent),
      * O = opacity (0 is opaque), C = cyan, Y = yellow, M = magenta, K = black, I = intensity (for grayscale), P = pad.
      * </p>
-     * @param int $storage <p>
+     * @param int $pixelstorage <p>
      * The pixel storage method.
      * Refer to this list of pixel constants.
      * </p>
@@ -1695,11 +2312,12 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function importImagePixels($x, $y, $width, $height, $map, $storage, array $pixels) {}
+    public function importImagePixels($x, $y, $width, $height, $map, $pixelstorage, array $pixels) {}
 
     /**
      * (No version information available, might only be in SVN)<br/>
      * Removes skew from the image
+     * <p>Requires ImageMagick 6.4.6 or newer.</p>
      * @link https://php.net/manual/en/imagick.deskewimage.php
      * @param float $threshold <p>
      * Deskew threshold
@@ -1712,8 +2330,9 @@ class Imagick implements Iterator, Countable
     /**
      * (No version information available, might only be in SVN)<br/>
      * Segments an image
+     * <p>Requires ImageMagick 6.4.6 or newer.</p>
      * @link https://php.net/manual/en/imagick.segmentimage.php
-     * @param int $COLORSPACE <p>
+     * @param int $colorspace <p>
      * One of the COLORSPACE constants.
      * </p>
      * @param float $cluster_threshold <p>
@@ -1729,13 +2348,14 @@ class Imagick implements Iterator, Countable
      * @return bool
      * @throws ImagickException on error.
      */
-    public function segmentImage($COLORSPACE, $cluster_threshold, $smooth_threshold, $verbose = false) {}
+    public function segmentImage($colorspace, $cluster_threshold, $smooth_threshold, $verbose = false) {}
 
     /**
      * (No version information available, might only be in SVN)<br/>
      * Interpolates colors
+     * <p>Requires ImageMagick 6.4.6 or newer.</p>
      * @link https://php.net/manual/en/imagick.sparsecolorimage.php
-     * @param int $SPARSE_METHOD <p>
+     * @param int $sparsecolormethod <p>
      * Refer to this list of sparse method constants
      * </p>
      * @param array $arguments <p>
@@ -1746,26 +2366,40 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function sparseColorImage($SPARSE_METHOD, array $arguments, $channel = Imagick::CHANNEL_DEFAULT) {}
+    public function sparseColorImage($sparsecolormethod, array $arguments, $channel = Imagick::CHANNEL_DEFAULT) {}
 
     /**
      * (No version information available, might only be in SVN)<br/>
      * Remaps image colors
+     * <p>Requires ImageMagick 6.4.6 or newer.</p>
      * @link https://php.net/manual/en/imagick.remapimage.php
      * @param Imagick $replacement <p>
      * An Imagick object containing the replacement colors
      * </p>
-     * @param int $DITHER <p>
+     * @param int $dither_method <p>
      * Refer to this list of dither method constants
      * </p>
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function remapImage(Imagick $replacement, $DITHER) {}
+    public function remapImage(Imagick $replacement, $dither_method) {}
+
+    /**
+     * Detects the straight lines in the image, using the Hough transform.
+     * <p>Requires ImageMagick 7.0.9 or newer.</p>
+     * @param int $width The width of the neighborhood.
+     * @param int $height The height of the neighborhood.
+     * @param float $threshold The minimum number of points that a line must have.
+     * @return bool <b>TRUE</b> on success.
+     * @throws ImagickException on error.
+     * @since 3.5.0
+     */
+    public function houghLineImage($width, $height, $threshold) {}
 
     /**
      * (No version information available, might only be in SVN)<br/>
      * Exports raw image pixels
+     * <p>Requires ImageMagick 6.4.7 or newer.</p>
      * @link https://php.net/manual/en/imagick.exportimagepixels.php
      * @param int $x <p>
      * X-coordinate of the exported area
@@ -1783,17 +2417,18 @@ class Imagick implements Iterator, Countable
      * Ordering of the exported pixels. For example "RGB".
      * Valid characters for the map are R, G, B, A, O, C, Y, M, K, I and P.
      * </p>
-     * @param int $STORAGE <p>
+     * @param int $pixelstorage <p>
      * Refer to this list of pixel type constants
      * </p>
      * @return int[] an array containing the pixels values.
      * @throws ImagickException on error.
      */
-    public function exportImagePixels($x, $y, $width, $height, $map, $STORAGE) {}
+    public function exportImagePixels($x, $y, $width, $height, $map, $pixelstorage) {}
 
     /**
      * (No version information available, might only be in SVN)<br/>
      * The getImageChannelKurtosis purpose
+     * <p>Requires ImageMagick 6.4.9 or newer.</p>
      * @link https://php.net/manual/en/imagick.getimagechannelkurtosis.php
      * @param int $channel [optional] <p>
      * Provide any channel constant that is valid for your channel mode. To apply to more than one channel, combine channel constants using bitwise operators. Defaults to <b>Imagick::CHANNEL_DEFAULT</b>. Refer to this list of channel constants
@@ -1809,30 +2444,33 @@ class Imagick implements Iterator, Countable
     /**
      * (No version information available, might only be in SVN)<br/>
      * Applies a function on the image
+     * <p>Requires ImageMagick 6.4.9 or newer.</p>
      * @link https://php.net/manual/en/imagick.functionimage.php
      * @param int $function <p>
      * Refer to this list of function constants
      * </p>
-     * @param array $arguments <p>
+     * @param array $parameters <p>
      * Array of arguments to pass to this function.
      * </p>
      * @param int $channel [optional]
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function functionImage($function, array $arguments, $channel = Imagick::CHANNEL_DEFAULT) {}
+    public function functionImage($function, array $parameters, $channel = Imagick::CHANNEL_DEFAULT) {}
 
     /**
      * Transform image colorspace
-     * @param $COLORSPACE
+     * <p>Requires ImageMagick 6.5.2 or newer.</p>
+     * @param int $colorspace
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function transformImageColorspace($COLORSPACE) {}
+    public function transformImageColorspace($colorspace) {}
 
     /**
      * (No version information available, might only be in SVN)<br/>
      * Replaces colors in the image
+     * <p>Requires ImageMagick 6.5.3 or newer.</p>
      * @link https://php.net/manual/en/imagick.haldclutimage.php
      * @param Imagick $clut <p>
      * Imagick object containing the Hald lookup image.
@@ -1847,28 +2485,34 @@ class Imagick implements Iterator, Countable
 
     /**
      * Adjusts the levels of a particular image channel by scaling the minimum and maximum values to the full quantum range.
-     * @param $CHANNEL [optional]
+     * <p>Requires ImageMagick 6.5.6 or newer.</p>
+     * @param int $channel [optional]
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
+     * @since 3.3.0
      */
-    public function autoLevelImage($CHANNEL) {}
+    public function autoLevelImage($channel = Imagick::CHANNEL_DEFAULT) {}
 
     /**
+     * Mutes the colors of the image, to simulate a scene at nighttime in the moonlight.
+     * <p>Requires ImageMagick 6.5.6 or newer.</p>
      * @link https://www.php.net/manual/en/imagick.blueshiftimage.php
      * @param float $factor [optional]
      * @return bool Returns true on success.
      * @throws ImagickException on error.
+     * @since 3.3.0
      */
     public function blueShiftImage($factor = 1.5) {}
 
     /**
      * (No version information available, might only be in SVN)<br/>
      * Get image artifact
+     * <p>Requires ImageMagick 6.5.7 or newer.</p>
      * @link https://php.net/manual/en/imagick.getimageartifact.php
      * @param string $artifact <p>
      * The name of the artifact
      * </p>
-     * @return string the artifact value on success.
+     * @return string|null the artifact value on success.
      * @throws ImagickException on error.
      */
     #[Pure]
@@ -1877,11 +2521,12 @@ class Imagick implements Iterator, Countable
     /**
      * (No version information available, might only be in SVN)<br/>
      * Set image artifact
+     * <p>Requires ImageMagick 6.5.7 or newer.</p>
      * @link https://php.net/manual/en/imagick.setimageartifact.php
      * @param string $artifact <p>
      * The name of the artifact
      * </p>
-     * @param string $value <p>
+     * @param string|null $value <p>
      * The value of the artifact
      * </p>
      * @return bool <b>TRUE</b> on success.
@@ -1892,6 +2537,7 @@ class Imagick implements Iterator, Countable
     /**
      * (No version information available, might only be in SVN)<br/>
      * Delete image artifact
+     * <p>Requires ImageMagick 6.5.7 or newer.</p>
      * @link https://php.net/manual/en/imagick.deleteimageartifact.php
      * @param string $artifact <p>
      * The name of the artifact to delete
@@ -1904,6 +2550,7 @@ class Imagick implements Iterator, Countable
     /**
      * (PECL imagick 0.9.10-0.9.9)<br/>
      * Gets the colorspace
+     * <p>Requires ImageMagick 6.5.7 or newer.</p>
      * @link https://php.net/manual/en/imagick.getcolorspace.php
      * @return int an integer which can be compared against COLORSPACE constants.
      */
@@ -1913,25 +2560,33 @@ class Imagick implements Iterator, Countable
     /**
      * (No version information available, might only be in SVN)<br/>
      * Set colorspace
+     * <p>Requires ImageMagick 6.5.7 or newer.</p>
      * @link https://php.net/manual/en/imagick.setcolorspace.php
-     * @param int $COLORSPACE <p>
+     * @param int $colorspace <p>
      * One of the COLORSPACE constants
      * </p>
      * @return bool <b>TRUE</b> on success.
      */
-    public function setColorspace($COLORSPACE) {}
+    public function setColorspace($colorspace) {}
 
     /**
-     * @param $CHANNEL [optional]
+     * Restricts the values of the pixels to the range from 0 to the quantum range.
+     * <p>Requires ImageMagick 6.5.7 or newer.</p>
+     * @param int $channel [optional]
+     * @return bool
      * @throws ImagickException on error.
+     * @since 3.3.0
      */
-    public function clampImage($CHANNEL) {}
+    public function clampImage($channel = Imagick::CHANNEL_DEFAULT) {}
 
     /**
+     * Appends the images of the sequence, removing the space between them.
+     * <p>Requires ImageMagick 6.6.8 or newer.</p>
      * @param bool $stack
      * @param int $offset
      * @return Imagick The new smushed image.
      * @throws ImagickException on error.
+     * @since 3.3.0
      */
     public function smushImages($stack, $offset) {}
 
@@ -1939,7 +2594,7 @@ class Imagick implements Iterator, Countable
      * (PECL imagick 2.0.0)<br/>
      * The Imagick constructor
      * @link https://php.net/manual/en/imagick.construct.php
-     * @param mixed $files <p>
+     * @param string|array|int|float|null $files <p>
      * The path to an image to load or an array of paths. Paths can include
      * wildcards for file names, or can be URLs.
      * </p>
@@ -1948,11 +2603,18 @@ class Imagick implements Iterator, Countable
     public function __construct($files = null) {}
 
     /**
+     * Gets the current image as a string.
      * @return string Returns the string content on success or an empty string on failure.
      */
     public function __toString() {}
 
-    public function count() {}
+    /**
+     * Gets the number of the images of the Imagick object.
+     * @param int $mode [optional] Not used.
+     * @return int The number of the images.
+     * @since 3.3.0
+     */
+    public function count($mode = 0) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -1999,17 +2661,19 @@ class Imagick implements Iterator, Countable
     public function readImage($filename) {}
 
     /**
-     * @param $filenames
+     * Reads the images from a list of files.
+     * @param array $filenames
+     * @return bool
      * @throws ImagickException Throws ImagickException on error.
      */
-    public function readImages($filenames) {}
+    public function readImages(array $filenames) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Reads image from a binary string
      * @link https://php.net/manual/en/imagick.readimageblob.php
      * @param string $image
-     * @param string $filename [optional]
+     * @param string|null $filename [optional]
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException Throws ImagickException on error.
      */
@@ -2047,7 +2711,7 @@ class Imagick implements Iterator, Countable
      * (PECL imagick 0.9.0-0.9.9)<br/>
      * Writes an image to the specified filename
      * @link https://php.net/manual/en/imagick.writeimage.php
-     * @param string $filename [optional] <p>
+     * @param string|null $filename [optional] <p>
      * Filename where to write the image. The extension of the filename
      * defines the type of the file.
      * Format can be forced regardless of file extension using format: prefix,
@@ -2086,7 +2750,7 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function blurImage($radius, $sigma, $channel = null) {}
+    public function blurImage($radius, $sigma, $channel = Imagick::CHANNEL_DEFAULT) {}
 
     /**
      * Changes the size of an image to the given dimensions and removes any associated profiles.<br>
@@ -2095,10 +2759,10 @@ class Imagick implements Iterator, Countable
      * <br>
      * <b>Note:</b> The behavior of the parameter bestfit changed in Imagick 3.0.0. Before this version given dimensions 400x400 an image of dimensions 200x150 would be left untouched. In Imagick 3.0.0 and later the image would be scaled up to size 400x300 as this is the "best fit" for the given dimensions. If bestfit parameter is used both width and height must be given.
      * @link https://php.net/manual/en/imagick.thumbnailimage.php
-     * @param int $columns <p>
+     * @param int|null $columns <p>
      * Image width
      * </p>
-     * @param int $rows <p>
+     * @param int|null $rows <p>
      * Image height
      * </p>
      * @param bool $bestfit [optional] <p>
@@ -2158,6 +2822,7 @@ class Imagick implements Iterator, Countable
     public function getImageFormat() {}
 
     /**
+     * Gets the MIME type of the image.
      * @link https://secure.php.net/manual/en/imagick.getimagemimetype.php
      * @return string Returns the image mime-type.
      * @throws ImagickException on error.
@@ -2190,6 +2855,14 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      */
     public function clear() {}
+
+    /**
+     * Makes an exact copy of the Imagick object: use the clone operator instead.
+     * @return Imagick The copy of the object.
+     * @throws ImagickException on error.
+     */
+    #[Deprecated]
+    public function clone() {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -2238,6 +2911,10 @@ class Imagick implements Iterator, Countable
      */
     public function setLastIterator() {}
 
+    /**
+     * Moves the iterator to the first image.
+     * @return void
+     */
     public function resetIterator() {}
 
     /**
@@ -2357,13 +3034,13 @@ class Imagick implements Iterator, Countable
      * (PECL imagick 2.0.0)<br/>
      * Renders the ImagickDraw object on the current image
      * @link https://php.net/manual/en/imagick.drawimage.php
-     * @param ImagickDraw $draw <p>
+     * @param ImagickDraw $drawing <p>
      * The drawing operations to render on the image.
      * </p>
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function drawImage(ImagickDraw $draw) {}
+    public function drawImage(ImagickDraw $drawing) {}
 
     /**
      * (No version information available, might only be in SVN)<br/>
@@ -2390,7 +3067,7 @@ class Imagick implements Iterator, Countable
      * (PECL imagick 2.0.0)<br/>
      * Annotates an image with text
      * @link https://php.net/manual/en/imagick.annotateimage.php
-     * @param ImagickDraw $draw_settings <p>
+     * @param ImagickDraw $settings <p>
      * The ImagickDraw object that contains settings for drawing the text
      * </p>
      * @param float $x <p>
@@ -2408,13 +3085,13 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function annotateImage(ImagickDraw $draw_settings, $x, $y, $angle, $text) {}
+    public function annotateImage(ImagickDraw $settings, $x, $y, $angle, $text) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Composite one image onto another
      * @link https://php.net/manual/en/imagick.compositeimage.php
-     * @param Imagick $composite_object <p>
+     * @param Imagick $composite_image <p>
      * Imagick object which holds the composite image
      * </p>
      * @param int $composite Composite operator
@@ -2432,7 +3109,7 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function compositeImage(Imagick $composite_object, $composite, $x, $y, $channel = Imagick::CHANNEL_ALL) {}
+    public function compositeImage(Imagick $composite_image, $composite, $x, $y, $channel = Imagick::CHANNEL_DEFAULT) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -2460,7 +3137,7 @@ class Imagick implements Iterator, Countable
      * (PECL imagick 2.0.0)<br/>
      * Creates a composite image
      * @link https://php.net/manual/en/imagick.montageimage.php
-     * @param ImagickDraw $draw <p>
+     * @param ImagickDraw $settings <p>
      * The font name, size, and color are obtained from this object.
      * </p>
      * @param string $tile_geometry <p>
@@ -2470,28 +3147,28 @@ class Imagick implements Iterator, Countable
      * Preferred image size and border size of each thumbnail
      * (e.g. 120x120+4+3&#x3E;).
      * </p>
-     * @param int $mode <p>
+     * @param int $monatgemode <p>
      * Thumbnail framing mode, see Montage Mode constants.
      * </p>
      * @param string $frame <p>
      * Surround the image with an ornamental border (e.g. 15x15+3+3). The
      * frame color is that of the thumbnail's matte color.
      * </p>
-     * @return Imagick <b>TRUE</b> on success.
+     * @return Imagick The resulting image.
      * @throws ImagickException on error.
      */
-    public function montageImage(ImagickDraw $draw, $tile_geometry, $thumbnail_geometry, $mode, $frame) {}
+    public function montageImage(ImagickDraw $settings, $tile_geometry, $thumbnail_geometry, $monatgemode, $frame) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Identifies an image and fetches attributes
      * @link https://php.net/manual/en/imagick.identifyimage.php
-     * @param bool $appendRawOutput [optional]
-     * @return array Identifies an image and returns the attributes. Attributes include
+     * @param bool $append_raw_output [optional]
+     * @return array<string, mixed> Identifies an image and returns the attributes. Attributes include
      * the image width, height, size, and others.
      * @throws ImagickException on error.
      */
-    public function identifyImage($appendRawOutput = false) {}
+    public function identifyImage($append_raw_output = false) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -2502,7 +3179,7 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function thresholdImage($threshold, $channel = Imagick::CHANNEL_ALL) {}
+    public function thresholdImage($threshold, $channel = Imagick::CHANNEL_DEFAULT) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -2526,23 +3203,23 @@ class Imagick implements Iterator, Countable
      * (PECL imagick 2.0.0)<br/>
      * Forces all pixels below the threshold into black
      * @link https://php.net/manual/en/imagick.blackthresholdimage.php
-     * @param mixed $threshold <p>
+     * @param ImagickPixel|string $threshold_color <p>
      * The threshold below which everything turns black
      * </p>
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function blackThresholdImage($threshold) {}
+    public function blackThresholdImage($threshold_color) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Force all pixels above the threshold into white
      * @link https://php.net/manual/en/imagick.whitethresholdimage.php
-     * @param mixed $threshold
+     * @param ImagickPixel|string $threshold_color
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function whiteThresholdImage($threshold) {}
+    public function whiteThresholdImage($threshold_color) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -2556,7 +3233,7 @@ class Imagick implements Iterator, Countable
      * @return Imagick Imagick instance on success.
      * @throws ImagickException on error.
      */
-    public function appendImages($stack = false) {}
+    public function appendImages($stack) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -2586,7 +3263,18 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function normalizeImage($channel = Imagick::CHANNEL_ALL) {}
+    public function normalizeImage($channel = Imagick::CHANNEL_DEFAULT) {}
+
+    /**
+     * Simulates an oil painting, choosing the standard deviation of the blur.
+     * <p>Requires ImageMagick 7.0.0 or newer.</p>
+     * @param float $radius The radius of the circular neighborhood.
+     * @param float $sigma The standard deviation of the Gaussian blur.
+     * @return bool <b>TRUE</b> on success.
+     * @throws ImagickException on error.
+     * @since 3.6.0
+     */
+    public function oilPaintImageWithSigma($radius, $sigma) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -2614,13 +3302,15 @@ class Imagick implements Iterator, Countable
     /**
      * (PECL imagick 2.0.0)<br/>
      * Radial blurs an image
+     * <p>Not available with ImageMagick 7 or newer.</p>
      * @link https://php.net/manual/en/imagick.radialblurimage.php
      * @param float $angle
      * @param int $channel [optional]
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function radialBlurImage($angle, $channel = Imagick::CHANNEL_ALL) {}
+    #[Deprecated("Deprecated since imagick 3.4.4")]
+    public function radialBlurImage($angle, $channel = Imagick::CHANNEL_DEFAULT) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -2688,7 +3378,7 @@ class Imagick implements Iterator, Countable
      * (PECL imagick 2.0.0)<br/>
      * Rotates an image
      * @link https://php.net/manual/en/imagick.rotateimage.php
-     * @param mixed $background <p>
+     * @param ImagickPixel|string $background_color <p>
      * The background color
      * </p>
      * @param float $degrees <p>
@@ -2697,7 +3387,7 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function rotateImage($background, $degrees) {}
+    public function rotateImage($background_color, $degrees) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -2734,6 +3424,8 @@ class Imagick implements Iterator, Countable
     public function shadowImage($opacity, $sigma, $x, $y) {}
 
     /**
+     * Sets an attribute of the image.
+     * <p>Not available with ImageMagick 7 or newer.</p>
      * @param string $key
      * @param string $value
      * @return bool Returns true on success.
@@ -2746,11 +3438,11 @@ class Imagick implements Iterator, Countable
      * (PECL imagick 2.0.0)<br/>
      * Sets the image background color
      * @link https://php.net/manual/en/imagick.setimagebackgroundcolor.php
-     * @param mixed $background
+     * @param ImagickPixel|string $background_color
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function setImageBackgroundColor($background) {}
+    public function setImageBackgroundColor($background_color) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -2824,12 +3516,13 @@ class Imagick implements Iterator, Countable
     /**
      * (PECL imagick 2.0.0)<br/>
      * Sets the image matte color
+     * <p>Not available with ImageMagick from 7.0.0 to 7.0.4.</p>
      * @link https://php.net/manual/en/imagick.setimagemattecolor.php
-     * @param mixed $matte
+     * @param ImagickPixel|string $matte_color
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function setImageMatteColor($matte) {}
+    public function setImageMatteColor($matte_color) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -2845,7 +3538,9 @@ class Imagick implements Iterator, Countable
     public function setImagePage($width, $height, $x, $y) {}
 
     /**
-     * @param $filename
+     * Sets the file where the progress of the operations on the image is written.
+     * @param string $filename
+     * @return bool
      * @throws ImagickException on error.
      */
     public function setImageProgressMonitor($filename) {}
@@ -2914,7 +3609,7 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function sharpenImage($radius, $sigma, $channel = Imagick::CHANNEL_ALL) {}
+    public function sharpenImage($radius, $sigma, $channel = Imagick::CHANNEL_DEFAULT) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -2931,7 +3626,7 @@ class Imagick implements Iterator, Countable
      * (PECL imagick 2.0.0)<br/>
      * Creating a parallelogram
      * @link https://php.net/manual/en/imagick.shearimage.php
-     * @param mixed $background <p>
+     * @param ImagickPixel|string $background_color <p>
      * The background color
      * </p>
      * @param float $x_shear <p>
@@ -2943,7 +3638,7 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function shearImage($background, $x_shear, $y_shear) {}
+    public function shearImage($background_color, $x_shear, $y_shear) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -2975,11 +3670,11 @@ class Imagick implements Iterator, Countable
      * Reads image from open filehandle
      * @link https://php.net/manual/en/imagick.readimagefile.php
      * @param resource $filehandle
-     * @param string $fileName [optional]
+     * @param string|null $filename [optional]
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function readImageFile($filehandle, $fileName = null) {}
+    public function readImageFile($filehandle, $filename = null) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -3016,6 +3711,17 @@ class Imagick implements Iterator, Countable
     public function spreadImage($radius) {}
 
     /**
+     * Displaces randomly the pixels of the image, choosing how the pixels are interpolated.
+     * <p>Requires ImageMagick 7.0.0 or newer.</p>
+     * @param float $radius The radius of the area where a pixel can be moved.
+     * @param int $interpolate_method One of the Imagick::INTERPOLATE_* constants.
+     * @return bool <b>TRUE</b> on success.
+     * @throws ImagickException on error.
+     * @since 3.7.0
+     */
+    public function spreadImageWithMethod($radius, $interpolate_method) {}
+
+    /**
      * (PECL imagick 2.0.0)<br/>
      * Swirls the pixels about the center of the image
      * @link https://php.net/manual/en/imagick.swirlimage.php
@@ -3024,6 +3730,17 @@ class Imagick implements Iterator, Countable
      * @throws ImagickException on error.
      */
     public function swirlImage($degrees) {}
+
+    /**
+     * Swirls the pixels around the center of the image, choosing how the pixels are interpolated.
+     * <p>Requires ImageMagick 7.0.0 or newer.</p>
+     * @param float $degrees The angle of the swirl, in degrees.
+     * @param int $interpolate_method One of the Imagick::INTERPOLATE_* constants.
+     * @return bool <b>TRUE</b> on success.
+     * @throws ImagickException on error.
+     * @since 3.7.0
+     */
+    public function swirlImageWithMethod($degrees, $interpolate_method) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -3039,9 +3756,9 @@ class Imagick implements Iterator, Countable
      * Returns formats supported by Imagick
      * @link https://php.net/manual/en/imagick.queryformats.php
      * @param string $pattern [optional]
-     * @return array an array containing the formats supported by Imagick.
+     * @return string[] an array containing the formats supported by Imagick.
      */
-    public static function queryFormats($pattern = "*") {}
+    public static function queryFormats($pattern = '*') {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -3050,44 +3767,44 @@ class Imagick implements Iterator, Countable
      * @param string $pattern [optional] <p>
      * The query pattern
      * </p>
-     * @return array an array containing the configured fonts.
+     * @return string[] an array containing the configured fonts.
      */
-    public static function queryFonts($pattern = "*") {}
+    public static function queryFonts($pattern = '*') {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Returns an array representing the font metrics
      * @link https://php.net/manual/en/imagick.queryfontmetrics.php
-     * @param ImagickDraw $properties <p>
+     * @param ImagickDraw $settings <p>
      * ImagickDraw object containing font properties
      * </p>
      * @param string $text <p>
      * The text
      * </p>
-     * @param bool $multiline [optional] <p>
+     * @param bool|null $multiline [optional] <p>
      * Multiline parameter. If left empty it is autodetected
      * </p>
-     * @return array a multi-dimensional array representing the font metrics.
+     * @return array{characterWidth: float, characterHeight: float, ascender: float, descender: float, textWidth: float, textHeight: float, maxHorizontalAdvance: float, boundingBox: array{x1: float, y1: float, x2: float, y2: float}, originX: float, originY: float} a multi-dimensional array representing the font metrics.
      * @throws ImagickException on error.
      */
-    public function queryFontMetrics(ImagickDraw $properties, $text, $multiline = null) {}
+    public function queryFontMetrics(ImagickDraw $settings, $text, $multiline = null) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Hides a digital watermark within the image
      * @link https://php.net/manual/en/imagick.steganoimage.php
-     * @param Imagick $watermark_wand
+     * @param Imagick $watermark
      * @param int $offset
-     * @return Imagick <b>TRUE</b> on success.
+     * @return Imagick The resulting image.
      * @throws ImagickException on error.
      */
-    public function steganoImage(Imagick $watermark_wand, $offset) {}
+    public function steganoImage(Imagick $watermark, $offset) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Adds random noise to the image
      * @link https://php.net/manual/en/imagick.addnoiseimage.php
-     * @param int $noise_type <p>
+     * @param int $noise <p>
      * The type of the noise. Refer to this list of
      * noise constants.
      * </p>
@@ -3097,7 +3814,19 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function addNoiseImage($noise_type, $channel = Imagick::CHANNEL_DEFAULT) {}
+    public function addNoiseImage($noise, $channel = Imagick::CHANNEL_DEFAULT) {}
+
+    /**
+     * Adds random noise to the image, choosing its attenuation.
+     * <p>Requires ImageMagick 7.0.2 or newer.</p>
+     * @param int $noise One of the Imagick::NOISE_* constants.
+     * @param float $attenuate The attenuation of the noise.
+     * @param int $channel [optional] One or more of the Imagick::CHANNEL_* constants.
+     * @return bool <b>TRUE</b> on success.
+     * @throws ImagickException on error.
+     * @since 3.6.0
+     */
+    public function addNoiseImageWithAttenuate($noise, $attenuate, $channel = Imagick::CHANNEL_DEFAULT) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -3128,11 +3857,12 @@ class Imagick implements Iterator, Countable
     /**
      * (PECL imagick 2.0.0)<br/>
      * Forms a mosaic from images
+     * <p>Not available with ImageMagick 7 or newer.</p>
      * @link https://php.net/manual/en/imagick.mosaicimages.php
-     * @return Imagick <b>TRUE</b> on success.
+     * @return Imagick The resulting image.
      * @throws ImagickException on error.
      */
-    #[Deprecated]
+    #[Deprecated("Deprecated since imagick 3.3.0")]
     public function mosaicImages() {}
 
     /**
@@ -3162,13 +3892,13 @@ class Imagick implements Iterator, Countable
      * (PECL imagick 2.0.0)<br/>
      * Transforms an image
      * @link https://php.net/manual/en/imagick.affinetransformimage.php
-     * @param ImagickDraw $matrix <p>
+     * @param ImagickDraw $settings <p>
      * The affine matrix
      * </p>
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function affineTransformImage(ImagickDraw $matrix) {}
+    public function affineTransformImage(ImagickDraw $settings) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -3177,14 +3907,14 @@ class Imagick implements Iterator, Countable
      * @return Imagick a new Imagick object on success.
      * @throws ImagickException on error.
      */
-    #[Deprecated]
+    #[Deprecated("Deprecated since imagick 3.3.0")]
     public function averageImages() {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Surrounds the image with a border
      * @link https://php.net/manual/en/imagick.borderimage.php
-     * @param mixed $bordercolor <p>
+     * @param ImagickPixel|string $border_color <p>
      * ImagickPixel object or a string containing the border color
      * </p>
      * @param int $width <p>
@@ -3196,7 +3926,34 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function borderImage($bordercolor, $width, $height) {}
+    public function borderImage($border_color, $width, $height) {}
+
+    /**
+     * Surrounds the image with a border, choosing how it is composed with the image.
+     * <p>Requires ImageMagick 7.0.0 or newer.</p>
+     * @param ImagickPixel|string $border_color The color of the border.
+     * @param int $width The width of the border.
+     * @param int $height The height of the border.
+     * @param int $composite One of the Imagick::COMPOSITE_* constants.
+     * @return bool <b>TRUE</b> on success.
+     * @throws ImagickException on error.
+     * @since 3.6.0
+     */
+    public function borderImageWithComposite($border_color, $width, $height, $composite) {}
+
+    /**
+     * Calculates the size and the offset of the crop performed by Imagick::cropThumbnailImage().
+     * @param int $original_width The width of the original image.
+     * @param int $original_height The height of the original image.
+     * @param int $desired_width The width of the thumbnail.
+     * @param int $desired_height The height of the thumbnail.
+     * @param bool $legacy [optional] Whether to use the legacy calculation.
+     * @return array{width: int, height: int, offset_x: int, offset_y: int} An array with the keys width, height, offset_x and offset_y.
+     * @throws ImagickException on error.
+     * @since 3.4.0
+     */
+    #[ArrayShape(["width" => "int", "height" => "int", "offset_x" => "int", "offset_y" => "int"])]
+    public static function calculateCrop($original_width, $original_height, $desired_width, $desired_height, $legacy = false) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -3247,7 +4004,8 @@ class Imagick implements Iterator, Countable
     /**
      * Alias to {@see Imagick::clipPathImage}
      * @param string $pathname
-     * @param string $inside
+     * @param bool $inside
+     * @return void
      * @throws ImagickException on error.
      */
     public function clipImagePath($pathname, $inside) {}
@@ -3264,8 +4022,9 @@ class Imagick implements Iterator, Countable
     /**
      * (PECL imagick 2.0.0)<br/>
      * Changes the color value of any pixel that matches target
+     * <p>Not available with ImageMagick 7 or newer.</p>
      * @link https://php.net/manual/en/imagick.colorfloodfillimage.php
-     * @param mixed $fill <p>
+     * @param ImagickPixel|string $fill_color <p>
      * ImagickPixel object containing the fill color
      * </p>
      * @param float $fuzz <p>
@@ -3273,7 +4032,7 @@ class Imagick implements Iterator, Countable
      * intensities of 100 and 102 respectively are now interpreted as the
      * same color for the purposes of the floodfill.
      * </p>
-     * @param mixed $bordercolor <p>
+     * @param ImagickPixel|string $border_color <p>
      * ImagickPixel object containing the border color
      * </p>
      * @param int $x <p>
@@ -3286,64 +4045,64 @@ class Imagick implements Iterator, Countable
      * @throws ImagickException on error.
      */
     #[Deprecated]
-    public function colorFloodfillImage($fill, $fuzz, $bordercolor, $x, $y) {}
+    public function colorFloodfillImage($fill_color, $fuzz, $border_color, $x, $y) {}
 
     /**
      * Blends the fill color with each pixel in the image. The 'opacity' color is a per channel strength factor for how strongly the color should be applied.<br>
      * If legacy is true, the behaviour of this function is incorrect, but consistent with how it behaved before Imagick version 3.4.0
      * @link https://php.net/manual/en/imagick.colorizeimage.php
-     * @param mixed $colorize <p>
+     * @param ImagickPixel|string $colorize_color <p>
      * ImagickPixel object or a string containing the colorize color
      * </p>
-     * @param mixed $opacity <p>
+     * @param ImagickPixel|string|false $opacity_color <p>
      * ImagickPixel object or an float containing the opacity value.
      * 1.0 is fully opaque and 0.0 is fully transparent.
      * </p>
-     * @param bool $legacy [optional] Added since 3.4.0. Default value FALSE
+     * @param bool|null $legacy [optional] Added since 3.4.0. Default value FALSE
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException Throws ImagickException on error
      * @since 2.0.0
      */
-    public function colorizeImage($colorize, $opacity, $legacy = false) {}
+    public function colorizeImage($colorize_color, $opacity_color, $legacy = false) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Returns the difference in one or more images
      * @link https://php.net/manual/en/imagick.compareimagechannels.php
-     * @param Imagick $image <p>
+     * @param Imagick $reference <p>
      * Imagick object containing the image to compare.
      * </p>
-     * @param int $channelType <p>
+     * @param int $channel <p>
      * Provide any channel constant that is valid for your channel mode. To
      * apply to more than one channel, combine channeltype constants using
      * bitwise operators. Refer to this
      * list of channel constants.
      * </p>
-     * @param int $metricType <p>
+     * @param int $metric <p>
      * One of the metric type constants.
      * </p>
-     * @return array Array consisting of new_wand and
+     * @return array{Imagick, float} Array consisting of new_wand and
      * distortion.
      * @throws ImagickException on error.
      */
-    public function compareImageChannels(Imagick $image, $channelType, $metricType) {}
+    public function compareImageChannels(Imagick $reference, $channel, $metric) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Compares an image to a reconstructed image
      * @link https://php.net/manual/en/imagick.compareimages.php
-     * @param Imagick $compare <p>
+     * @param Imagick $reference <p>
      * An image to compare to.
      * </p>
      * @param int $metric <p>
      * Provide a valid metric type constant. Refer to this
      * list of metric constants.
      * </p>
-     * @return array Array consisting of an Imagick object of the
+     * @return array{Imagick, float} Array consisting of an Imagick object of the
      * reconstructed image and a float representing the difference.
      * @throws ImagickException Throws ImagickException on error.
      */
-    public function compareImages(Imagick $compare, $metric) {}
+    public function compareImages(Imagick $reference, $metric) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -3361,23 +4120,23 @@ class Imagick implements Iterator, Countable
      * (PECL imagick 2.0.0)<br/>
      * Combines one or more images into a single image
      * @link https://php.net/manual/en/imagick.combineimages.php
-     * @param int $channelType <p>
+     * @param int $colorspace <p>
      * Provide any channel constant that is valid for your channel mode. To
      * apply to more than one channel, combine channeltype constants using
      * bitwise operators. Refer to this
      * list of channel constants.
      * </p>
-     * @return Imagick <b>TRUE</b> on success.
+     * @return Imagick The resulting image.
      * @throws ImagickException on error.
      */
-    public function combineImages($channelType) {}
+    public function combineImages($colorspace) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Applies a custom convolution kernel to the image
      * @link https://php.net/manual/en/imagick.convolveimage.php
-     * @param array $kernel <p>
-     * The convolution kernel
+     * @param ImagickKernel|array $kernel <p>
+     * The convolution kernel: an ImagickKernel object with ImageMagick 7 or newer, an array of floats with ImageMagick 6
      * </p>
      * @param int $channel [optional] <p>
      * Provide any channel constant that is valid for your channel mode. To
@@ -3388,7 +4147,7 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function convolveImage(array $kernel, $channel = Imagick::CHANNEL_ALL) {}
+    public function convolveImage($kernel, $channel = Imagick::CHANNEL_DEFAULT) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -3469,7 +4228,7 @@ class Imagick implements Iterator, Countable
      * (PECL imagick 2.0.0)<br/>
      * Applies an expression to an image
      * @link https://php.net/manual/en/imagick.evaluateimage.php
-     * @param int $op <p>
+     * @param int $evaluate <p>
      * The evaluation operator
      * </p>
      * @param float $constant <p>
@@ -3484,7 +4243,7 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function evaluateImage($op, $constant, $channel = Imagick::CHANNEL_ALL) {}
+    public function evaluateImage($evaluate, $constant, $channel = Imagick::CHANNEL_DEFAULT) {}
 
     /**
      * Merges a sequence of images. This is useful for combining Photoshop layers into a single image.
@@ -3497,7 +4256,7 @@ class Imagick implements Iterator, Countable
      * @throws ImagickException Throws ImagickException on error.
      * @since 2.0.0
      */
-    #[Deprecated]
+    #[Deprecated("Deprecated since imagick 3.3.0")]
     public function flattenImages() {}
 
     /**
@@ -3522,7 +4281,7 @@ class Imagick implements Iterator, Countable
      * (PECL imagick 2.0.0)<br/>
      * Adds a simulated three-dimensional border
      * @link https://php.net/manual/en/imagick.frameimage.php
-     * @param mixed $matte_color <p>
+     * @param ImagickPixel|string $matte_color <p>
      * ImagickPixel object or a string representing the matte color
      * </p>
      * @param int $width <p>
@@ -3543,6 +4302,21 @@ class Imagick implements Iterator, Countable
     public function frameImage($matte_color, $width, $height, $inner_bevel, $outer_bevel) {}
 
     /**
+     * Adds a simulated three-dimensional border around the image, choosing how it is composed with the image.
+     * <p>Requires ImageMagick 7.0.0 or newer.</p>
+     * @param ImagickPixel|string $matte_color The color of the frame.
+     * @param int $width The width of the frame.
+     * @param int $height The height of the frame.
+     * @param int $inner_bevel The width of the inner bevel.
+     * @param int $outer_bevel The width of the outer bevel.
+     * @param int $composite One of the Imagick::COMPOSITE_* constants.
+     * @return bool <b>TRUE</b> on success.
+     * @throws ImagickException on error.
+     * @since 3.6.0
+     */
+    public function frameImageWithComposite($matte_color, $width, $height, $inner_bevel, $outer_bevel, $composite) {}
+
+    /**
      * (PECL imagick 2.0.0)<br/>
      * Evaluate expression for each pixel in the image
      * @link https://php.net/manual/en/imagick.fximage.php
@@ -3555,10 +4329,10 @@ class Imagick implements Iterator, Countable
      * bitwise operators. Refer to this
      * list of channel constants.
      * </p>
-     * @return Imagick <b>TRUE</b> on success.
+     * @return Imagick The resulting image.
      * @throws ImagickException on error.
      */
-    public function fxImage($expression, $channel = Imagick::CHANNEL_ALL) {}
+    public function fxImage($expression, $channel = Imagick::CHANNEL_DEFAULT) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -3576,7 +4350,7 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function gammaImage($gamma, $channel = Imagick::CHANNEL_ALL) {}
+    public function gammaImage($gamma, $channel = Imagick::CHANNEL_DEFAULT) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -3597,12 +4371,14 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function gaussianBlurImage($radius, $sigma, $channel = Imagick::CHANNEL_ALL) {}
+    public function gaussianBlurImage($radius, $sigma, $channel = Imagick::CHANNEL_DEFAULT) {}
 
     /**
+     * Gets an attribute of the image.
+     * <p>Not available with ImageMagick 7 or newer.</p>
      * @link https://www.php.net/manual/en/imagick.getimageattribute.php
      * @param string $key <p>The key of the attribute to get.</p>
-     * @return string
+     * @return string|false
      */
     #[Deprecated]
     #[Pure]
@@ -3677,6 +4453,7 @@ class Imagick implements Iterator, Countable
     /**
      * (PECL imagick 2.0.0)<br/>
      * Gets the extrema for one or more image channels
+     * <p>Not available with ImageMagick 7 or newer.</p>
      * @link https://php.net/manual/en/imagick.getimagechannelextrema.php
      * @param int $channel <p>
      * Provide any channel constant that is valid for your channel mode. To
@@ -3688,7 +4465,7 @@ class Imagick implements Iterator, Countable
      * @throws ImagickException on error.
      */
     #[ArrayShape(["minima" => "int", "maxima" => "int"])]
-    #[Deprecated]
+    #[Deprecated("Deprecated since imagick 3.3.0")]
     #[Pure]
     public function getImageChannelExtrema($channel) {}
 
@@ -3713,7 +4490,7 @@ class Imagick implements Iterator, Countable
      * (PECL imagick 2.0.0)<br/>
      * Returns statistics for each channel in the image
      * @link https://php.net/manual/en/imagick.getimagechannelstatistics.php
-     * @return array Returns true on success.
+     * @return array<int, array{mean: float, minima: float, maxima: float, standardDeviation: float, scale?: int, depth: int}> Returns true on success.
      * @throws ImagickException on error.
      */
     #[Pure]
@@ -3792,12 +4569,13 @@ class Imagick implements Iterator, Countable
     /**
      * (PECL imagick 2.0.0)<br/>
      * Gets the extrema for the image
+     * <p>Not available with ImageMagick 7 or newer.</p>
      * @link https://php.net/manual/en/imagick.getimageextrema.php
      * @return int[] an associative array with the keys "min" and "max".
      * @throws ImagickException on error.
      */
     #[ArrayShape(["min" => "int", "max" => "int"])]
-    #[Deprecated]
+    #[Deprecated("Deprecated since imagick 3.3.0")]
     #[Pure]
     public function getImageExtrema() {}
 
@@ -3847,7 +4625,7 @@ class Imagick implements Iterator, Countable
      * (PECL imagick 2.0.0)<br/>
      * Gets the image histogram
      * @link https://php.net/manual/en/imagick.getimagehistogram.php
-     * @return array the image histogram as an array of ImagickPixel objects.
+     * @return ImagickPixel[] the image histogram as an array of ImagickPixel objects.
      * @throws ImagickException on error.
      */
     #[Pure]
@@ -3861,7 +4639,7 @@ class Imagick implements Iterator, Countable
      * Trhow an <b>ImagickException</b> on error.
      * @throws ImagickException on error
      */
-    #[Deprecated]
+    #[Deprecated("Deprecated since imagick 3.3.0")]
     #[Pure]
     public function getImageInterlaceScheme() {}
 
@@ -3878,11 +4656,13 @@ class Imagick implements Iterator, Countable
     /**
      * (PECL imagick 2.0.0)<br/>
      * Returns the image matte color
+     * <p>Not available with ImageMagick 7 or newer.</p>
      * @link https://php.net/manual/en/imagick.getimagemattecolor.php
      * @return ImagickPixel ImagickPixel object on success.
      * @throws ImagickException on error.
      */
     #[Pure]
+    #[Deprecated("Deprecated since imagick 3.4.4")]
     public function getImageMatteColor() {}
 
     /**
@@ -3912,6 +4692,18 @@ class Imagick implements Iterator, Countable
      */
     #[Pure]
     public function getImagePixelColor($x, $y) {}
+
+    /**
+     * Sets the color of a pixel of the image.
+     * <p>Requires ImageMagick 7.0.9 or newer.</p>
+     * @param int $x The x coordinate of the pixel.
+     * @param int $y The y coordinate of the pixel.
+     * @param ImagickPixel|string $color The color of the pixel.
+     * @return null The extension declares an ImagickPixel, but it always returns NULL.
+     * @throws ImagickException on error.
+     * @since 3.5.0
+     */
+    public function setImagePixelColor($x, $y, $color) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -4109,16 +4901,27 @@ class Imagick implements Iterator, Countable
     public function implodeImage($radius) {}
 
     /**
+     * Implodes the pixels around the center of the image, choosing how the pixels are interpolated.
+     * <p>Requires ImageMagick 7.0.0 or newer.</p>
+     * @param float $radius The extent of the implosion.
+     * @param int $pixel_interpolate_method One of the Imagick::INTERPOLATE_* constants.
+     * @return bool <b>TRUE</b> on success.
+     * @throws ImagickException on error.
+     * @since 3.6.0
+     */
+    public function implodeImageWithMethod($radius, $pixel_interpolate_method) {}
+
+    /**
      * (PECL imagick 2.0.0)<br/>
      * Adjusts the levels of an image
      * @link https://php.net/manual/en/imagick.levelimage.php
-     * @param float $blackPoint <p>
+     * @param float $black_point <p>
      * The image black point
      * </p>
      * @param float $gamma <p>
      * The gamma value
      * </p>
-     * @param float $whitePoint <p>
+     * @param float $white_point <p>
      * The image white point
      * </p>
      * @param int $channel [optional] <p>
@@ -4130,7 +4933,7 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function levelImage($blackPoint, $gamma, $whitePoint, $channel = Imagick::CHANNEL_ALL) {}
+    public function levelImage($black_point, $gamma, $white_point, $channel = Imagick::CHANNEL_DEFAULT) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -4144,18 +4947,20 @@ class Imagick implements Iterator, Countable
     /**
      * (PECL imagick 2.0.0)<br/>
      * Replaces the colors of an image with the closest color from a reference image.
+     * <p>Not available with ImageMagick 7 or newer.</p>
      * @link https://php.net/manual/en/imagick.mapimage.php
      * @param Imagick $map
      * @param bool $dither
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    #[Deprecated]
+    #[Deprecated("Deprecated since imagick 3.3.0")]
     public function mapImage(Imagick $map, $dither) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Changes the transparency value of a color
+     * <p>Not available with ImageMagick 7 or newer.</p>
      * @link https://php.net/manual/en/imagick.mattefloodfillimage.php
      * @param float $alpha <p>
      * The level of transparency: 1.0 is fully opaque and 0.0 is fully
@@ -4165,7 +4970,7 @@ class Imagick implements Iterator, Countable
      * The fuzz member of image defines how much tolerance is acceptable to
      * consider two colors as the same.
      * </p>
-     * @param mixed $bordercolor <p>
+     * @param ImagickPixel|string $border_color <p>
      * An <b>ImagickPixel</b> object or string representing the border color.
      * </p>
      * @param int $x <p>
@@ -4178,11 +4983,12 @@ class Imagick implements Iterator, Countable
      * @throws ImagickException on error.
      */
     #[Deprecated]
-    public function matteFloodfillImage($alpha, $fuzz, $bordercolor, $x, $y) {}
+    public function matteFloodfillImage($alpha, $fuzz, $border_color, $x, $y) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Applies a digital filter
+     * <p>Not available with ImageMagick 7 or newer.</p>
      * @link https://php.net/manual/en/imagick.medianfilterimage.php
      * @param float $radius <p>
      * The radius of the pixel neighborhood.
@@ -4190,7 +4996,7 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    #[Deprecated]
+    #[Deprecated("Deprecated since imagick 3.3.0")]
     public function medianFilterImage($radius) {}
 
     /**
@@ -4209,17 +5015,18 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function negateImage($gray, $channel = Imagick::CHANNEL_ALL) {}
+    public function negateImage($gray, $channel = Imagick::CHANNEL_DEFAULT) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Change any pixel that matches color
+     * <p>Not available with ImageMagick 7 or newer.</p>
      * @link https://php.net/manual/en/imagick.paintopaqueimage.php
-     * @param mixed $target <p>
+     * @param ImagickPixel|string $target_color <p>
      * Change this target color to the fill color within the image. An
      * ImagickPixel object or a string representing the target color.
      * </p>
-     * @param mixed $fill <p>
+     * @param ImagickPixel|string $fill_color <p>
      * An ImagickPixel object or a string representing the fill color.
      * </p>
      * @param float $fuzz <p>
@@ -4235,14 +5042,15 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    #[Deprecated]
-    public function paintOpaqueImage($target, $fill, $fuzz, $channel = Imagick::CHANNEL_ALL) {}
+    #[Deprecated("Deprecated since imagick 3.3.0")]
+    public function paintOpaqueImage($target_color, $fill_color, $fuzz, $channel = Imagick::CHANNEL_DEFAULT) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Changes any pixel that matches color with the color defined by fill
+     * <p>Not available with ImageMagick 7 or newer.</p>
      * @link https://php.net/manual/en/imagick.painttransparentimage.php
-     * @param mixed $target <p>
+     * @param ImagickPixel|string $target_color <p>
      * Change this target color to specified opacity value within the image.
      * </p>
      * @param float $alpha <p>
@@ -4256,8 +5064,8 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    #[Deprecated]
-    public function paintTransparentImage($target, $alpha, $fuzz) {}
+    #[Deprecated("Deprecated since imagick 3.3.0")]
+    public function paintTransparentImage($target_color, $alpha, $fuzz) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -4266,7 +5074,7 @@ class Imagick implements Iterator, Countable
      * @param int $preview <p>
      * Preview type. See Preview type constants
      * </p>
-     * @return bool <b>TRUE</b> on success.
+     * @return Imagick The resulting image.
      * @throws ImagickException on error.
      */
     public function previewImages($preview) {}
@@ -4276,7 +5084,7 @@ class Imagick implements Iterator, Countable
      * Adds or removes a profile from an image
      * @link https://php.net/manual/en/imagick.profileimage.php
      * @param string $name The profile name.
-     * @param string $profile The profile data. If null, the specified profile will be deleted.
+     * @param string|null $profile The profile data. If null, the specified profile will be deleted.
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
@@ -4286,39 +5094,40 @@ class Imagick implements Iterator, Countable
      * (PECL imagick 2.0.0)<br/>
      * Analyzes the colors within a reference image
      * @link https://php.net/manual/en/imagick.quantizeimage.php
-     * @param int $numberColors
+     * @param int $number_colors
      * @param int $colorspace
-     * @param int $treedepth
+     * @param int $tree_depth
      * @param bool $dither
-     * @param bool $measureError
+     * @param bool $measure_error
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function quantizeImage($numberColors, $colorspace, $treedepth, $dither, $measureError) {}
+    public function quantizeImage($number_colors, $colorspace, $tree_depth, $dither, $measure_error) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Analyzes the colors within a sequence of images
      * @link https://php.net/manual/en/imagick.quantizeimages.php
-     * @param int $numberColors
+     * @param int $number_colors
      * @param int $colorspace
-     * @param int $treedepth
+     * @param int $tree_depth
      * @param bool $dither
-     * @param bool $measureError
+     * @param bool $measure_error
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function quantizeImages($numberColors, $colorspace, $treedepth, $dither, $measureError) {}
+    public function quantizeImages($number_colors, $colorspace, $tree_depth, $dither, $measure_error) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Smooths the contours of an image
+     * <p>Not available with ImageMagick 7 or newer.</p>
      * @link https://php.net/manual/en/imagick.reducenoiseimage.php
      * @param float $radius
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    #[Deprecated]
+    #[Deprecated("Deprecated since imagick 3.3.0")]
     public function reduceNoiseImage($radius) {}
 
     /**
@@ -4356,10 +5165,12 @@ class Imagick implements Iterator, Countable
     /**
      * (PECL imagick 2.0.0)<br/>
      * Sets the image bias for any method that convolves an image
+     * <p>Not available with ImageMagick 7 or newer.</p>
      * @link https://php.net/manual/en/imagick.setimagebias.php
      * @param float $bias
      * @return bool <b>TRUE</b> on success.
      */
+    #[Deprecated("Deprecated since imagick 3.4.4")]
     public function setImageBias($bias) {}
 
     /**
@@ -4368,22 +5179,23 @@ class Imagick implements Iterator, Countable
      * @link https://php.net/manual/en/imagick.setimageblueprimary.php
      * @param float $x
      * @param float $y
+     * @param float $z The z coordinate: it is required with ImageMagick 7 or newer, and it is not accepted with ImageMagick 6.
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function setImageBluePrimary($x, $y) {}
+    public function setImageBluePrimary($x, $y, $z) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Sets the image border color
      * @link https://php.net/manual/en/imagick.setimagebordercolor.php
-     * @param mixed $border <p>
+     * @param ImagickPixel|string $border_color <p>
      * The border color
      * </p>
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function setImageBorderColor($border) {}
+    public function setImageBorderColor($border_color) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -4401,11 +5213,11 @@ class Imagick implements Iterator, Countable
      * Sets the color of the specified colormap index
      * @link https://php.net/manual/en/imagick.setimagecolormapcolor.php
      * @param int $index
-     * @param ImagickPixel $color
+     * @param ImagickPixel|string $color
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function setImageColormapColor($index, ImagickPixel $color) {}
+    public function setImageColormapColor($index, $color) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -4446,20 +5258,21 @@ class Imagick implements Iterator, Countable
      * @link https://php.net/manual/en/imagick.setimagegreenprimary.php
      * @param float $x
      * @param float $y
+     * @param float $z The z coordinate: it is required with ImageMagick 7 or newer, and it is not accepted with ImageMagick 6.
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function setImageGreenPrimary($x, $y) {}
+    public function setImageGreenPrimary($x, $y, $z) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Sets the image compression
      * @link https://php.net/manual/en/imagick.setimageinterlacescheme.php
-     * @param int $interlace_scheme
+     * @param int $interlace
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function setImageInterlaceScheme($interlace_scheme) {}
+    public function setImageInterlaceScheme($interlace) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -4478,10 +5291,11 @@ class Imagick implements Iterator, Countable
      * @link https://php.net/manual/en/imagick.setimageredprimary.php
      * @param float $x
      * @param float $y
+     * @param float $z The z coordinate: it is required with ImageMagick 7 or newer, and it is not accepted with ImageMagick 6.
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function setImageRedPrimary($x, $y) {}
+    public function setImageRedPrimary($x, $y, $z) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -4509,10 +5323,11 @@ class Imagick implements Iterator, Countable
      * @link https://php.net/manual/en/imagick.setimagewhitepoint.php
      * @param float $x
      * @param float $y
+     * @param float $z The z coordinate: it is required with ImageMagick 7 or newer, and it is not accepted with ImageMagick 6.
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function setImageWhitePoint($x, $y) {}
+    public function setImageWhitePoint($x, $y, $z) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -4527,40 +5342,40 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function sigmoidalContrastImage($sharpen, $alpha, $beta, $channel = Imagick::CHANNEL_ALL) {}
+    public function sigmoidalContrastImage($sharpen, $alpha, $beta, $channel = Imagick::CHANNEL_DEFAULT) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Composites two images
      * @link https://php.net/manual/en/imagick.stereoimage.php
-     * @param Imagick $offset_wand
-     * @return bool <b>TRUE</b> on success.
+     * @param Imagick $offset_image
+     * @return Imagick The resulting image.
      * @throws ImagickException on error.
      */
-    public function stereoImage(Imagick $offset_wand) {}
+    public function stereoImage(Imagick $offset_image) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Repeatedly tiles the texture image
      * @link https://php.net/manual/en/imagick.textureimage.php
-     * @param Imagick $texture_wand Imagick object to use as texture image
+     * @param Imagick $texture Imagick object to use as texture image
      * @return Imagick a new Imagick object that has the repeated texture applied.
      * @throws ImagickException on error.
      */
-    public function textureImage(Imagick $texture_wand) {}
+    public function textureImage(Imagick $texture) {}
 
     /**
      * pplies a color vector to each pixel in the image. The 'opacity' color is a per channel strength factor for how strongly the color should be applied.
      * If legacy is true, the behaviour of this function is incorrect, but consistent with how it behaved before Imagick version 3.4.0
      * @link https://php.net/manual/en/imagick.tintimage.php
-     * @param mixed $tint
-     * @param mixed $opacity
+     * @param ImagickPixel|string $tint_color
+     * @param ImagickPixel|string $opacity_color
      * @param bool $legacy [optional]
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException Throws ImagickException on error
      * @since 2.0.0
      */
-    public function tintImage($tint, $opacity, $legacy = false) {}
+    public function tintImage($tint_color, $opacity_color, $legacy = false) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -4574,7 +5389,7 @@ class Imagick implements Iterator, Countable
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function unsharpMaskImage($radius, $sigma, $amount, $threshold, $channel = Imagick::CHANNEL_ALL) {}
+    public function unsharpMaskImage($radius, $sigma, $amount, $threshold, $channel = Imagick::CHANNEL_DEFAULT) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -4590,46 +5405,46 @@ class Imagick implements Iterator, Countable
      * (PECL imagick 2.0.0)<br/>
      * Adds new image to Imagick object image list
      * @link https://php.net/manual/en/imagick.addimage.php
-     * @param Imagick $source <p>
+     * @param Imagick $image <p>
      * The source Imagick object
      * </p>
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function addImage(Imagick $source) {}
+    public function addImage(Imagick $image) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Replaces image in the object
      * @link https://php.net/manual/en/imagick.setimage.php
-     * @param Imagick $replace <p>
+     * @param Imagick $image <p>
      * The replace Imagick object
      * </p>
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function setImage(Imagick $replace) {}
+    public function setImage(Imagick $image) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Creates a new image
      * @link https://php.net/manual/en/imagick.newimage.php
-     * @param int $cols <p>
+     * @param int $columns <p>
      * Columns in the new image
      * </p>
      * @param int $rows <p>
      * Rows in the new image
      * </p>
-     * @param mixed $background <p>
+     * @param ImagickPixel|string $background_color <p>
      * The background color used for this image
      * </p>
-     * @param string $format [optional] <p>
+     * @param string|null $format [optional] <p>
      * Image format. This parameter was added in Imagick version 2.0.1.
      * </p>
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function newImage($cols, $rows, $background, $format = null) {}
+    public function newImage($columns, $rows, $background_color, $format = null) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -4641,13 +5456,13 @@ class Imagick implements Iterator, Countable
      * @param int $rows <p>
      * rows in the new image
      * </p>
-     * @param string $pseudoString <p>
+     * @param string $pseudo_format <p>
      * string containing pseudo image definition.
      * </p>
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function newPseudoImage($columns, $rows, $pseudoString) {}
+    public function newPseudoImage($columns, $rows, $pseudo_format) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -4750,7 +5565,7 @@ class Imagick implements Iterator, Countable
      * (PECL imagick 2.0.0)<br/>
      * Gets the quantum depth
      * @link https://php.net/manual/en/imagick.getquantumdepth.php
-     * @return array the Imagick quantum depth as a string.
+     * @return array{quantumDepthLong: int, quantumDepthString: string} the Imagick quantum depth as a string.
      */
     // quantumDepthLong:int, quantumDepthString:string
     #[ArrayShape(["quantumDepthLong" => "int", "quantumDepthString" => "string"])]
@@ -4760,7 +5575,7 @@ class Imagick implements Iterator, Countable
      * (PECL imagick 2.0.0)<br/>
      * Returns the Imagick quantum range
      * @link https://php.net/manual/en/imagick.getquantumrange.php
-     * @return array the Imagick quantum range as a string.
+     * @return array{quantumRangeLong: int, quantumRangeString: string} the Imagick quantum range as a string.
      */
     #[ArrayShape(["quantumRangeLong" => "int", "quantumRangeString" => "string"])]
     public static function getQuantumRange() {}
@@ -4791,7 +5606,7 @@ class Imagick implements Iterator, Countable
      * @param int $type <p>
      * Refer to the list of resourcetype constants.
      * </p>
-     * @return int the specified resource limit in megabytes.
+     * @return float the specified resource limit in megabytes.
      */
     public static function getResourceLimit($type) {}
 
@@ -4799,7 +5614,7 @@ class Imagick implements Iterator, Countable
      * (PECL imagick 2.0.0)<br/>
      * Gets the horizontal and vertical sampling factor
      * @link https://php.net/manual/en/imagick.getsamplingfactors.php
-     * @return array an associative array with the horizontal and vertical sampling
+     * @return float[] an associative array with the horizontal and vertical sampling
      * factors of the image.
      */
     #[Pure]
@@ -4821,7 +5636,7 @@ class Imagick implements Iterator, Countable
      * (PECL imagick 2.0.0)<br/>
      * Returns the ImageMagick API version
      * @link https://php.net/manual/en/imagick.getversion.php
-     * @return array the ImageMagick API version as a string and as a number.
+     * @return array{versionNumber: int, versionString: string} the ImageMagick API version as a string and as a number.
      */
     #[ArrayShape(["versionNumber" => "int", "versionString" => "string"])]
     public static function getVersion() {}
@@ -4830,11 +5645,11 @@ class Imagick implements Iterator, Countable
      * (PECL imagick 2.0.0)<br/>
      * Sets the object's default background color
      * @link https://php.net/manual/en/imagick.setbackgroundcolor.php
-     * @param mixed $background
+     * @param ImagickPixel|string $background_color
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function setBackgroundColor($background) {}
+    public function setBackgroundColor($background_color) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -4880,11 +5695,11 @@ class Imagick implements Iterator, Countable
      * (PECL imagick 2.0.0)<br/>
      * Sets the image compression
      * @link https://php.net/manual/en/imagick.setinterlacescheme.php
-     * @param int $interlace_scheme
+     * @param int $interlace
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function setInterlaceScheme($interlace_scheme) {}
+    public function setInterlaceScheme($interlace) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -4965,16 +5780,29 @@ class Imagick implements Iterator, Countable
      * (PECL imagick 2.0.0)<br/>
      * Sets the image type attribute
      * @link https://php.net/manual/en/imagick.settype.php
-     * @param int $image_type
+     * @param int $imgtype
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function setType($image_type) {}
+    public function setType($imgtype) {}
 
+    /**
+     * Gets the index of the current image (alias of Imagick::getIteratorIndex()).
+     * <p>Requires ImageMagick 6.2.9 or newer.</p>
+     * @return int
+     */
     public function key() {}
 
+    /**
+     * Moves to the next image.
+     * @return void
+     */
     public function next() {}
 
+    /**
+     * Moves to the first image.
+     * @return void
+     */
     public function rewind() {}
 
     /**
@@ -4996,57 +5824,62 @@ class Imagick implements Iterator, Countable
 
     /**
      * Change the brightness and/or contrast of an image. It converts the brightness and contrast parameters into slope and intercept and calls a polynomical function to apply to the image.
+     * <p>Requires ImageMagick 6.5.9 or newer.</p>
      * @link https://php.net/manual/en/imagick.brightnesscontrastimage.php
      * @param float $brightness
      * @param float $contrast
-     * @param int $CHANNEL [optional]
-     * @return void Returns true on success.
+     * @param int $channel [optional]
+     * @return bool Returns true on success.
      * @throws ImagickException on error.
      * @since 3.3.0
      */
-    public function brightnessContrastImage($brightness, $contrast, $CHANNEL = Imagick::CHANNEL_DEFAULT) {}
+    public function brightnessContrastImage($brightness, $contrast, $channel = Imagick::CHANNEL_DEFAULT) {}
 
     /**
      * Applies a user supplied kernel to the image according to the given morphology method.
+     * <p>Requires ImageMagick 6.8.0 or newer.</p>
      * @link https://php.net/manual/en/imagick.morphology.php
-     * @param int $morphologyMethod Which morphology method to use one of the \Imagick::MORPHOLOGY_* constants.
+     * @param int $morphology Which morphology method to use one of the \Imagick::MORPHOLOGY_* constants.
      * @param int $iterations The number of iteration to apply the morphology function. A value of -1 means loop until no change found. How this is applied may depend on the morphology method. Typically this is a value of 1.
-     * @param ImagickKernel $ImagickKernel
-     * @param int $CHANNEL [optional]
-     * @return void Returns true on success.
+     * @param ImagickKernel $kernel
+     * @param int $channel [optional]
+     * @return bool Returns true on success.
      * @throws ImagickException on error.
      * @throws ImagickKernelException on error.
      * @since 3.3.0
      */
-    public function morphology($morphologyMethod, $iterations, ImagickKernel $ImagickKernel, $CHANNEL = Imagick::CHANNEL_DEFAULT) {}
+    public function morphology($morphology, $iterations, ImagickKernel $kernel, $channel = Imagick::CHANNEL_DEFAULT) {}
 
     /**
      * Applies a custom convolution kernel to the image.
+     * <p>Requires ImageMagick 6.8.0 or newer, and is not available with ImageMagick 7 or newer.</p>
      * @link https://php.net/manual/en/imagick.filter.php
-     * @param ImagickKernel $ImagickKernel An instance of ImagickKernel that represents either a single kernel or a linked series of kernels.
-     * @param int $CHANNEL [optional] Provide any channel constant that is valid for your channel mode. To apply to more than one channel, combine channel constants using bitwise operators. Defaults to Imagick::CHANNEL_DEFAULT. Refer to this list of channel constants
-     * @return void Returns true on success.
+     * @param ImagickKernel $kernel An instance of ImagickKernel that represents either a single kernel or a linked series of kernels.
+     * @param int $channel [optional] Provide any channel constant that is valid for your channel mode. To apply to more than one channel, combine channel constants using bitwise operators. Defaults to Imagick::CHANNEL_DEFAULT. Refer to this list of channel constants
+     * @return bool Returns true on success.
      * @throws ImagickException on error.
      * @since 3.3.0
      */
-    public function filter(ImagickKernel $ImagickKernel, $CHANNEL = Imagick::CHANNEL_DEFAULT) {}
+    #[Deprecated("Deprecated since imagick 3.4.4")]
+    public function filter(ImagickKernel $kernel, $channel = Imagick::CHANNEL_UNDEFINED) {}
 
     /**
      * Apply color transformation to an image. The method permits saturation changes, hue rotation, luminance to alpha, and various other effects. Although variable-sized transformation matrices can be used, typically one uses a 5x5 matrix for an RGBA image and a 6x6 for CMYKA (or RGBA with offsets).
      * The matrix is similar to those used by Adobe Flash except offsets are in column 6 rather than 5 (in support of CMYKA images) and offsets are normalized (divide Flash offset by 255)
+     * <p>Requires ImageMagick 6.6.2 or newer.</p>
      * @link https://php.net/manual/en/imagick.colormatriximage.php
      * @param array $color_matrix
-     * @return void Returns true on success.
+     * @return bool Returns true on success.
      * @throws ImagickException on error.
      * @since 3.3.0
      */
-    public function colorMatrixImage($color_matrix = Imagick::CHANNEL_DEFAULT) {}
+    public function colorMatrixImage(array $color_matrix) {}
 
     /**
      * Deletes an image property.
      * @link https://php.net/manual/en/imagick.deleteimageproperty.php
      * @param string $name The name of the property to delete.
-     * @return void Returns true on success.
+     * @return bool Returns true on success.
      * @throws ImagickException on error.
      * @since 3.3.0
      */
@@ -5054,13 +5887,14 @@ class Imagick implements Iterator, Countable
 
     /**
      * Implements the discrete Fourier transform (DFT) of the image either as a magnitude / phase or real / imaginary image pair.
+     * <p>Requires ImageMagick 6.5.5 or newer.</p>
      * @link https://php.net/manual/en/imagick.forwardfouriertransformimage.php
      * @param bool $magnitude If true, return as magnitude / phase pair otherwise a real / imaginary image pair.
-     * @return void
+     * @return bool
      * @throws ImagickException on error.
      * @since 3.3.0
      */
-    public function forwardFourierTransformimage($magnitude) {}
+    public function forwardFourierTransformImage($magnitude) {}
 
     /**
      * Gets the current image's compression type.
@@ -5093,42 +5927,44 @@ class Imagick implements Iterator, Countable
      * Replaces any embedded formatting characters with the appropriate image property and returns the interpreted text. See https://www.imagemagick.org/script/escape.php for escape sequences.
      * @link https://php.net/manual/en/imagick.identifyformat.php
      * @see https://www.imagemagick.org/script/escape.php
-     * @param string $embedText A string containing formatting sequences e.g. "Trim box: %@ number of unique colors: %k".
-     * @return bool Returns format or false on failure.
+     * @param string $format A string containing formatting sequences e.g. "Trim box: %@ number of unique colors: %k".
+     * @return string|false Returns format or false on failure.
      * @throws ImagickException on error.
      * @since 3.3.0
      */
-    public function identifyFormat($embedText) {}
+    public function identifyFormat($format) {}
 
     /**
      * Implements the inverse discrete Fourier transform (DFT) of the image either as a magnitude / phase or real / imaginary image pair.
+     * <p>Requires ImageMagick 6.5.8 or newer.</p>
      * @link https://php.net/manual/en/imagick.inversefouriertransformimage.php
      * @param Imagick $complement The second image to combine with this one to form either the magnitude / phase or real / imaginary image pair.
      * @param bool $magnitude If true, combine as magnitude / phase pair otherwise a real / imaginary image pair.
-     * @return void
+     * @return bool
      * @throws ImagickException on error.
      * @since 3.3.0
      */
-    public function inverseFourierTransformImage($complement, $magnitude) {}
+    public function inverseFourierTransformImage(Imagick $complement, $magnitude) {}
 
     /**
      * List all the registry settings. Returns an array of all the key/value pairs in the registry
      * @link https://php.net/manual/en/imagick.listregistry.php
-     * @return array An array containing the key/values from the registry.
+     * @return array<string, string> An array containing the key/values from the registry.
      * @since 3.3.0
      */
     public static function listRegistry() {}
 
     /**
      * Rotational blurs an image.
+     * <p>Requires ImageMagick 6.8.9 or newer.</p>
      * @link https://php.net/manual/en/imagick.rotationalblurimage.php
      * @param float $angle The angle to apply the blur over.
-     * @param int $CHANNEL
-     * @return void Returns true on success.
+     * @param int $channel
+     * @return bool Returns true on success.
      * @throws ImagickException on error.
      * @since 3.3.0
      */
-    public function rotationalBlurImage($angle, $CHANNEL = Imagick::CHANNEL_DEFAULT) {}
+    public function rotationalBlurImage($angle, $channel = Imagick::CHANNEL_DEFAULT) {}
 
     /**
      * Selectively blur an image within a contrast threshold. It is similar to the unsharpen mask that sharpens everything with contrast above a certain threshold.
@@ -5136,62 +5972,93 @@ class Imagick implements Iterator, Countable
      * @param float $radius
      * @param float $sigma
      * @param float $threshold
-     * @param int $CHANNEL Provide any channel constant that is valid for your channel mode. To apply to more than one channel, combine channel constants using bitwise operators. Defaults to Imagick::CHANNEL_DEFAULT. Refer to this list of channel constants
-     * @return void Returns true on success.
+     * @param int $channel Provide any channel constant that is valid for your channel mode. To apply to more than one channel, combine channel constants using bitwise operators. Defaults to Imagick::CHANNEL_DEFAULT. Refer to this list of channel constants
+     * @return bool Returns true on success.
      * @throws ImagickException on error.
      * @since 3.3.0
      */
-    public function selectiveBlurImage($radius, $sigma, $threshold, $CHANNEL = Imagick::CHANNEL_DEFAULT) {}
+    public function selectiveBlurImage($radius, $sigma, $threshold, $channel = Imagick::CHANNEL_DEFAULT) {}
 
     /**
      * Set whether antialiasing should be used for operations. On by default.
      * @param bool $antialias
-     * @return int
+     * @return void
      * @throws ImagickException on error.
      * @since 3.3.0
      */
-    public function setAntiAlias($antialias) {}
+    public function setAntialias($antialias) {}
 
     /**
+     * Tells whether antialiasing is enabled.
+     * @return bool <b>TRUE</b> if antialiasing is enabled, <b>FALSE</b> otherwise.
+     * @since 3.3.0
+     */
+    public function getAntialias() {}
+
+    /**
+     * Applies to the image the color corrections of an ASC Color Decision List.
+     * <p>Requires ImageMagick 6.7.7 or newer.</p>
+     * @param string $color_correction_collection The color correction collection, in XML.
+     * @return bool <b>TRUE</b> on success.
+     * @throws ImagickException on error.
+     * @since 3.4.0
+     */
+    public function colorDecisionListImage($color_correction_collection) {}
+
+    /**
+     * Makes transparent the pixels that do not change from a frame of an animation to the next one, so that the animation can be compressed better.
+     * <p>Requires ImageMagick 6.8.7 or newer.</p>
+     * @return void
+     * @throws ImagickException on error.
+     * @since 3.4.4
+     */
+    public function optimizeImageTransparency() {}
+
+    /**
+     * Sets the bias of the image for the convolve operations, as a quantum.
+     * <p>Not available with ImageMagick 7 or newer.</p>
      * @link https://php.net/manual/en/imagick.setimagebiasquantum.php
      * @param string $bias
      * @return void
      * @since 3.3.0
      */
+    #[Deprecated("Deprecated since imagick 3.4.4")]
     public function setImageBiasQuantum($bias) {}
 
     /**
      * Set a callback that will be called during the processing of the Imagick image.
+     * <p>Requires ImageMagick 6.5.4 or newer.</p>
      * @link https://php.net/manual/en/imagick.setprogressmonitor.php
      * @param callable $callback The progress function to call. It should return true if image processing should continue, or false if it should be cancelled.
      * The offset parameter indicates the progress and the span parameter indicates the total amount of work needed to be done.
      * <pre> bool callback ( mixed $offset , mixed $span ) </pre>
      * <b>Caution</b>
      * The values passed to the callback function are not consistent. In particular the span parameter can increase during image processing. Because of this calculating the percentage complete of an image operation is not trivial.
-     * @return void Returns true on success.
+     * @return bool Returns true on success.
      * @throws ImagickException on error.
      * @since 3.3.0
      */
-    public function setProgressMonitor($callback) {}
+    public function setProgressMonitor(callable $callback) {}
 
     /**
      * Sets the ImageMagick registry entry named key to value. This is most useful for setting "temporary-path" which controls where ImageMagick creates temporary images e.g. while processing PDFs.
      * @link https://php.net/manual/en/imagick.setregistry.php
      * @param string $key
      * @param string $value
-     * @return void Returns true on success.
+     * @return bool Returns true on success.
      * @since 3.3.0
      */
     public static function setRegistry($key, $value) {}
 
     /**
      * Replace each pixel with corresponding statistic from the neighborhood of the specified width and height.
+     * <p>Requires ImageMagick 6.8.3 or newer.</p>
      * @link https://php.net/manual/en/imagick.statisticimage.php
      * @param int $type
      * @param int $width
      * @param int $height
      * @param int $channel [optional]
-     * @return void Returns true on success.
+     * @return bool Returns true on success.
      * @throws ImagickException on error.
      * @since 3.3.0
      */
@@ -5204,60 +6071,67 @@ class Imagick implements Iterator, Countable
      * be set to the 'score' of the similarity between the subimage and the matching position in the larger image,
      * bestMatch will contain an associative array with elements x, y, width, height that describe the matching region.
      *
+     * <p>Requires ImageMagick 6.5.2 or newer.</p>
      * @link https://php.net/manual/en/imagick.subimagematch.php
-     * @param Imagick $imagick
-     * @param array &$bestMatch [optional]
+     * @param Imagick $image
+     * @param array &$offset [optional]
      * @param float &$similarity [optional] A new image that displays the amount of similarity at each pixel.
-     * @param float $similarity_threshold [optional] Only used if compiled with ImageMagick (library) > 7
+     * @param float $threshold [optional] Only used if compiled with ImageMagick (library) > 7
      * @param int $metric [optional] Only used if compiled with ImageMagick (library) > 7
      * @return Imagick
      * @throws ImagickException on error.
      * @since 3.3.0
      */
-    public function subImageMatch(Imagick $imagick, array &$bestMatch, &$similarity, $similarity_threshold, $metric) {}
+    public function subimageMatch(Imagick $image, &$offset = null, &$similarity = null, $threshold = 0.0, $metric = 0) {}
 
     /**
      * Is an alias of Imagick::subImageMatch
      *
-     * @param Imagick $imagick
-     * @param array &$bestMatch [optional]
+     * <p>Requires ImageMagick 6.5.2 or newer.</p>
+     * @param Imagick $image
+     * @param array &$offset [optional]
      * @param float &$similarity [optional] A new image that displays the amount of similarity at each pixel.
-     * @param float $similarity_threshold [optional]
+     * @param float $threshold [optional]
      * @param int $metric [optional]
      * @return Imagick
      * @throws ImagickException on error.
      * @see Imagick::subImageMatch() This function is an alias of subImageMatch()
      * @since 3.4.0
      */
-    public function similarityImage(Imagick $imagick, array &$bestMatch, &$similarity, $similarity_threshold, $metric) {}
+    public function similarityImage(Imagick $image, &$offset = null, &$similarity = null, $threshold = 0.0, $metric = 0) {}
 
     /**
      * Returns any ImageMagick  configure options that match the specified pattern (e.g. "*" for all). Options include NAME, VERSION, LIB_VERSION, etc.
+     * @param string $pattern [optional] The pattern that the names of the options must match.
      * @return array<string, string>
      * @since 3.4.0
      */
     #[Pure]
-    public static function getConfigureOptions() {}
+    public static function getConfigureOptions($pattern = '*') {}
 
     /**
      * GetFeatures() returns the ImageMagick features that have been compiled into the runtime.
+     * <p>Requires ImageMagick 6.6.1 or newer.</p>
      * @return string
      * @since 3.4.0
      */
     #[Pure]
-    public function getFeatures() {}
+    public static function getFeatures() {}
 
     /**
-     * @return int
+     * Tells whether ImageMagick is built with HDRI (high dynamic range imaging).
+     * @return bool
      * @since 3.4.0
      */
     #[Pure]
-    public function getHDRIEnabled() {}
+    public static function getHdriEnabled() {}
 
     /**
      * Sets the image channel mask. Returns the previous set channel mask.
      * Only works with Imagick >= 7
+     * <p>Requires ImageMagick 7.0.0 or newer.</p>
      * @param int $channel
+     * @return int
      * @throws ImagickException on error.
      * @since 3.4.0
      */
@@ -5265,18 +6139,20 @@ class Imagick implements Iterator, Countable
 
     /**
      * Merge multiple images of the same size together with the selected operator. https://www.imagemagick.org/Usage/layers/#evaluate-sequence
-     * @param int $EVALUATE_CONSTANT
-     * @return bool
+     * <p>Requires ImageMagick 6.8.7 or newer.</p>
+     * @param int $evaluate
+     * @return Imagick
      * @see https://www.imagemagick.org/Usage/layers/#evaluate-sequence
      * @throws ImagickException on error.
      * @since 3.4.0
      */
-    public function evaluateImages($EVALUATE_CONSTANT) {}
+    public function evaluateImages($evaluate) {}
 
     /**
      * Extracts the 'mean' from the image and adjust the image to try make set its gamma appropriately.
-     * @param int $channel [optional] Default value Imagick::CHANNEL_ALL
-     * @return bool
+     * <p>Requires ImageMagick 6.6.0 or newer.</p>
+     * @param int|null $channel [optional] Default value Imagick::CHANNEL_ALL
+     * @return void
      * @throws ImagickException on error.
      * @since 3.4.1
      */
@@ -5284,27 +6160,38 @@ class Imagick implements Iterator, Countable
 
     /**
      * Adjusts an image so that its orientation is suitable $ for viewing (i.e. top-left orientation).
-     * @return bool
+     * <p>Requires ImageMagick 6.9.2 or newer.</p>
+     * @return void
      * @throws ImagickException on error.
      * @since 3.4.1
      */
     public function autoOrient() {}
 
     /**
+     * Adjusts the image so that its orientation becomes the normal one (alias of Imagick::autoOrient()).
+     * <p>Requires ImageMagick 6.9.2 or newer.</p>
+     * @return void
+     * @since 3.5.0
+     */
+    public function autoOrientate() {}
+
+    /**
      * Composite one image onto another using the specified gravity.
      *
-     * @param Imagick $imagick
-     * @param int $COMPOSITE_CONSTANT
-     * @param int $GRAVITY_CONSTANT
+     * <p>Requires ImageMagick 6.9.2 or newer.</p>
+     * @param Imagick $image
+     * @param int $composite_constant
+     * @param int $gravity
      * @return bool
      * @throws ImagickException on error.
      * @since 3.4.1
      */
-    public function compositeImageGravity(Imagick $imagick, $COMPOSITE_CONSTANT, $GRAVITY_CONSTANT) {}
+    public function compositeImageGravity(Imagick $image, $composite_constant, $gravity) {}
 
     /**
      * Attempts to increase the appearance of large-scale light-dark transitions.
      *
+     * <p>Requires ImageMagick 6.9.3 or newer.</p>
      * @param float $radius
      * @param float $strength
      * @return bool
@@ -5315,6 +6202,7 @@ class Imagick implements Iterator, Countable
 
     /**
      * Identifies the potential image type, returns one of the Imagick::IMGTYPE_* constants
+     * <p>Requires ImageMagick 7.0.0 or newer.</p>
      * @return int
      * @throws ImagickException on error.
      * @since 3.4.3
@@ -5322,8 +6210,372 @@ class Imagick implements Iterator, Countable
     public function identifyImageType() {}
 
     /**
+     * Gets a mask of the image.
+     * <p>Requires ImageMagick 7.0.10 or newer.</p>
+     * @param int $pixelmask One of the Imagick::PIXELMASK_* constants.
+     * @return Imagick|null The mask, or <b>NULL</b> if the image does not have it.
+     * @throws ImagickException on error.
+     * @since 3.5.0
+     */
+    public function getImageMask($pixelmask) {}
+
+    /**
+     * Sets a mask of the image.
+     * <p>Requires ImageMagick 7.0.10 or newer.</p>
+     * @param Imagick $clip_mask The image to be used as the mask.
+     * @param int $pixelmask One of the Imagick::PIXELMASK_* constants.
+     * @return void
+     * @throws ImagickException on error.
+     * @since 3.5.0
+     */
+    public function setImageMask(Imagick $clip_mask, $pixelmask) {}
+
+    /**
+     * Detects the edges in the image, using the Canny algorithm.
+     * <p>Requires ImageMagick 7.0.9 or newer.</p>
+     * @param float $radius The radius of the Gaussian smoothing filter.
+     * @param float $sigma The standard deviation of the Gaussian smoothing filter.
+     * @param float $lower_percent The lower threshold, from 0 to 1.
+     * @param float $upper_percent The upper threshold, from 0 to 1.
+     * @return bool <b>TRUE</b> on success.
+     * @throws ImagickException on error.
+     * @since 3.6.0
+     */
+    public function cannyEdgeImage($radius, $sigma, $lower_percent, $upper_percent) {}
+
+    /**
+     * Sets the seed of the pseudo-random number generator of ImageMagick.
+     * <p>Requires ImageMagick 7.0.9 or newer.</p>
+     * @param int $seed The seed.
+     * @return void
+     * @since 3.6.0
+     */
+    public static function setSeed($seed) {}
+
+    /**
+     * Removes the noise from the image, using a wavelet transform.
+     * <p>Requires ImageMagick 7.0.9 or newer.</p>
+     * @param float $threshold The threshold of the noise.
+     * @param float $softness How much the noise below the threshold is attenuated instead of removed, from 0 to 1.
+     * @return bool <b>TRUE</b> on success.
+     * @throws ImagickException on error.
+     * @since 3.6.0
+     */
+    public function waveletDenoiseImage($threshold, $softness) {}
+
+    /**
+     * Groups the pixels of the image in clusters of similar colors, using the mean shift algorithm.
+     * <p>Requires ImageMagick 7.0.9 or newer.</p>
+     * @param int $width The width of the neighborhood.
+     * @param int $height The height of the neighborhood.
+     * @param float $color_distance The maximum distance between the colors of a cluster.
+     * @return bool <b>TRUE</b> on success.
+     * @throws ImagickException on error.
+     * @since 3.6.0
+     */
+    public function meanShiftImage($width, $height, $color_distance) {}
+
+    /**
+     * Reduces the colors of the image, using the k-means clustering algorithm.
+     * <p>Requires ImageMagick 7.1.0 or newer.</p>
+     * @param int $number_colors The number of colors to keep.
+     * @param int $max_iterations The maximum number of iterations.
+     * @param float $tolerance The tolerance that stops the iterations.
+     * @return bool <b>TRUE</b> on success.
+     * @throws ImagickException on error.
+     * @since 3.6.0
+     */
+    public function kmeansImage($number_colors, $max_iterations, $tolerance) {}
+
+    /**
+     * Applies both a soft and a hard threshold to the image.
+     * <p>Requires ImageMagick 7.0.9 or newer.</p>
+     * @param float $low_black The pixels below this value become black.
+     * @param float $low_white The pixels from this value become white.
+     * @param float $high_white The pixels up to this value stay white.
+     * @param float $high_black The pixels above this value become black.
+     * @return bool <b>TRUE</b> on success.
+     * @throws ImagickException on error.
+     * @since 3.6.0
+     */
+    public function rangeThresholdImage($low_black, $low_white, $high_white, $high_black) {}
+
+    /**
+     * Chooses a threshold automatically and applies it to the image.
+     * <p>Requires ImageMagick 7.0.9 or newer.</p>
+     * @param int $auto_threshold_method One of the Imagick::AUTO_THRESHOLD_* constants.
+     * @return bool <b>TRUE</b> on success.
+     * @throws ImagickException on error.
+     * @since 3.6.0
+     */
+    public function autoThresholdImage($auto_threshold_method) {}
+
+    /**
+     * Blurs the image preserving its edges (bilateral filter).
+     * <p>Requires ImageMagick 7.1.0 or newer.</p>
+     * @param float $radius The radius of the neighborhood.
+     * @param float $sigma The standard deviation of the Gaussian blur.
+     * @param float $intensity_sigma How much the difference of intensity between two pixels reduces the blur.
+     * @param float $spatial_sigma How much the distance between two pixels reduces the blur.
+     * @return bool <b>TRUE</b> on success.
+     * @throws ImagickException on error.
+     * @since 3.6.0
+     */
+    public function bilateralBlurImage($radius, $sigma, $intensity_sigma, $spatial_sigma) {}
+
+    /**
+     * Enhances the local contrast of the image (contrast limited adaptive histogram equalization).
+     * <p>Requires ImageMagick 7.0.9 or newer.</p>
+     * @param int $width The width of the tiles the image is divided into.
+     * @param int $height The height of the tiles the image is divided into.
+     * @param int $number_bins The number of bins of the histograms.
+     * @param float $clip_limit The limit of the contrast.
+     * @return bool <b>TRUE</b> on success.
+     * @throws ImagickException on error.
+     * @since 3.6.0
+     */
+    public function claheImage($width, $height, $number_bins, $clip_limit) {}
+
+    /**
+     * Applies a channel expression to the image, to exchange, extract or transfer its channels.
+     * <p>Requires ImageMagick 7.0.2 or newer.</p>
+     * @param string $expression The channel expression.
+     * @return Imagick The resulting image.
+     * @throws ImagickException on error.
+     * @since 3.6.0
+     */
+    public function channelFxImage($expression) {}
+
+    /**
+     * Makes white the pixels whose color is between the two given colors, and black the other ones.
+     * <p>Requires ImageMagick 7.1.0 or newer.</p>
+     * @param ImagickPixel|string $start_color The first color of the range.
+     * @param ImagickPixel|string $stop_color The last color of the range.
+     * @return bool <b>TRUE</b> on success.
+     * @throws ImagickException on error.
+     * @since 3.6.0
+     */
+    public function colorThresholdImage($start_color, $stop_color) {}
+
+    /**
+     * Performs complex mathematics on the images of the sequence.
+     * <p>Requires ImageMagick 7.0.9 or newer.</p>
+     * @param int $complex_operator One of the Imagick::COMPLEX_OPERATOR_* constants.
+     * @return Imagick The resulting images.
+     * @throws ImagickException on error.
+     * @since 3.6.0
+     */
+    public function complexImages($complex_operator) {}
+
+    /**
+     * Resizes the image, choosing how the pixels are interpolated.
+     * <p>Requires ImageMagick 7.0.2 or newer.</p>
+     * @param int $columns The new width.
+     * @param int $rows The new height.
+     * @param int $interpolate One of the Imagick::INTERPOLATE_* constants.
+     * @return bool <b>TRUE</b> on success.
+     * @throws ImagickException on error.
+     * @since 3.6.0
+     */
+    public function interpolativeResizeImage($columns, $rows, $interpolate) {}
+
+    /**
+     * Maps the two given colors to black and white, stretching the colors between them.
+     * <p>Requires ImageMagick 7.0.9 or newer.</p>
+     * @param ImagickPixel|string $black_color The color to be mapped to black.
+     * @param ImagickPixel|string $white_color The color to be mapped to white.
+     * @param bool $invert Whether to do the opposite: map black and white to the given colors.
+     * @return bool <b>TRUE</b> on success.
+     * @throws ImagickException on error.
+     * @since 3.6.0
+     */
+    public function levelImageColors($black_color, $white_color, $invert) {}
+
+    /**
+     * Compresses the range of the colors of the image: it is the opposite of Imagick::levelImage().
+     * <p>Requires ImageMagick 7.0.9 or newer.</p>
+     * @param float $black_point The value that black is mapped to.
+     * @param float $gamma The gamma correction.
+     * @param float $white_point The value that white is mapped to.
+     * @return bool <b>TRUE</b> on success.
+     * @throws ImagickException on error.
+     * @since 3.6.0
+     */
+    public function levelizeImage($black_point, $gamma, $white_point) {}
+
+    /**
+     * Dithers the image, using a predefined threshold map.
+     * <p>Requires ImageMagick 7.0.2 or newer.</p>
+     * @param string $dither_format The name of the threshold map, optionally followed by the number of levels of every channel (for example o3x3,6).
+     * @return bool <b>TRUE</b> on success.
+     * @throws ImagickException on error.
+     * @since 3.6.0
+     */
+    public function orderedDitherImage($dither_format) {}
+
+    /**
+     * Applies a white balance correction to the image.
+     * <p>Requires ImageMagick 7.0.11 or newer.</p>
+     * @return bool <b>TRUE</b> on success.
+     * @since 3.6.0
+     */
+    public function whiteBalanceImage() {}
+
+    /**
+     * Deletes an option of the Imagick object.
+     * <p>Requires ImageMagick 7.0.1 or newer.</p>
+     * @param string $option The name of the option.
+     * @return bool <b>TRUE</b> on success.
+     * @throws ImagickException on error.
+     * @since 3.6.0
+     */
+    public function deleteOption($option) {}
+
+    /**
+     * Gets the background color of the Imagick object.
+     * <p>Requires ImageMagick 7.0.1 or newer.</p>
+     * @return ImagickPixel The background color.
+     * @throws ImagickException on error.
+     * @since 3.6.0
+     */
+    public function getBackgroundColor() {}
+
+    /**
+     * Gets the artifacts of the image.
+     * <p>Requires ImageMagick 7.0.1 or newer.</p>
+     * @param string $pattern [optional] The pattern that the names of the artifacts must match.
+     * @return array<string, string|null> The values of the artifacts, indexed by their names.
+     * @since 3.6.0
+     */
+    public function getImageArtifacts($pattern = '*') {}
+
+    /**
+     * Gets the kurtosis and the skewness of the image.
+     * <p>Requires ImageMagick 7.0.1 or newer.</p>
+     * @return array{kurtosis: float, skewness: float} An array with the keys kurtosis and skewness.
+     * @throws ImagickException on error.
+     * @since 3.6.0
+     */
+    #[ArrayShape(["kurtosis" => "float", "skewness" => "float"])]
+    public function getImageKurtosis() {}
+
+    /**
+     * Gets the mean and the standard deviation of the image.
+     * <p>Requires ImageMagick 7.0.1 or newer.</p>
+     * @return array{mean: float, standard_deviation: float} An array with the keys mean and standard_deviation.
+     * @throws ImagickException on error.
+     * @since 3.6.0
+     */
+    #[ArrayShape(["mean" => "float", "standard_deviation" => "float"])]
+    public function getImageMean() {}
+
+    /**
+     * Gets the minimum and the maximum values of the pixels of the image.
+     * <p>Requires ImageMagick 7.0.1 or newer.</p>
+     * @return array{minima: float, maxima: float} An array with the keys minima and maxima.
+     * @throws ImagickException on error.
+     * @since 3.6.0
+     */
+    #[ArrayShape(["minima" => "float", "maxima" => "float"])]
+    public function getImageRange() {}
+
+    /**
+     * Gets the pixel interpolation method of the Imagick object.
+     * <p>Requires ImageMagick 7.0.1 or newer.</p>
+     * @return int One of the Imagick::INTERPOLATE_* constants.
+     * @since 3.6.0
+     */
+    public function getInterpolateMethod() {}
+
+    /**
+     * Gets the options of the Imagick object.
+     * <p>Requires ImageMagick 7.0.1 or newer.</p>
+     * @param string $pattern [optional] The pattern that the names of the options must match.
+     * @return array<string, string> The values of the options, indexed by their names.
+     * @since 3.6.0
+     */
+    public function getOptions($pattern = '*') {}
+
+    /**
+     * Gets the orientation of the Imagick object.
+     * <p>Requires ImageMagick 7.0.1 or newer.</p>
+     * @return int One of the Imagick::ORIENTATION_* constants.
+     * @since 3.6.0
+     */
+    public function getOrientation() {}
+
+    /**
+     * Gets the resolution of the Imagick object.
+     * <p>Requires ImageMagick 7.0.1 or newer.</p>
+     * @return array{x: float, y: float} An array with the keys x and y.
+     * @throws ImagickException on error.
+     * @since 3.6.0
+     */
+    #[ArrayShape(["x" => "float", "y" => "float"])]
+    public function getResolution() {}
+
+    /**
+     * Gets the image type of the Imagick object.
+     * <p>Requires ImageMagick 7.0.1 or newer.</p>
+     * @return int One of the Imagick::IMGTYPE_* constants.
+     * @since 3.6.0
+     */
+    public function getType() {}
+
+    /**
+     * Combines the images of the sequence in a weighted sum of their powers.
+     * <p>Requires ImageMagick 7.0.9 or newer.</p>
+     * @param array $terms A weight and an exponent for every image, followed by a constant.
+     * @return bool <b>TRUE</b> on success.
+     * @throws ImagickException on error.
+     * @since 3.6.0
+     */
+    public function polynomialImage(array $terms) {}
+
+    /**
+     * Sets the depth of the Imagick object.
+     * <p>Requires ImageMagick 7.0.1 or newer.</p>
+     * @param int $depth The depth, in bits.
+     * @return bool <b>TRUE</b> on success.
+     * @throws ImagickException on error.
+     * @since 3.6.0
+     */
+    public function setDepth($depth) {}
+
+    /**
+     * Sets the geometry to be extracted when an image is read or written, in order to crop it or to resize it.
+     * <p>Requires ImageMagick 7.0.1 or newer.</p>
+     * @param string $geometry The geometry (for example 200x200+0+0 to crop, or 200x200 to resize).
+     * @return bool <b>TRUE</b> on success.
+     * @throws ImagickException on error.
+     * @since 3.6.0
+     */
+    public function setExtract($geometry) {}
+
+    /**
+     * Sets the pixel interpolation method of the Imagick object.
+     * <p>Requires ImageMagick 7.0.1 or newer.</p>
+     * @param int $method One of the Imagick::INTERPOLATE_* constants.
+     * @return bool <b>TRUE</b> on success.
+     * @throws ImagickException on error.
+     * @since 3.6.0
+     */
+    public function setInterpolateMethod($method) {}
+
+    /**
+     * Sets the orientation of the Imagick object.
+     * <p>Requires ImageMagick 7.0.1 or newer.</p>
+     * @param int $orientation One of the Imagick::ORIENTATION_* constants.
+     * @return bool <b>TRUE</b> on success.
+     * @throws ImagickException on error.
+     * @since 3.6.0
+     */
+    public function setOrientation($orientation) {}
+
+    /**
      * Sets the image to the specified alpha level. Will replace ImagickDraw::setOpacity()
      *
+     * <p>Requires ImageMagick 7.0.0 or newer.</p>
      * @param float $alpha
      * @return bool
      * @throws ImagickException on error.
@@ -5338,31 +6590,60 @@ class Imagick implements Iterator, Countable
  */
 class ImagickDraw
 {
+    /**
+     * Resets the vector graphics of the ImagickDraw object.
+     * <p>Requires ImageMagick 6.2.9 or newer.</p>
+     * @return bool
+     */
     public function resetVectorGraphics() {}
 
+    /**
+     * Gets the spacing between the characters of the text.
+     * <p>Requires ImageMagick 6.4.10 or newer.</p>
+     * @return float
+     */
     #[Pure]
     public function getTextKerning() {}
 
     /**
+     * Sets the spacing between the characters of the text.
+     * <p>Requires ImageMagick 6.4.10 or newer.</p>
      * @param float $kerning
+     * @return bool
      */
     public function setTextKerning($kerning) {}
 
+    /**
+     * Gets the spacing between the words of the text.
+     * <p>Requires ImageMagick 6.4.10 or newer.</p>
+     * @return float
+     */
     #[Pure]
-    public function getTextInterWordSpacing() {}
+    public function getTextInterwordSpacing() {}
 
     /**
-     * @param $spacing
+     * Sets the spacing between the words of the text.
+     * <p>Requires ImageMagick 6.4.10 or newer.</p>
+     * @param float $spacing
+     * @return bool
      */
-    public function setTextInterWordSpacing($spacing) {}
-
-    #[Pure]
-    public function getTextInterLineSpacing() {}
+    public function setTextInterwordSpacing($spacing) {}
 
     /**
-     * @param $spacing
+     * Gets the spacing between the lines of the text.
+     * <p>Requires ImageMagick 6.5.6 or newer.</p>
+     * @return float
      */
-    public function setTextInterLineSpacing($spacing) {}
+    #[Pure]
+    public function getTextInterlineSpacing() {}
+
+    /**
+     * Sets the spacing between the lines of the text.
+     * <p>Requires ImageMagick 6.5.6 or newer.</p>
+     * @param float $spacing
+     * @return bool
+     */
+    public function setTextInterlineSpacing($spacing) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -5375,69 +6656,69 @@ class ImagickDraw
      * (PECL imagick 2.0.0)<br/>
      * Sets the fill color to be used for drawing filled objects
      * @link https://php.net/manual/en/imagickdraw.setfillcolor.php
-     * @param ImagickPixel $fill_pixel <p>
+     * @param ImagickPixel|string $fill_color <p>
      * ImagickPixel to use to set the color
      * </p>
      * @return bool No value is returned.
      * @throws ImagickDrawException on error.
      */
-    public function setFillColor(ImagickPixel $fill_pixel) {}
+    public function setFillColor($fill_color) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Sets the opacity to use when drawing using the fill color or fill texture
      * @link https://php.net/manual/en/imagickdraw.setfillalpha.php
-     * @param float $opacity <p>
+     * @param float $alpha <p>
      * fill alpha
      * </p>
      * @return bool No value is returned.
      */
     #[Deprecated]
-    public function setFillAlpha($opacity) {}
+    public function setFillAlpha($alpha) {}
 
     /**
      * Sets the image resolution
-     * @param float $x_resolution <p>The horizontal resolution.</p>
-     * @param float $y_resolution <p>The vertical resolution.</p>
+     * @param float $resolution_x <p>The horizontal resolution.</p>
+     * @param float $resolution_y <p>The vertical resolution.</p>
      * @return bool Returns true on success.
      * @throws ImagickDrawException on error.
      */
-    public function setResolution($x_resolution, $y_resolution) {}
+    public function setResolution($resolution_x, $resolution_y) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Sets the color used for stroking object outlines
      * @link https://php.net/manual/en/imagickdraw.setstrokecolor.php
-     * @param ImagickPixel $stroke_pixel <p>
+     * @param ImagickPixel|string $color <p>
      * the stroke color
      * </p>
      * @return bool No value is returned.
      * @throws ImagickDrawException on error.
      */
-    public function setStrokeColor(ImagickPixel $stroke_pixel) {}
+    public function setStrokeColor($color) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Specifies the opacity of stroked object outlines
      * @link https://php.net/manual/en/imagickdraw.setstrokealpha.php
-     * @param float $opacity <p>
+     * @param float $alpha <p>
      * opacity
      * </p>
      * @return bool No value is returned.
      */
     #[Deprecated]
-    public function setStrokeAlpha($opacity) {}
+    public function setStrokeAlpha($alpha) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Sets the width of the stroke used to draw object outlines
      * @link https://php.net/manual/en/imagickdraw.setstrokewidth.php
-     * @param float $stroke_width <p>
+     * @param float $width <p>
      * stroke width
      * </p>
      * @return bool No value is returned.
      */
-    public function setStrokeWidth($stroke_width) {}
+    public function setStrokeWidth($width) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -5451,21 +6732,21 @@ class ImagickDraw
      * (PECL imagick 2.0.0)<br/>
      * Draws a circle
      * @link https://php.net/manual/en/imagickdraw.circle.php
-     * @param float $ox <p>
+     * @param float $origin_x <p>
      * origin x coordinate
      * </p>
-     * @param float $oy <p>
+     * @param float $origin_y <p>
      * origin y coordinate
      * </p>
-     * @param float $px <p>
+     * @param float $perimeter_x <p>
      * perimeter x coordinate
      * </p>
-     * @param float $py <p>
+     * @param float $perimeter_y <p>
      * perimeter y coordinate
      * </p>
      * @return bool No value is returned.
      */
-    public function circle($ox, $oy, $px, $py) {}
+    public function circle($origin_x, $origin_y, $perimeter_x, $perimeter_y) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -5489,10 +6770,10 @@ class ImagickDraw
      * (PECL imagick 2.0.0)<br/>
      * Controls whether text is antialiased
      * @link https://php.net/manual/en/imagickdraw.settextantialias.php
-     * @param bool $antiAlias
+     * @param bool $antialias
      * @return bool No value is returned.
      */
-    public function setTextAntialias($antiAlias) {}
+    public function setTextAntialias($antialias) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -5533,12 +6814,12 @@ class ImagickDraw
      * (PECL imagick 2.0.0)<br/>
      * Sets the font pointsize to use when annotating with text
      * @link https://php.net/manual/en/imagickdraw.setfontsize.php
-     * @param float $pointsize <p>
+     * @param float $point_size <p>
      * the point size
      * </p>
      * @return bool No value is returned.
      */
-    public function setFontSize($pointsize) {}
+    public function setFontSize($point_size) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -5555,11 +6836,11 @@ class ImagickDraw
      * (PECL imagick 2.0.0)<br/>
      * Sets the font weight
      * @link https://php.net/manual/en/imagickdraw.setfontweight.php
-     * @param int $font_weight
+     * @param int $weight
      * @return bool
      * @throws ImagickDrawException on error.
      */
-    public function setFontWeight($font_weight) {}
+    public function setFontWeight($weight) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -5619,61 +6900,61 @@ class ImagickDraw
      * (PECL imagick 2.0.0)<br/>
      * Draws a rectangle
      * @link https://php.net/manual/en/imagickdraw.rectangle.php
-     * @param float $x1 <p>
+     * @param float $top_left_x <p>
      * x coordinate of the top left corner
      * </p>
-     * @param float $y1 <p>
+     * @param float $top_left_y <p>
      * y coordinate of the top left corner
      * </p>
-     * @param float $x2 <p>
+     * @param float $bottom_right_x <p>
      * x coordinate of the bottom right corner
      * </p>
-     * @param float $y2 <p>
+     * @param float $bottom_right_y <p>
      * y coordinate of the bottom right corner
      * </p>
      * @return bool No value is returned.
      */
-    public function rectangle($x1, $y1, $x2, $y2) {}
+    public function rectangle($top_left_x, $top_left_y, $bottom_right_x, $bottom_right_y) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Draws a rounded rectangle
      * @link https://php.net/manual/en/imagickdraw.roundrectangle.php
-     * @param float $x1 <p>
+     * @param float $top_left_x <p>
      * x coordinate of the top left corner
      * </p>
-     * @param float $y1 <p>
+     * @param float $top_left_y <p>
      * y coordinate of the top left corner
      * </p>
-     * @param float $x2 <p>
+     * @param float $bottom_right_x <p>
      * x coordinate of the bottom right
      * </p>
-     * @param float $y2 <p>
+     * @param float $bottom_right_y <p>
      * y coordinate of the bottom right
      * </p>
-     * @param float $rx <p>
+     * @param float $rounding_x <p>
      * x rounding
      * </p>
-     * @param float $ry <p>
+     * @param float $rounding_y <p>
      * y rounding
      * </p>
      * @return bool No value is returned.
      */
-    public function roundRectangle($x1, $y1, $x2, $y2, $rx, $ry) {}
+    public function roundRectangle($top_left_x, $top_left_y, $bottom_right_x, $bottom_right_y, $rounding_x, $rounding_y) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Draws an ellipse on the image
      * @link https://php.net/manual/en/imagickdraw.ellipse.php
-     * @param float $ox
-     * @param float $oy
-     * @param float $rx
-     * @param float $ry
-     * @param float $start
-     * @param float $end
+     * @param float $origin_x
+     * @param float $origin_y
+     * @param float $radius_x
+     * @param float $radius_y
+     * @param float $angle_start
+     * @param float $angle_end
      * @return bool No value is returned.
      */
-    public function ellipse($ox, $oy, $rx, $ry, $start, $end) {}
+    public function ellipse($origin_x, $origin_y, $radius_x, $radius_y, $angle_start, $angle_end) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -5715,51 +6996,63 @@ class ImagickDraw
      * (PECL imagick 2.0.0)<br/>
      * Draws a line
      * @link https://php.net/manual/en/imagickdraw.line.php
-     * @param float $sx <p>
+     * @param float $start_x <p>
      * starting x coordinate
      * </p>
-     * @param float $sy <p>
+     * @param float $start_y <p>
      * starting y coordinate
      * </p>
-     * @param float $ex <p>
+     * @param float $end_x <p>
      * ending x coordinate
      * </p>
-     * @param float $ey <p>
+     * @param float $end_y <p>
      * ending y coordinate
      * </p>
      * @return bool No value is returned.
      */
-    public function line($sx, $sy, $ex, $ey) {}
+    public function line($start_x, $start_y, $end_x, $end_y) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Draws an arc
      * @link https://php.net/manual/en/imagickdraw.arc.php
-     * @param float $sx <p>
+     * @param float $start_x <p>
      * Starting x ordinate of bounding rectangle
      * </p>
-     * @param float $sy <p>
+     * @param float $start_y <p>
      * starting y ordinate of bounding rectangle
      * </p>
-     * @param float $ex <p>
+     * @param float $end_x <p>
      * ending x ordinate of bounding rectangle
      * </p>
-     * @param float $ey <p>
+     * @param float $end_y <p>
      * ending y ordinate of bounding rectangle
      * </p>
-     * @param float $sd <p>
+     * @param float $start_angle <p>
      * starting degrees of rotation
      * </p>
-     * @param float $ed <p>
+     * @param float $end_angle <p>
      * ending degrees of rotation
      * </p>
      * @return bool No value is returned.
      */
-    public function arc($sx, $sy, $ex, $ey, $sd, $ed) {}
+    public function arc($start_x, $start_y, $end_x, $end_y, $start_angle, $end_angle) {}
+
+    /**
+     * Paints on the alpha channel of the image, starting from the given coordinates.
+     * <p>Requires ImageMagick 7.0.0 or newer.</p>
+     * @param float $x The x coordinate.
+     * @param float $y The y coordinate.
+     * @param int $paint One of the Imagick::PAINT_* constants.
+     * @return bool <b>TRUE</b> on success.
+     * @since 3.4.0
+     */
+    public function alpha($x, $y, $paint) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Paints on the image's opacity channel
+     * <p>Not available with ImageMagick 7 or newer.</p>
      * @link https://php.net/manual/en/imagickdraw.matte.php
      * @param float $x <p>
      * x coordinate of the matte
@@ -5767,12 +7060,13 @@ class ImagickDraw
      * @param float $y <p>
      * y coordinate of the matte
      * </p>
-     * @param int $paintMethod <p>
+     * @param int $paint <p>
      * PAINT_ constant
      * </p>
      * @return bool <b>TRUE</b> on success or <b>FALSE</b> on failure.
      */
-    public function matte($x, $y, $paintMethod) {}
+    #[Deprecated("Deprecated since imagick 3.4.4")]
+    public function matte($x, $y, $paint) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -5814,12 +7108,16 @@ class ImagickDraw
      * (PECL imagick 2.0.0)<br/>
      * Returns the code set used for text annotations
      * @link https://php.net/manual/en/imagickdraw.gettextencoding.php
-     * @return string a string specifying the code set
+     * @return string|false a string specifying the code set
      * or false if text encoding is not set.
      */
     #[Pure]
     public function getTextEncoding() {}
 
+    /**
+     * Gets the font stretch used when annotating with text.
+     * @return int
+     */
     #[Pure]
     public function getFontStretch() {}
 
@@ -5827,34 +7125,34 @@ class ImagickDraw
      * (PECL imagick 2.0.0)<br/>
      * Sets the font stretch to use when annotating with text
      * @link https://php.net/manual/en/imagickdraw.setfontstretch.php
-     * @param int $fontStretch <p>
+     * @param int $stretch <p>
      * STRETCH_ constant
      * </p>
      * @return bool No value is returned.
      */
-    public function setFontStretch($fontStretch) {}
+    public function setFontStretch($stretch) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Controls whether stroked outlines are antialiased
      * @link https://php.net/manual/en/imagickdraw.setstrokeantialias.php
-     * @param bool $stroke_antialias <p>
+     * @param bool $enabled <p>
      * the antialias setting
      * </p>
      * @return bool No value is returned.
      */
-    public function setStrokeAntialias($stroke_antialias) {}
+    public function setStrokeAntialias($enabled) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Specifies a text alignment
      * @link https://php.net/manual/en/imagickdraw.settextalignment.php
-     * @param int $alignment <p>
+     * @param int $align <p>
      * ALIGN_ constant
      * </p>
      * @return bool No value is returned.
      */
-    public function setTextAlignment($alignment) {}
+    public function setTextAlignment($align) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -5871,33 +7169,41 @@ class ImagickDraw
      * (PECL imagick 2.0.0)<br/>
      * Specifies the color of a background rectangle
      * @link https://php.net/manual/en/imagickdraw.settextundercolor.php
-     * @param ImagickPixel $under_color <p>
+     * @param ImagickPixel|string $under_color <p>
      * the under color
      * </p>
      * @return bool No value is returned.
      * @throws ImagickDrawException on error.
      */
-    public function setTextUnderColor(ImagickPixel $under_color) {}
+    public function setTextUnderColor($under_color) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Sets the overall canvas size
      * @link https://php.net/manual/en/imagickdraw.setviewbox.php
-     * @param int $x1 <p>
+     * @param int $left_x <p>
      * left x coordinate
      * </p>
-     * @param int $y1 <p>
+     * @param int $top_y <p>
      * left y coordinate
      * </p>
-     * @param int $x2 <p>
+     * @param int $right_x <p>
      * right x coordinate
      * </p>
-     * @param int $y2 <p>
+     * @param int $bottom_y <p>
      * right y coordinate
      * </p>
      * @return bool No value is returned.
      */
-    public function setViewbox($x1, $y1, $x2, $y2) {}
+    public function setViewbox($left_x, $top_y, $right_x, $bottom_y) {}
+
+    /**
+     * Makes an exact copy of the ImagickDraw object: use the clone operator instead.
+     * @return ImagickDraw The copy of the object.
+     * @throws ImagickDrawException on error.
+     */
+    #[Deprecated]
+    public function clone() {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -5928,7 +7234,7 @@ class ImagickDraw
      * (PECL imagick 2.0.0)<br/>
      * Composites an image onto the current image
      * @link https://php.net/manual/en/imagickdraw.composite.php
-     * @param int $compose <p>
+     * @param int $composite <p>
      * composition operator. One of COMPOSITE_ constants
      * </p>
      * @param float $x <p>
@@ -5943,13 +7249,13 @@ class ImagickDraw
      * @param float $height <p>
      * height of the composition image
      * </p>
-     * @param Imagick $compositeWand <p>
+     * @param Imagick $image <p>
      * the Imagick object where composition image is taken from
      * </p>
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickException on error.
      */
-    public function composite($compose, $x, $y, $width, $height, Imagick $compositeWand) {}
+    public function composite($composite, $x, $y, $width, $height, Imagick $image) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -5961,12 +7267,12 @@ class ImagickDraw
      * @param float $y <p>
      * y coordinate of the paint
      * </p>
-     * @param int $paintMethod <p>
+     * @param int $paint <p>
      * one of the PAINT_ constants
      * </p>
      * @return bool No value is returned.
      */
-    public function color($x, $y, $paintMethod) {}
+    public function color($x, $y, $paint) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -6064,7 +7370,7 @@ class ImagickDraw
      * (PECL imagick 2.0.0)<br/>
      * Returns an array representing the pattern of dashes and gaps used to stroke paths
      * @link https://php.net/manual/en/imagickdraw.getstrokedasharray.php
-     * @return array an array on success and empty array if not set.
+     * @return float[] an array on success and empty array if not set.
      */
     #[Pure]
     public function getStrokeDashArray() {}
@@ -6231,7 +7537,7 @@ class ImagickDraw
      * @param float $y1 <p>
      * y coordinate of the control point
      * </p>
-     * @param float $x <p>
+     * @param float $x_end <p>
      * x coordinate of the end point
      * </p>
      * @param float $y <p>
@@ -6239,7 +7545,7 @@ class ImagickDraw
      * </p>
      * @return bool No value is returned.
      */
-    public function pathCurveToQuadraticBezierAbsolute($x1, $y1, $x, $y) {}
+    public function pathCurveToQuadraticBezierAbsolute($x1, $y1, $x_end, $y) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -6251,7 +7557,7 @@ class ImagickDraw
      * @param float $y1 <p>
      * starting y coordinate
      * </p>
-     * @param float $x <p>
+     * @param float $x_end <p>
      * ending x coordinate
      * </p>
      * @param float $y <p>
@@ -6259,7 +7565,7 @@ class ImagickDraw
      * </p>
      * @return bool No value is returned.
      */
-    public function pathCurveToQuadraticBezierRelative($x1, $y1, $x, $y) {}
+    public function pathCurveToQuadraticBezierRelative($x1, $y1, $x_end, $y) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -6342,10 +7648,10 @@ class ImagickDraw
      * @param float $x_axis_rotation <p>
      * x axis rotation
      * </p>
-     * @param bool $large_arc_flag <p>
+     * @param bool $large_arc <p>
      * large arc flag
      * </p>
-     * @param bool $sweep_flag <p>
+     * @param bool $sweep <p>
      * sweep flag
      * </p>
      * @param float $x <p>
@@ -6356,7 +7662,7 @@ class ImagickDraw
      * </p>
      * @return bool No value is returned.
      */
-    public function pathEllipticArcAbsolute($rx, $ry, $x_axis_rotation, $large_arc_flag, $sweep_flag, $x, $y) {}
+    public function pathEllipticArcAbsolute($rx, $ry, $x_axis_rotation, $large_arc, $sweep, $x, $y) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -6371,10 +7677,10 @@ class ImagickDraw
      * @param float $x_axis_rotation <p>
      * x axis rotation
      * </p>
-     * @param bool $large_arc_flag <p>
+     * @param bool $large_arc <p>
      * large arc flag
      * </p>
-     * @param bool $sweep_flag <p>
+     * @param bool $sweep <p>
      * sweep flag
      * </p>
      * @param float $x <p>
@@ -6385,7 +7691,7 @@ class ImagickDraw
      * </p>
      * @return bool No value is returned.
      */
-    public function pathEllipticArcRelative($rx, $ry, $x_axis_rotation, $large_arc_flag, $sweep_flag, $x, $y) {}
+    public function pathEllipticArcRelative($rx, $ry, $x_axis_rotation, $large_arc, $sweep, $x, $y) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -6632,34 +7938,34 @@ class ImagickDraw
      * (PECL imagick 2.0.0)<br/>
      * Set the polygon fill rule to be used by the clipping path
      * @link https://php.net/manual/en/imagickdraw.setcliprule.php
-     * @param int $fill_rule <p>
+     * @param int $fillrule <p>
      * FILLRULE_ constant
      * </p>
      * @return bool No value is returned.
      */
-    public function setClipRule($fill_rule) {}
+    public function setClipRule($fillrule) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Sets the interpretation of clip path units
      * @link https://php.net/manual/en/imagickdraw.setclipunits.php
-     * @param int $clip_units <p>
+     * @param int $pathunits <p>
      * the number of clip units
      * </p>
      * @return bool No value is returned.
      */
-    public function setClipUnits($clip_units) {}
+    public function setClipUnits($pathunits) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Sets the opacity to use when drawing using the fill color or fill texture
      * @link https://php.net/manual/en/imagickdraw.setfillopacity.php
-     * @param float $fillOpacity <p>
+     * @param float $opacity <p>
      * the fill opacity
      * </p>
      * @return bool No value is returned.
      */
-    public function setFillOpacity($fillOpacity) {}
+    public function setFillOpacity($opacity) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -6671,18 +7977,18 @@ class ImagickDraw
      * @return bool <b>TRUE</b> on success or <b>FALSE</b> on failure.
      * @throws ImagickException on error.
      */
-    public function setFillPatternURL($fill_url) {}
+    public function setFillPatternUrl($fill_url) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Sets the fill rule to use while drawing polygons
      * @link https://php.net/manual/en/imagickdraw.setfillrule.php
-     * @param int $fill_rule <p>
+     * @param int $fillrule <p>
      * FILLRULE_ constant
      * </p>
      * @return bool No value is returned.
      */
-    public function setFillRule($fill_rule) {}
+    public function setFillRule($fillrule) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -6705,7 +8011,7 @@ class ImagickDraw
      * @return bool imagick.imagickdraw.return.success;
      * @throws ImagickException on error.
      */
-    public function setStrokePatternURL($stroke_url) {}
+    public function setStrokePatternUrl($stroke_url) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -6755,12 +8061,12 @@ class ImagickDraw
      * (PECL imagick 2.0.0)<br/>
      * Specifies the opacity of stroked object outlines
      * @link https://php.net/manual/en/imagickdraw.setstrokeopacity.php
-     * @param float $stroke_opacity <p>
+     * @param float $opacity <p>
      * stroke opacity. 1.0 is fully opaque
      * </p>
      * @return bool No value is returned.
      */
-    public function setStrokeOpacity($stroke_opacity) {}
+    public function setStrokeOpacity($opacity) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -6795,18 +8101,19 @@ class ImagickDraw
      * (PECL imagick 2.0.0)<br/>
      * Specifies the pattern of dashes and gaps used to stroke paths
      * @link https://php.net/manual/en/imagickdraw.setstrokedasharray.php
-     * @param array|null $dashArray <p>
+     * @param array|null $dashes <p>
      * array of floats, use NULL to reset
      * </p>
      * @return bool <b>TRUE</b> on success.
      */
-    public function setStrokeDashArray(?array $dashArray) {}
+    public function setStrokeDashArray($dashes) {}
 
     /**
      * Sets the opacity to use when drawing using the fill or stroke color or texture. Fully opaque is 1.0.
      *
+     * <p>Requires ImageMagick 6.9.3 or newer.</p>
      * @param float $opacity
-     * @return void
+     * @return bool
      * @since 3.4.1
      */
     public function setOpacity($opacity) {}
@@ -6814,6 +8121,7 @@ class ImagickDraw
     /**
      * Returns the opacity used when drawing with the fill or stroke color or texture. Fully opaque is 1.0.
      *
+     * <p>Requires ImageMagick 6.9.3 or newer.</p>
      * @return float
      * @since 3.4.1
      */
@@ -6823,6 +8131,7 @@ class ImagickDraw
     /**
      * Sets the image font resolution.
      *
+     * <p>Requires ImageMagick 6.7.5 or newer.</p>
      * @param float $x
      * @param float $y
      * @return bool
@@ -6834,7 +8143,8 @@ class ImagickDraw
     /**
      * Gets the image X and Y resolution.
      *
-     * @return array
+     * <p>Requires ImageMagick 6.7.5 or newer.</p>
+     * @return array{x: float, y: float}
      * @throws ImagickException on error.
      * @since 3.4.1
      */
@@ -6843,7 +8153,8 @@ class ImagickDraw
 
     /**
      * Returns the direction that will be used when annotating with text.
-     * @return bool
+     * <p>Requires ImageMagick 6.9.2 or newer.</p>
+     * @return int
      * @since 3.4.1
      */
     #[Pure]
@@ -6852,6 +8163,7 @@ class ImagickDraw
     /**
      * Sets the font style to use when annotating with text. The AnyStyle enumeration acts as a wild-card "don't care" option.
      *
+     * <p>Requires ImageMagick 6.9.2 or newer.</p>
      * @param int $direction
      * @return bool
      * @since 3.4.1
@@ -6861,6 +8173,7 @@ class ImagickDraw
     /**
      * Returns the border color used for drawing bordered objects.
      *
+     * <p>Requires ImageMagick 6.7.5 or newer.</p>
      * @return ImagickPixel
      * @since 3.4.1
      */
@@ -6869,16 +8182,18 @@ class ImagickDraw
 
     /**
      * Sets the border color to be used for drawing bordered objects.
-     * @param ImagickPixel $color
+     * <p>Requires ImageMagick 6.7.5 or newer.</p>
+     * @param ImagickPixel|string $color
      * @return bool
      * @throws ImagickDrawException on error.
      * @since 3.4.1
      */
-    public function setBorderColor(ImagickPixel $color) {}
+    public function setBorderColor($color) {}
 
     /**
      * Obtains the vertical and horizontal resolution.
      *
+     * <p>Requires ImageMagick 6.9.3 or newer.</p>
      * @return string|null
      * @since 3.4.1
      */
@@ -6887,12 +8202,13 @@ class ImagickDraw
 
     /**
      * Sets the vertical and horizontal resolution.
-     * @param string $density_string
+     * <p>Requires ImageMagick 6.9.3 or newer.</p>
+     * @param string $density
      * @return bool
      * @throws ImagickException on error.
      * @since 3.4.1
      */
-    public function setDensity($density_string) {}
+    public function setDensity($density) {}
 }
 
 /**
@@ -6904,29 +8220,29 @@ class ImagickPixelIterator implements Iterator
      * (PECL imagick 2.0.0)<br/>
      * The ImagickPixelIterator constructor
      * @link https://php.net/manual/en/imagickpixeliterator.construct.php
-     * @param Imagick $wand
+     * @param Imagick $imagick
      * @throws ImagickPixelIteratorException on error.
      * @throws ImagickException on error.
      */
-    public function __construct(Imagick $wand) {}
+    public function __construct(Imagick $imagick) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Returns a new pixel iterator
      * @link https://php.net/manual/en/imagickpixeliterator.newpixeliterator.php
-     * @param Imagick $wand
+     * @param Imagick $imagick
      * @return bool <b>TRUE</b> on success. Throwing ImagickPixelIteratorException.
      * @throws ImagickPixelIteratorException
      * @throws ImagickException
      */
-    #[Deprecated(replacement: "%class%->getPixelIterator(%parametersList%)")]
-    public function newPixelIterator(Imagick $wand) {}
+    #[Deprecated(reason: "Deprecated since imagick 3.3.0", replacement: "%class%->getPixelIterator(%parametersList%)")]
+    public function newPixelIterator(Imagick $imagick) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
      * Returns a new pixel iterator
      * @link https://php.net/manual/en/imagickpixeliterator.newpixelregioniterator.php
-     * @param Imagick $wand
+     * @param Imagick $imagick
      * @param int $x
      * @param int $y
      * @param int $columns
@@ -6935,8 +8251,8 @@ class ImagickPixelIterator implements Iterator
      * @throws ImagickPixelIteratorException
      * @throws ImagickException
      */
-    #[Deprecated(replacement: "%class%->getPixelRegionIterator(%parametersList%)")]
-    public function newPixelRegionIterator(Imagick $wand, $x, $y, $columns, $rows) {}
+    #[Deprecated(reason: "Deprecated since imagick 3.3.0", replacement: "%class%->getPixelRegionIterator(%parametersList%)")]
+    public function newPixelRegionIterator(Imagick $imagick, $x, $y, $columns, $rows) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -6980,7 +8296,7 @@ class ImagickPixelIterator implements Iterator
      * (PECL imagick 2.0.0)<br/>
      * Returns the previous row
      * @link https://php.net/manual/en/imagickpixeliterator.getpreviousiteratorrow.php
-     * @return array the previous row as an array of ImagickPixelWand objects from the
+     * @return ImagickPixel[]|null the previous row as an array of ImagickPixelWand objects from the
      * ImagickPixelIterator, throwing ImagickPixelIteratorException on error.
      * @throws ImagickPixelIteratorException on error
      */
@@ -6991,7 +8307,7 @@ class ImagickPixelIterator implements Iterator
      * (PECL imagick 2.0.0)<br/>
      * Returns the current row of ImagickPixel objects
      * @link https://php.net/manual/en/imagickpixeliterator.getcurrentiteratorrow.php
-     * @return array a row as an array of ImagickPixel objects that can themselves be iterated.
+     * @return ImagickPixel[]|null a row as an array of ImagickPixel objects that can themselves be iterated.
      * @throws ImagickPixelIteratorException on error.
      */
     #[Pure]
@@ -7001,7 +8317,7 @@ class ImagickPixelIterator implements Iterator
      * (PECL imagick 2.0.0)<br/>
      * Returns the next row of the pixel iterator
      * @link https://php.net/manual/en/imagickpixeliterator.getnextiteratorrow.php
-     * @return array the next row as an array of ImagickPixel objects, throwing
+     * @return ImagickPixel[]|null the next row as an array of ImagickPixel objects, throwing
      * ImagickPixelIteratorException on error.
      * @throws ImagickPixelIteratorException on error
      */
@@ -7045,44 +8361,60 @@ class ImagickPixelIterator implements Iterator
     public function clear() {}
 
     /**
-     * @param Imagick $Imagick
+     * Creates an iterator of the pixels of an image.
+     * @param Imagick $imagick
+     * @return ImagickPixelIterator
      * @throws ImagickPixelIteratorException on error.
      * @throws ImagickException on error.
+     * @since 3.3.0
      */
-    public static function getpixeliterator(Imagick $Imagick) {}
+    public static function getPixelIterator(Imagick $imagick) {}
 
     /**
-     * @param Imagick $Imagick
-     * @param $x
-     * @param $y
-     * @param $columns
-     * @param $rows
+     * Creates an iterator of the pixels of a region of an image.
+     * @param Imagick $imagick
+     * @param int $x
+     * @param int $y
+     * @param int $columns
+     * @param int $rows
+     * @return ImagickPixelIterator
      * @throws ImagickPixelIteratorException on error.
      * @throws ImagickException on error.
+     * @since 3.3.0
      */
-    public static function getpixelregioniterator(Imagick $Imagick, $x, $y, $columns, $rows) {}
+    public static function getPixelRegionIterator(Imagick $imagick, $x, $y, $columns, $rows) {}
 
     /**
+     * Gets the index of the current row.
+     * @return int
      * @throws ImagickPixelIteratorException on error.
      */
     public function key() {}
 
     /**
+     * Moves to the next row.
+     * @return void
      * @throws ImagickPixelIteratorException on error.
      */
     public function next() {}
 
     /**
+     * Moves to the first row.
+     * @return void
      * @throws ImagickPixelIteratorException on error.
      */
     public function rewind() {}
 
     /**
+     * Gets the current row, as an array of ImagickPixel objects.
+     * @return ImagickPixel[]|null
      * @throws ImagickPixelIteratorException on error.
      */
     public function current() {}
 
     /**
+     * Tells whether the current row is valid.
+     * @return bool
      * @throws ImagickPixelIteratorException on error.
      */
     public function valid() {}
@@ -7128,26 +8460,35 @@ class ImagickPixel
     public function setHSL($hue, $saturation, $luminosity) {}
 
     /**
+     * Gets the value of a color channel, as a quantum.
+     * @param int $color One of the Imagick::COLOR_* constants.
+     * @return int|float The value of the color channel: a float if ImageMagick is built with HDRI, an integer otherwise.
      * @throws ImagickPixelException on failure
      */
     #[Pure]
-    public function getColorValueQuantum() {}
+    public function getColorValueQuantum($color) {}
 
     /**
-     * @param $color_value
+     * Sets the value of a color channel, as a quantum.
+     * @param int $color One of the Imagick::COLOR_* constants.
+     * @param int|float $value The value of the color channel.
+     * @return bool <b>TRUE</b> on success.
      * @throws ImagickPixelException on failure
      */
-    public function setColorValueQuantum($color_value) {}
+    public function setColorValueQuantum($color, $value) {}
 
     /**
      * Gets the colormap index of the pixel wand.
+     * @return int
      * @throws ImagickPixelException on failure
      */
     #[Pure]
     public function getIndex() {}
 
     /**
-     * @param int $index
+     * Sets the colormap index of the pixel.
+     * @param int|float $index
+     * @return bool
      * @throws ImagickPixelException on failure
      */
     public function setIndex($index) {}
@@ -7156,7 +8497,7 @@ class ImagickPixel
      * (PECL imagick 2.0.0)<br/>
      * The ImagickPixel constructor
      * @link https://php.net/manual/en/imagickpixel.construct.php
-     * @param string $color [optional] <p>
+     * @param string|null $color [optional] <p>
      * The optional color string to use as the initial value of this object.
      * </p>
      * @throws ImagickPixelException on failure
@@ -7229,10 +8570,10 @@ class ImagickPixel
      * (PECL imagick 2.0.0)<br/>
      * Check the distance between this color and another
      * @link https://php.net/manual/en/imagickpixel.issimilar.php
-     * @param ImagickPixel $color <p>
+     * @param ImagickPixel|string $color <p>
      * The ImagickPixel object to compare this object against.
      * </p>
-     * @param float $fuzz <p>
+     * @param float $fuzz_quantum_range_scaled_by_square_root_of_three <p>
      * The maximum distance within which to consider these colors as similar.
      * The theoretical maximum for this value is the square root of three
      * (1.732).
@@ -7240,13 +8581,13 @@ class ImagickPixel
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickPixelException on failure
      */
-    public function isSimilar(ImagickPixel $color, $fuzz) {}
+    public function isSimilar($color, $fuzz_quantum_range_scaled_by_square_root_of_three) {}
 
     /**
      * (No version information available, might only be in SVN)<br/>
      * Check the distance between this color and another
      * @link https://php.net/manual/en/imagickpixel.ispixelsimilar.php
-     * @param ImagickPixel $color <p>
+     * @param ImagickPixel|string $color <p>
      * The ImagickPixel object to compare this object against.
      * </p>
      * @param float $fuzz <p>
@@ -7256,8 +8597,9 @@ class ImagickPixel
      * </p>
      * @return bool <b>TRUE</b> on success.
      * @throws ImagickPixelException on failure
+     * @since 3.3.0
      */
-    public function isPixelSimilar(ImagickPixel $color, $fuzz) {}
+    public function isPixelSimilar($color, $fuzz) {}
 
     /**
      * (PECL imagick 2.0.0)<br/>
@@ -7266,7 +8608,7 @@ class ImagickPixel
      * @param int $normalized [optional] <p>
      * Normalize the color values
      * </p>
-     * @return array An array of channel values, each normalized if <b>TRUE</b> is given as param. Throws
+     * @return array{r: int|float, g: int|float, b: int|float, a: int|float} An array of channel values, each normalized if <b>TRUE</b> is given as param. Throws
      * ImagickPixelException on error.
      * @throws ImagickPixelException on error.
      */
@@ -7296,27 +8638,29 @@ class ImagickPixel
     public function getColorCount() {}
 
     /**
-     * @param int $colorCount
+     * Sets the color count associated with the pixel.
+     * @param int $color_count
+     * @return bool
      * @throws ImagickPixelException on failure
      */
-    public function setColorCount($colorCount) {}
+    public function setColorCount($color_count) {}
 
     /**
      * Returns true if the distance between two colors is less than the specified distance. The fuzz value should be in the range 0-QuantumRange.<br>
      * The maximum value represents the longest possible distance in the colorspace. e.g. from RGB(0, 0, 0) to RGB(255, 255, 255) for the RGB colorspace
      * @link https://php.net/manual/en/imagickpixel.ispixelsimilarquantum.php
-     * @param string $color
-     * @param string $fuzz
+     * @param ImagickPixel|string $color
+     * @param float $fuzz_quantum_range_scaled_by_square_root_of_three
      * @return bool
      * @throws ImagickPixelException on failure
      * @since 3.3.0
      */
-    public function isPixelSimilarQuantum($color, $fuzz) {}
+    public function isPixelSimilarQuantum($color, $fuzz_quantum_range_scaled_by_square_root_of_three) {}
 
     /**
      * Returns the color of the pixel in an array as Quantum values. If ImageMagick was compiled as HDRI these will be floats, otherwise they will be integers.
      * @link https://php.net/manual/en/imagickpixel.getcolorquantum.php
-     * @return mixed The quantum value of the color element. Float if ImageMagick was compiled with HDRI, otherwise an int.
+     * @return array{r: int|float, g: int|float, b: int|float, a: int|float} An array with the keys r, g, b and a: floats if ImageMagick is built with HDRI, integers otherwise.
      * @throws ImagickPixelException on failure
      * @since 3.3.0
      */
@@ -7326,12 +8670,13 @@ class ImagickPixel
     /**
      * Sets the color count associated with this color from another ImagickPixel object.
      *
-     * @param ImagickPixel $srcPixel
+     * <p>Requires ImageMagick 6.9.3 or newer.</p>
+     * @param ImagickPixel $pixel
      * @return bool
      * @throws ImagickPixelException on failure
      * @since 3.4.1
      */
-    public function setColorFromPixel(ImagickPixel $srcPixel) {}
+    public function setColorFromPixel(ImagickPixel $pixel) {}
 }
 // End of imagick v.3.2.0RC1
 
@@ -7344,51 +8689,57 @@ class ImagickKernel
 {
     /**
      * Attach another kernel to this kernel to allow them to both be applied in a single morphology or filter function. Returns the new combined kernel.
+     * <p>Requires ImageMagick 6.8.0 or newer.</p>
      * @link https://php.net/manual/en/imagickkernel.addkernel.php
-     * @param ImagickKernel $imagickKernel
+     * @param ImagickKernel $kernel
      * @return void
      * @throws ImagickKernelException on error
      * @since 3.3.0
      */
-    public function addKernel(ImagickKernel $imagickKernel) {}
+    public function addKernel(ImagickKernel $kernel) {}
 
     /**
      * Adds a given amount of the 'Unity' Convolution Kernel to the given pre-scaled and normalized Kernel. This in effect adds that amount of the original image into the resulting convolution kernel. The resulting effect is to convert the defined kernels into blended soft-blurs, unsharp kernels or into sharpening kernels.
+     * <p>Requires ImageMagick 6.8.0 or newer.</p>
      * @link https://php.net/manual/en/imagickkernel.addunitykernel.php
+     * @param float $scale The amount of the unity kernel to be added.
      * @return void
      * @throws ImagickKernelException on error
      * @since 3.3.0
      */
-    public function addUnityKernel() {}
+    public function addUnityKernel($scale) {}
 
     /**
      * Create a kernel from a builtin in kernel. See https://www.imagemagick.org/Usage/morphology/#kernel for examples.<br>
      * Currently the 'rotation' symbols are not supported. Example: $diamondKernel = ImagickKernel::fromBuiltIn(\Imagick::KERNEL_DIAMOND, "2");
+     * <p>Requires ImageMagick 6.8.0 or newer.</p>
      * @link https://php.net/manual/en/imagickkernel.frombuiltin.php
-     * @param int $kernelType The type of kernel to build e.g. \Imagick::KERNEL_DIAMOND
-     * @param string $kernelString A string that describes the parameters e.g. "4,2.5"
+     * @param int $kernel The type of kernel to build e.g. \Imagick::KERNEL_DIAMOND
+     * @param string $shape A string that describes the parameters e.g. "4,2.5"
      * @return ImagickKernel
      * @since 3.3.0
      */
-    public static function fromBuiltin($kernelType, $kernelString) {}
+    public static function fromBuiltin($kernel, $shape) {}
 
     /**
      * Create a kernel from a builtin in kernel. See https://www.imagemagick.org/Usage/morphology/#kernel for examples.<br>
      * Currently the 'rotation' symbols are not supported. Example: $diamondKernel = ImagickKernel::fromBuiltIn(\Imagick::KERNEL_DIAMOND, "2");
+     * <p>Requires ImageMagick 6.8.0 or newer.</p>
      * @link https://php.net/manual/en/imagickkernel.frombuiltin.php
      * @see https://www.imagemagick.org/Usage/morphology/#kernel
      * @param array $matrix A matrix (i.e. 2d array) of values that define the kernel. Each element should be either a float value, or FALSE if that element shouldn't be used by the kernel.
-     * @param array $origin [optional] Which element of the kernel should be used as the origin pixel. e.g. For a 3x3 matrix specifying the origin as [2, 2] would specify that the bottom right element should be the origin pixel.
+     * @param array|null $origin [optional] Which element of the kernel should be used as the origin pixel. e.g. For a 3x3 matrix specifying the origin as [2, 2] would specify that the bottom right element should be the origin pixel.
      * @return ImagickKernel The generated ImagickKernel.
      * @throws ImagickKernelException on error
      * @since 3.3.0
      */
-    public static function fromMatrix($matrix, $origin) {}
+    public static function fromMatrix(array $matrix, $origin = null) {}
 
     /**
      * Get the 2d matrix of values used in this kernel. The elements are either float for elements that are used or 'false' if the element should be skipped.
+     * <p>Requires ImageMagick 6.8.0 or newer.</p>
      * @link https://php.net/manual/en/imagickkernel.getmatrix.php
-     * @return array A matrix (2d array) of the values that represent the kernel.
+     * @return array<int, array<int, float|false>> A matrix (2d array) of the values that represent the kernel.
      * @throws ImagickKernelException on error
      * @since 3.3.0
      */
@@ -7399,20 +8750,24 @@ class ImagickKernel
      * ScaleKernelInfo() scales the given kernel list by the given amount, with or without normalization of the sum of the kernel values (as per given flags).<br>
      * The exact behaviour of this function depends on the normalization type being used please see https://www.imagemagick.org/api/morphology.php#ScaleKernelInfo for details.<br>
      * Flag should be one of Imagick::NORMALIZE_KERNEL_VALUE, Imagick::NORMALIZE_KERNEL_CORRELATE, Imagick::NORMALIZE_KERNEL_PERCENT or not set.
+     * <p>Requires ImageMagick 6.8.0 or newer.</p>
      * @link https://php.net/manual/en/imagickkernel.scale.php
      * @see https://www.imagemagick.org/api/morphology.php#ScaleKernelInfo
+     * @param float $scale The scaling factor.
+     * @param int|null $normalize_kernel [optional] One of the Imagick::NORMALIZE_KERNEL_* constants.
      * @return void
      * @throws ImagickKernelException on error
      * @since 3.3.0
      */
-    public function scale() {}
+    public function scale($scale, $normalize_kernel = null) {}
 
     /**
      * Separates a linked set of kernels and returns an array of ImagickKernels.
+     * <p>Requires ImageMagick 6.8.0 or newer.</p>
      * @link https://php.net/manual/en/imagickkernel.separate.php
-     * @return void
+     * @return ImagickKernel[]
      * @throws ImagickKernelException on error
      * @since 3.3.0
      */
-    public function seperate() {}
+    public function separate() {}
 }
